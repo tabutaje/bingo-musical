@@ -24,7 +24,9 @@ function confirmar(texto, si) {
 }
 
 /* ---------- Ajustes ---------- */
-const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'fin', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+// Los ajustes guardados antes de que el título saliera siempre pasan al nuevo valor por defecto.
+if (O.v !== 2) { O.v = 2; O.revelar = 'ya'; }
 function segmento(id, clave, opciones, alCambiar) {
   const pinta = () => $(id).innerHTML = opciones.map(([v, t], i) => `<button type="button" data-i="${i}" aria-pressed="${O[clave] === v}">${t}</button>`).join('');
   $(id).onclick = e => {
@@ -57,7 +59,7 @@ segmento('o-idioma', 'idioma', [[0, 'Todas'], [1, 'En español'], [2, 'Internaci
 segmento('o-tamano', 'tamano', [[0, 'Corta'], [1, 'Normal'], [2, 'Larga']], resumen);
 segmento('o-segundos', 'segundos', [[10, '10 s'], [15, '15 s'], [20, '20 s'], [30, '30 s']], resumen);
 segmento('o-ritmo', 'ritmo', [[5, 'Sola, 5 s'], [8, 'Sola, 8 s'], [15, 'Sola, 15 s'], [0, 'La paso yo']], resumen);
-segmento('o-revelar', 'revelar', [['fin', 'Al acabar'], ['ya', 'Desde el inicio'], ['no', 'Si lo pido']]);
+segmento('o-revelar', 'revelar', [['ya', 'Desde el inicio'], ['fin', 'Al acabar'], ['no', 'Si lo pido']]);
 segmento('o-fuente', 'fuente', [['auto', 'Automática'], ['app', 'Con mi app']], resumen);
 
 /* ---------- Sonido ---------- */
@@ -119,7 +121,8 @@ const actual = () => P && P.pos >= 0 ? CAT[P.orden[P.pos]] : null;
 const sonadas = () => P.orden.slice(0, P.pos + 1);
 
 function abrePartida(p) {
-  P = p; guarda('partida', P); fase = 'parado';
+  P = p; if (P.pos >= 0 && O.revelar === 'ya') P.visto = true;
+  guarda('partida', P); fase = 'parado';
   $('t-codigo').textContent = bonito(P.codigo);
   ver('partida'); pinta(); if (P.orden[P.pos + 1] !== undefined && O.fuente === 'auto') prepara(P.orden[P.pos + 1]);
 }
@@ -147,7 +150,7 @@ async function suena(cual = 0) {
       desde = entrada(c, f); if (desde) audio.currentTime = desde;
       audio.volume = 1; await audio.play();
       if (t !== turno) return;
-      usa = (usa + k) % F.length; fase = 'sonando'; if (O.revelar === 'ya') P.visto = true;
+      usa = (usa + k) % F.length; fase = 'sonando';
       guarda('partida', P); pinta(); despierto();
       const sig = P.orden[P.pos + 1]; if (sig !== undefined) prepara(sig);
       return;
@@ -170,7 +173,7 @@ const carga = (u, t) => new Promise((ok, mal) => {
 });
 function siguiente() {
   if (P.pos + 1 >= P.orden.length) { calla(); fase = 'fin'; return pinta(); }
-  P.pos++; P.visto = O.fuente === 'app'; guarda('partida', P);
+  P.pos++; P.visto = O.fuente === 'app' || O.revelar === 'ya'; guarda('partida', P);
   if (O.fuente === 'app') { calla(); fase = 'parado'; aro(0); pinta(); } else suena();
 }
 function acaba() {
