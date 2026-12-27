@@ -1,1 +1,17 @@
-{"name":"Bingo Musical","short_name":"Bingo Musical","start_url":"./","display":"standalone","background_color":"#c81e3a","theme_color":"#c81e3a","icons":[{"src":"icono.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "Bingo Musical",
+  "short_name": "Bingo Musical",
+  "description": "Bingo con canciones desde los 60 hasta hoy.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#c81e3a",
+  "theme_color": "#c81e3a",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-adaptable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

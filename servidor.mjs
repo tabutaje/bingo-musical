@@ -8,7 +8,7 @@ import { exec } from 'node:child_process';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), 'app');
 const PUERTO = +process.env.PORT || 4321;
-const TIPOS = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.webmanifest': 'application/manifest+json' };
+const TIPOS = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 
 // Dirección de este equipo en la wifi de casa. Se descartan VPN y tarjetas virtuales.
 const VIRTUAL = /vpn|proton|nord|wireguard|tailscale|zerotier|tun|tap|vethernet|virtual|vmware|vbox|hyper-v|wsl|docker|bluetooth/i;
