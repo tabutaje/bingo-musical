@@ -62,12 +62,17 @@
     return out;
   }
 
-  // Cartón de 3 líneas x 5 columnas; las columnas van de la más antigua a la más nueva.
+  // Cartón de 3 líneas x 5 columnas, ordenado por año como las decenas del bingo: cada columna de arriba
+  // abajo y luego la siguiente (en el móvil en vertical el cartón gira y se lee de izquierda a derecha).
+  // Los de la edición 0 mezclaban las tres de cada columna: se respeta para los ya repartidos o impresos.
   function carton(cat, p, num) {
     const r = azar('carton' + p.codigo + '#' + num);
     const q = baraja(bombo(cat, p), r).slice(0, 15).sort((a, b) => cat[a].y - cat[b].y || a - b);
     const lineas = [[], [], []];
-    for (let c = 0; c < 5; c++) baraja(q.slice(c * 3, c * 3 + 3), r).forEach((s, f) => lineas[f].push(s));
+    for (let c = 0; c < 5; c++) {
+      const tres = q.slice(c * 3, c * 3 + 3);
+      (p.edicion ? tres : baraja(tres, r)).forEach((s, f) => lineas[f].push(s));
+    }
     return lineas;
   }
 
