@@ -116,6 +116,14 @@
   <p id="veredicto" role="status"></p><div id="v-comprobado"></div>
 </dialog>
 
+<dialog id="d-pdf">
+  <form method="dialog"><button class="volver">Cerrar</button></form>
+  <h2>Cartones listos</h2>
+  <p id="t-pdf"></p>
+  <div class="fila acciones-pdf"><button id="b-compartir" class="boton" type="button">Imprimir o enviar</button><a id="b-guardar" class="boton claro">Guardar PDF</a></div>
+  <p class="nota" id="n-pdf" role="status"></p>
+</dialog>
+
 <dialog id="d-confirmar"><p id="t-confirmar"></p><form method="dialog" class="fila"><button class="boton claro" value="no">Cancelar</button><button class="boton" value="si" id="b-si"></button></form></dialog>
 
 <div id="impresion"></div>
@@ -124,6 +132,7 @@
 <script src="catalogo.js"></script>
 <script src="nucleo.js"></script>
 <script src="qr.js"></script>
+<script src="pdf.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

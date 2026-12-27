@@ -182,6 +182,9 @@ dialog h2 { margin-bottom: 18px; padding-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .disco, .tira::after { animation: none !important; } }
 
 #impresion { display: none; }
+.acciones-pdf { flex-wrap: wrap; margin: 14px 0; }
+.acciones-pdf a { display: inline-flex; align-items: center; text-decoration: none; }
+
 @media print {
   @page { size: A4 landscape; margin: 0; } /* 4 cartones A6 por folio; el margen va dentro de cada uno */
   body { background: #fff; }

@@ -323,10 +323,29 @@ $('b-copiar').onclick = async () => {
   if (navigator.share) return navigator.share({ title: 'Bingo Musical', text: 'Tu cartón para el Bingo Musical', url: enlace }).catch(() => {});
   try { await navigator.clipboard.writeText(enlace); $('b-copiar').textContent = 'Enlace copiado'; } catch { $('t-qr').textContent = enlace; }
 };
+// En móviles y tabletas la ventana de impresión no siempre existe (nunca en la web abierta como app): se da un PDF.
+const enMovil = () => navigator.standalone === true || matchMedia('(pointer: coarse)').matches;
+let pdf = null, urlPDF = '';
+function preparaPDF(codigo, desde, n, p) {
+  const css = getComputedStyle(document.documentElement);
+  const datos = cartonesPDF(Array.from({ length: n }, (_, k) => ({ codigo: bonito(codigo), num: desde + k,
+    lineas: B.carton(CAT, p, desde + k).map(l => l.map(i => ({ ...CAT[i], color: css.getPropertyValue('--d' + B.decada(CAT[i].y)).trim() }))) })));
+  pdf = new File([datos], `Bingo Musical ${bonito(codigo)} cartones ${desde}-${desde + n - 1}.pdf`, { type: 'application/pdf' });
+  URL.revokeObjectURL(urlPDF); urlPDF = URL.createObjectURL(pdf);
+  $('b-guardar').href = urlPDF; $('b-guardar').download = pdf.name;
+  const folios = Math.ceil(n / 4), comparte = !!navigator.canShare?.({ files: [pdf] });
+  $('b-compartir').hidden = !comparte;
+  $('t-pdf').textContent = `${n} ${n > 1 ? 'cartones' : 'cartón'} en ${folios} ${folios > 1 ? 'folios' : 'folio'} A4. Código: ${bonito(codigo)}.`;
+  $('n-pdf').textContent = (comparte ? 'Pulsa «Imprimir o enviar» y elige «Imprimir» o la app de tu impresora. Si no aparece, guarda el PDF y ábrelo para imprimirlo.' : 'Guarda el PDF, ábrelo e imprímelo desde ahí.') + ' También puedes enviártelo e imprimirlo desde un ordenador.';
+  $('d-pdf').showModal();
+}
+$('b-compartir').onclick = () => navigator.share({ files: [pdf] }).catch(e => { if (e.name !== 'AbortError') $('n-pdf').textContent = 'Este móvil no ha podido abrir el menú. Pulsa «Guardar PDF» y ábrelo para imprimirlo.'; });
+
 // Imprime n cartones de una partida a partir del número dado y recuerda hasta cuál se ha llegado.
 function imprime(codigo, desde, campo) {
   const n = Math.max(1, Math.min(200, Math.floor(+campo.value) || 10)), p = B.descifra(codigo), u = lee('impresa'); campo.value = n;
   guarda('impresa', { codigo, n: Math.max(desde + n - 1, u?.codigo === codigo ? u.n : 0) });
+  if (enMovil()) { preparaPDF(codigo, desde, n, p); return n; }
   const hojas = Array.from({ length: n }, (_, k) => `<section class="hoja"><header><b>Bingo Musical</b><span>Partida ${bonito(codigo)}</span><b>Cartón ${desde + k}</b></header>${htmlCarton(B.carton(CAT, p, desde + k), 'papel')}</section>`);
   let folios = ''; for (let k = 0; k < n; k += 4) folios += `<div class="pliego">${hojas.slice(k, k + 4).join('')}</div>`;
   $('impresion').innerHTML = folios;
@@ -388,7 +407,7 @@ async function entra(codigo) {
   if (!p || p.edicion <= EDICION) return unirse(codigo);
   let visto; try { visto = sessionStorage.getItem('bm.ed'); sessionStorage.setItem('bm.ed', p.codigo); } catch { visto = p.codigo; }
   if (visto !== p.codigo) {
-    await Promise.all(['./', 'catalogo.js', 'nucleo.js', 'app.js', 'estilo.css'].map(f => fetch(f, { cache: 'reload' }))).catch(() => {});
+    await Promise.all(['./', 'catalogo.js', 'nucleo.js', 'pdf.js', 'app.js', 'estilo.css'].map(f => fetch(f, { cache: 'reload' }))).catch(() => {});
     history.replaceState(null, '', '#j=' + p.codigo); return location.reload();
   }
   ver('inicio'); $('e-codigo').textContent = 'Ese código no existe, o la lista de canciones de este móvil es antigua. Espera unos minutos y vuelve a intentarlo.';
@@ -400,7 +419,7 @@ function arranca() {
 
 // El acceso directo del móvil no tiene botón de recargar: al abrirlo o volver a él se mira si hay
 // una versión nueva y, solo si se está en la portada, se carga. Nunca interrumpe una partida.
-const PIEZAS = [location.pathname + location.search, 'estilo.css', 'catalogo.js', 'nucleo.js', 'app.js'];
+const PIEZAS = [location.pathname + location.search, 'estilo.css', 'catalogo.js', 'nucleo.js', 'pdf.js', 'app.js'];
 const piezas = cache => Promise.all(PIEZAS.map(f => fetch(f, { cache }).then(r => r.ok ? r.text() : Promise.reject(r.status))));
 const cargadas = piezas('force-cache').catch(() => null);
 let hayNueva = false, revisado = -Infinity;
