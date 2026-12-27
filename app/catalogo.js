@@ -1,6 +1,6 @@
 // Generado por herramientas/actualizar.mjs: no editar a mano.
 window.VERSION = '6906e2';
-window.EDICION = 1;
+window.EDICION = 2;
 window.CATALOGO = [
 {"t":"Quince años tiene mi amor","a":"Dúo Dinámico","y":1960,"l":"e","d":4175418022,"i":589981078,"u":"AudioPreview125/v4/72/a1/9a/72a19a65-02ac-28ed-e4a6-299d54e07447/mzaf_3826204252490604941.plus.aac.p.m4a","e":123,"f":"d","sa":13.4,"sd":3},
 {"t":"Quisiera ser","a":"Dúo Dinámico","y":1961,"l":"e","d":3445119,"i":695575173,"u":"AudioPreview221/v4/92/2a/fa/922afad9-523f-c500-ed36-88f8c3ccc437/mzaf_2446123437999685363.plus.aac.p.m4a","e":145,"f":"d","sd":6.1},

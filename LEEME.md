@@ -15,7 +15,7 @@ En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
 
 **Cartones por adelantado:** en la portada, **Imprimir cartones** los prepara sin empezar partida. El día del juego, pulsa **Presentar una partida** y escribe el código que llevan impreso.
 
-Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas. Las canciones van ordenadas por año, y el color indica la década.
+Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas. Las canciones van ordenadas por año, y el color indica la década: como mucho 3 de cada una, salvo que se elijan menos de 5 décadas.
 
 **Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
 

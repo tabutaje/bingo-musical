@@ -62,12 +62,21 @@
     return out;
   }
 
+  // 15 canciones con un máximo de 3 por década. Si no hay bastantes décadas para llenarlo, el tope sube lo justo.
+  function quince(cat, mezcla) {
+    const hay = {}; for (const i of mezcla) { const d = decada(cat[i].y); hay[d] = (hay[d] || 0) + 1; }
+    let tope = 3; while (tope < 15 && Object.values(hay).reduce((s, n) => s + Math.min(n, tope), 0) < 15) tope++;
+    const van = {};
+    return mezcla.filter(i => { const d = decada(cat[i].y); return (van[d] = (van[d] || 0) + 1) <= tope; }).slice(0, 15);
+  }
+
   // Cartón de 3 líneas x 5 columnas, ordenado por año como las decenas del bingo: cada columna de arriba
   // abajo y luego la siguiente (en el móvil en vertical el cartón gira y se lee de izquierda a derecha).
-  // Los de la edición 0 mezclaban las tres de cada columna: se respeta para los ya repartidos o impresos.
+  // Los ya repartidos o impresos se respetan: la edición 0 mezclaba las tres de cada columna y la 1 no
+  // tenía el máximo por década.
   function carton(cat, p, num) {
     const r = azar('carton' + p.codigo + '#' + num);
-    const q = baraja(bombo(cat, p), r).slice(0, 15).sort((a, b) => cat[a].y - cat[b].y || a - b);
+    const m = baraja(bombo(cat, p), r), q = (p.edicion > 1 ? quince(cat, m) : m.slice(0, 15)).sort((a, b) => cat[a].y - cat[b].y || a - b);
     const lineas = [[], [], []];
     for (let c = 0; c < 5; c++) {
       const tres = q.slice(c * 3, c * 3 + 3);

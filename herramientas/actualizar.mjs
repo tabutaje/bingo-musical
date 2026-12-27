@@ -140,8 +140,9 @@ const letras = c => (async () => {
 function montar() {
   const dz = lee('deezer'), ap = lee('apple'), le = lee('letras'), fr = lee('fragmentos');
   const ed = lee('ediciones'), nuevas = canciones.filter(c => !(c.k in ed) && (dz[c.k] || ap[c.k]));
-  // La edición 1 no añadió canciones: es la que ordena los cartones por año (ver carton en nucleo.js).
-  const edicion = Object.keys(ed).length ? Math.max(1, ...Object.values(ed)) + (nuevas.length ? 1 : 0) : 1;
+  // Las ediciones 1 y 2 no añadieron canciones, sino reglas de los cartones: orden por año y máximo de 3
+  // por década (ver carton en nucleo.js).
+  const edicion = Object.keys(ed).length ? Math.max(2, ...Object.values(ed)) + (nuevas.length ? 1 : 0) : 2;
   if (edicion > 15) throw Error('Se han agotado las 16 ediciones de la lista: hay que ampliar el código de partida.');
   for (const c of nuevas) ed[c.k] = edicion;
   const quitadas = Object.keys(ed).filter(k => !canciones.some(c => c.k === k));

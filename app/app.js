@@ -54,6 +54,9 @@ function resumen() {
   const hay = B.candidatas(CAT, q.decadas, q.idioma, q.edicion).length, n = Math.min(hay, B.TAMANOS[q.tamano]), vale = hay >= B.MINIMO;
   const seg = O.segundos + (O.ritmo || 10) + 2, min = Math.round(B.estimadas(n) * seg / 60);
   $('b-crear').disabled = !vale;
+  const cuantas = B.DECADAS.filter((_, i) => q.decadas >> i & 1).length;
+  $('t-decadas').textContent = cuantas > 4 ? 'Cada cartón lleva como mucho 3 canciones de la misma década.'
+    : cuantas > 1 ? 'Con menos de 5 décadas, cada cartón lleva más de 3 canciones de alguna, repartidas por igual.' : '';
   $('t-tamano').textContent = `Con 10 cartones, el bingo suele llegar tras unas ${B.estimadas(n)} canciones.`;
   $('b-crear').textContent = modo === 'imprimir' ? 'Imprimir' : impresos ? 'Empezar con estos cartones' : 'Crear partida';
   $('t-resumen').textContent = vale && modo === 'imprimir' ? `Cada cartón lleva 15 de ${n} canciones, elegidas al azar entre ${hay}.`
