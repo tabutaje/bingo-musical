@@ -242,7 +242,7 @@ audio.ontimeupdate = () => {
 };
 audio.onended = () => { if (fase === 'sonando') acaba(); };
 const aro = v => { $('aro').style.strokeDasharray = `${Math.max(0, Math.min(100, v))} 100`; };
-const aviso = t => $('aviso').textContent = t;
+const aviso = t => $('aviso').textContent = $('m-aviso').textContent = t;
 
 function botones() {
   const app = O.fuente === 'app', c = actual(), hay = !!c && fase !== 'fin';
@@ -253,6 +253,7 @@ function botones() {
   $('b-rep').hidden = $('b-otro').hidden = !hay || app;
   $('b-otro').disabled = !hay || fuentes(c).length < 2;
   $('b-rev').hidden = !hay || P.visto;
+  for (const x of ['play', 'sig']) { const a = $('b-' + x), m = $('m-' + x); m.hidden = a.hidden; m.disabled = a.disabled; m.textContent = a.textContent; }
 }
 function busqueda(c) { return encodeURIComponent(`${c.t} ${c.a}`.replace(/[&,]/g, ' ')); }
 function pinta() {
@@ -263,6 +264,8 @@ function pinta() {
     : !c ? '<p class="duda">Reparte los cartones y dale a Empezar</p>'
     : P.visto ? `<p class="titulo">${esc(c.t)}</p><p class="quien">${esc(c.a)}, ${c.y}</p>`
     : '<p class="duda">¿Qué canción es?</p>';
+  $('m-tema').textContent = fase === 'fin' ? 'Han sonado todas las canciones' : !c ? 'Aún no ha empezado' : `${P.pos + 1}. ${P.visto ? c.t : '¿Qué canción es?'}`;
+  $('m-quien').textContent = c && P.visto && fase !== 'fin' ? `${c.a}, ${c.y}` : '';
   const q = c && busqueda(c), min = c?.e && `${Math.floor(c.e / 60)}:${String(c.e % 60).padStart(2, '0')}`;
   $('enlaces').innerHTML = c && P.visto && fase !== 'fin' ? `${O.fuente === 'app' ? `<p>${min ? `El estribillo entra sobre el minuto <b>${min}</b>. ` : ''}Ponla en:</p>` : ''}
     <a target="_blank" rel="noopener" href="https://open.spotify.com/search/${q}">Spotify</a>
@@ -278,15 +281,15 @@ function pinta() {
   if ('mediaSession' in navigator && typeof MediaMetadata !== 'undefined') // en la pantalla de bloqueo no se chiva el título
     navigator.mediaSession.metadata = new MediaMetadata({ title: P.pos < 0 ? 'Bingo Musical' : `Canción ${P.pos + 1}`, artist: 'Bingo Musical' });
 }
-$('b-play').onclick = pulsa;
-$('b-sig').onclick = () => { autoriza(); siguiente(); };
+$('b-play').onclick = $('m-play').onclick = pulsa;
+$('b-sig').onclick = $('m-sig').onclick = () => { autoriza(); siguiente(); };
 $('b-rep').onclick = () => { autoriza(); suena(usa); };
 $('b-otro').onclick = () => { autoriza(); suena(usa + 1); };
 $('b-rev').onclick = () => { P.visto = true; guarda('partida', P); pinta(); };
 if ('mediaSession' in navigator) for (const [a, f] of [['play', pulsa], ['pause', pausa], ['nexttrack', siguiente]])
   try { navigator.mediaSession.setActionHandler(a, () => P && f()); } catch { /* no disponible */ }
 addEventListener('keydown', e => {
-  if ($('v-partida').hidden || document.querySelector('dialog[open]') || /INPUT|BUTTON|A/.test(e.target.tagName) && e.key === ' ' || e.repeat) return;
+  if ($('v-partida').hidden && ($('v-carton').hidden || !J?.presenta) || document.querySelector('dialog[open]') || /INPUT|BUTTON|A/.test(e.target.tagName) && e.key === ' ' || e.repeat) return;
   if (e.key === ' ') { e.preventDefault(); if (!$('b-play').hidden && !$('b-play').disabled) pulsa(); }
   if (e.key === 'ArrowRight' && P.pos >= 0 && !$('b-sig').disabled) siguiente();
 });
@@ -316,7 +319,7 @@ async function abreCartones() {
   if (!b) { $('qr').innerHTML = ''; $('t-qr').textContent = 'Para repartir cartones por QR, abre el juego con «Iniciar Bingo» y conéctate a la wifi.'; return; }
   enlace = `${b}#j=${P.codigo}`;
   const q = qrcode(0, 'M'); q.addData(enlace); q.make(); $('qr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 24, scalable: true });
-  $('t-qr').textContent = `Escanead el código con la cámara${local ? ', conectados a esta misma wifi' : ''}. Cada móvil recibe un cartón distinto. También vale entrar en ${b} y escribir ${bonito(P.codigo)}.`;
+  $('t-qr').textContent = `Escanead el código con la cámara${local ? ', conectados a esta misma wifi' : ''}. Cada móvil recibe un cartón distinto y puede añadir más. También vale entrar en ${b} y escribir ${bonito(P.codigo)}.`;
 }
 $('b-cartones').onclick = abreCartones;
 $('b-copiar').onclick = async () => {
@@ -353,7 +356,8 @@ function imprime(codigo, desde, campo) {
   return n;
 }
 $('b-imprimir').onclick = () => imprime(P.codigo, 1, $('i-cuantos'));
-$('b-comprobar').onclick = () => { $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (fase === 'espera' || fase === 'sonando') pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
+$('mis-nums').onclick = e => { const b = e.target.closest('button'); if (b) { $('i-num').value = b.dataset.n; $('f-comprobar').requestSubmit(); } };
+$('b-comprobar').onclick = $('m-comprobar').onclick = () => { $('mis-nums').innerHTML = mios(P.codigo).map(n => `<button type="button" class="boton claro" data-n="${n}">Mi cartón ${n}</button>`).join(''); $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (fase === 'espera' || fase === 'sonando') pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
 $('f-comprobar').onsubmit = e => {
   e.preventDefault(); const n = Math.floor(+$('i-num').value); if (!(n > 0)) return;
   const l = B.carton(CAT, B.descifra(P.codigo), n), s = sonadas(), r = B.comprueba(l, s), k = r.completas.length;
@@ -365,39 +369,115 @@ $('f-comprobar').onsubmit = e => {
 };
 
 /* ---------- Jugador ---------- */
-let J = null; // { p, num, lineas, marcas }
-async function repartir(codigo) {
-  try { const r = await fetch('api/carton?p=' + codigo); if (r.ok) { const { n } = await r.json(); if (n > 0) return n; } } catch { /* sin servidor: al azar */ }
-  return 1000 + Math.floor(B.azarReal() * 90000);
+const MAXIMO = 6;        // cartones por aparato
+let J = null;            // { p, presenta, i, cartones: [{ num, lineas, marcas }] }; i = el que se está viendo
+const mios = codigo => { const m = lee('mio'); return m?.codigo === codigo ? m.nums || [m.num] : []; };
+const claveMarcas = c => `c.${J.p.codigo}.${c.num}`;
+async function repartir(codigo, tengo = []) {
+  for (let k = 0; ; k++) {
+    let n = 0;
+    try { const r = await fetch('api/carton?p=' + codigo); if (r.ok) n = (await r.json()).n; } catch { /* sin servidor: al azar */ }
+    if (!(n > 0)) n = 1000 + Math.floor(B.azarReal() * 90000);
+    if (!tengo.includes(n) || k > 9) return n;
+  }
 }
-function juega(p, num) {
-  J = { p, num, lineas: B.carton(CAT, p, num), marcas: new Set(lee(`c.${p.codigo}.${num}`, [])) };
-  guarda('mio', { codigo: p.codigo, num });
-  history.replaceState(null, '', `#j=${p.codigo}`); // sin el número: reenviar el enlace da otro cartón
-  $('c-num').textContent = num; $('c-codigo').textContent = bonito(p.codigo);
-  ver('carton'); pintaCarton(); despierto();
+const carton = (p, num) => ({ num, lineas: B.carton(CAT, p, num), marcas: new Set(lee(`c.${p.codigo}.${num}`, [])) });
+async function juega(p, presenta) {
+  const nums = mios(p.codigo); if (!nums.length) nums.push(await repartir(p.codigo));
+  vistos.clear();
+  J = { p, presenta, i: Math.min(nums.length - 1, lee('mio')?.i || 0), cartones: nums.map(n => carton(p, n)) };
+  // Sin el número: reenviar el enlace da otro cartón. Quien presenta no lo lleva, para volver a su partida si recarga.
+  if (!presenta) history.replaceState(null, '', `#j=${p.codigo}`);
+  $('c-codigo').textContent = bonito(p.codigo); $('c-volver').textContent = presenta ? 'Presentar' : 'Salir'; $('c-mando').hidden = !presenta;
+  ver('carton'); pintaCartones(); despierto();
 }
-function pintaCarton() {
-  $('c-carton').className = O.marca; $('c-carton').innerHTML = htmlCarton(J.lineas, 'juega', J.marcas); canta();
+const guardaMios = () => guarda('mio', { codigo: J.p.codigo, nums: J.cartones.map(c => c.num), i: J.i });
+function pintaCartones() {
+  const varios = J.cartones.length > 1;
+  $('v-carton').classList.toggle('muchos', varios);
+  $('c-carton').className = O.marca;
+  $('c-carton').innerHTML = J.cartones.map((c, k) => `<section class="micarton" data-k="${k}"><h2>Cartón ${c.num}</h2>${htmlCarton(c.lineas, 'juega', c.marcas)}</section>`).join('');
+  $('b-anadir').hidden = J.cartones.length >= MAXIMO; $('b-dejar').hidden = !varios;
+  enfoca(J.i, 'instant');
 }
-function canta() {
-  const r = B.comprueba(J.lineas, J.marcas), k = r.completas.length;
-  $('c-canta').textContent = r.bingo ? '¡Canta bingo!' : k === 1 ? '¡Tienes línea! Cántala' : k ? `Dos líneas. Para el bingo ${r.faltan.length > 1 ? 'faltan' : 'falta'} ${r.faltan.length}` : '';
+// Pone delante el cartón k: en el móvil se desliza hasta él; en pantallas anchas ya se ven todos.
+// Mientras se desliza hacia él, lo que diga la posición intermedia no cuenta.
+let destino = -1, suelta = 0;
+function enfoca(k, modo = 'smooth') {
+  J.i = destino = k; clearTimeout(suelta); suelta = setTimeout(() => destino = -1, 1500); const caja = $('c-carton'), h = caja.children[k];
+  if (caja.scrollWidth > caja.clientWidth + 5) caja.scrollTo({ left: h.offsetLeft - caja.offsetLeft, behavior: modo });
+  else if (modo === 'smooth') h.scrollIntoView({ block: 'nearest', behavior: modo });
+  marcador();
 }
-$('c-carton').onclick = e => {
-  const b = e.target.closest('.tira'); if (!b) return; const i = +b.dataset.s;
-  J.marcas.has(i) ? J.marcas.delete(i) : J.marcas.add(i);
-  b.setAttribute('aria-pressed', J.marcas.has(i)); guarda(`c.${J.p.codigo}.${J.num}`, [...J.marcas]); canta();
+$('c-carton').onpointerdown = () => destino = -1;
+$('c-carton').onscroll = () => {
+  const caja = $('c-carton'), k = Math.round(caja.scrollLeft / (caja.scrollWidth / J.cartones.length));
+  if (destino >= 0) { if (k === destino) destino = -1; return; }
+  if (k !== J.i && J.cartones[k] && caja.scrollWidth > caja.clientWidth + 5) { J.i = k; marcador(); }
 };
-segmento('o-marca', 'marca', [['ficha', 'Poner fichas'], ['tachar', 'Tachar']], () => J && pintaCarton());
-$('b-limpiar').onclick = async () => { if (J.marcas.size && await confirmar('Se quitarán todas las marcas de este cartón.', 'Quitar marcas')) { J.marcas.clear(); guarda(`c.${J.p.codigo}.${J.num}`, []); pintaCarton(); } };
-$('b-otrocarton').onclick = async () => { if (!J.marcas.size || await confirmar(`Dejarás el cartón ${J.num} y sus marcas.`, 'Cambiar de cartón')) juega(J.p, await repartir(J.p.codigo)); };
+// Todo lo que depende de las marcas o del cartón que se está viendo
+function marcador(extra = '') {
+  guardaMios();
+  const R = J.cartones.map(c => B.comprueba(c.lineas, c.marcas)), c = J.cartones[J.i], varios = J.cartones.length > 1;
+  $('c-titulo').textContent = varios ? 'Mis cartones' : `Cartón ${c.num}`;
+  $('c-pestanas').innerHTML = J.cartones.map((x, k) => {
+    const n = R[k].completas.length, que = R[k].bingo ? '¡Bingo!' : n ? (n > 1 ? `${n} líneas` : 'Línea') : `${x.marcas.size} de 15`;
+    return `<button type="button" data-k="${k}" aria-pressed="${k === J.i}" class="${n ? 'premio' : ''}"><b>${x.num}</b><small>${que}</small></button>`;
+  }).join('');
+  [...$('c-carton').children].forEach((h, k) => h.classList.toggle('actual', k === J.i));
+  // El premio que toca cantar; una vez leído se quita con «Vale» y no vuelve hasta que haya otro.
+  const en = k => varios ? ` en el ${J.cartones[k].num}` : '', nuevos = R.map((r, k) => ({ r, k, id: `${J.cartones[k].num}.${r.bingo ? 'bingo' : r.completas.length}` }))
+    .filter(x => x.r.completas.length && !vistos.has(x.id)).sort((x, y) => y.r.bingo - x.r.bingo || (y.k === J.i) - (x.k === J.i)), x = nuevos[0];
+  clearTimeout(borra); $('b-vale').hidden = !x; $('b-vale').dataset.id = x?.id || '';
+  $('t-canta').textContent = !x ? extra : x.r.bingo ? `¡Bingo${en(x.k)}! Cántalo` : x.r.completas.length === 1 ? `¡Línea${en(x.k)}! Cántala`
+    : `¡Dos líneas${en(x.k)}! Para el bingo ${x.r.faltan.length > 1 ? 'faltan' : 'falta'} ${x.r.faltan.length}`;
+  $('c-canta').classList.toggle('menor', !x);
+  if (!x && extra) borra = setTimeout(() => $('t-canta').textContent = '', 3500);
+}
+const vistos = new Set(); let borra = 0;
+$('b-vale').onclick = () => { vistos.add($('b-vale').dataset.id); marcador(); };
+$('c-pestanas').onclick = e => { const b = e.target.closest('button'); if (!b) return; const k = +b.dataset.k; enfoca(k); $('c-pestanas').children[k].focus({ preventScroll: true }); };
+$('c-carton').onclick = e => {
+  const h = e.target.closest('.micarton'), b = e.target.closest('.tira'); if (!h) return;
+  J.i = +h.dataset.k; if (!b) return marcador();
+  // Una canción repetida en varios de tus cartones se marca (o se quita) en todos a la vez.
+  const i = +b.dataset.s, pon = !J.cartones[J.i].marcas.has(i), otros = [];
+  if (!pon) vistos.clear();
+  J.cartones.forEach((c, k) => {
+    const t = $('c-carton').children[k].querySelector(`[data-s="${i}"]`); if (!t || c.marcas.has(i) === pon) return;
+    pon ? c.marcas.add(i) : c.marcas.delete(i);
+    t.setAttribute('aria-pressed', pon); guarda(claveMarcas(c), [...c.marcas]); if (k !== J.i) otros.push(c.num);
+  });
+  marcador(pon && otros.length ? `Marcada también en ${otros.length > 1 ? 'los cartones' : 'el cartón'} ${otros.join(', ').replace(/, ([^,]*)$/, ' y $1')}` : '');
+};
+segmento('o-marca', 'marca', [['ficha', 'Poner fichas'], ['tachar', 'Tachar']], () => { if (J) $('c-carton').className = O.marca; });
+let repartiendo = false; // evita que dos toques seguidos den dos cartones
+async function otro(k) {
+  if (repartiendo || k >= MAXIMO) return; repartiendo = true;
+  try {
+    J.cartones[k] = carton(J.p, await repartir(J.p.codigo, J.cartones.map(c => c.num)));
+    J.i = k; pintaCartones();
+  } finally { repartiendo = false; }
+}
+$('b-anadir').onclick = () => otro(J.cartones.length);
+$('b-limpiar').onclick = async () => {
+  const c = J.cartones[J.i];
+  if (c.marcas.size && await confirmar(`Se quitarán todas las marcas del cartón ${c.num}.`, 'Quitar marcas')) { c.marcas.clear(); vistos.clear(); guarda(claveMarcas(c), []); pintaCartones(); }
+};
+$('b-otrocarton').onclick = async () => { const c = J.cartones[J.i]; if (!c.marcas.size || await confirmar(`Dejarás el cartón ${c.num} y sus marcas por otro nuevo.`, 'Cambiar cartón')) otro(J.cartones.indexOf(c)); };
+$('b-dejar').onclick = async () => {
+  const c = J.cartones[J.i];
+  if (c.marcas.size && !await confirmar(`Dejarás de jugar con el cartón ${c.num}.`, 'Dejar cartón')) return;
+  J.cartones.splice(J.cartones.indexOf(c), 1); J.i = Math.max(0, J.i - 1); pintaCartones();
+};
+$('c-volver').onclick = () => { if (J.presenta) ver('partida'); else { ver('inicio'); actualiza(); } };
+// Quien presenta juega en el mismo aparato: la música y la partida siguen mientras mira sus cartones.
+$('b-jugar').onclick = $('b-jugar2').onclick = async () => { $('d-cartones').close(); await juega(B.descifra(P.codigo), true); pinta(); };
 
 async function unirse(codigo) {
   const p = B.descifra(codigo);
   if (!p || B.bombo(CAT, p).length < 15) { ver('inicio'); $('e-codigo').textContent = 'Ese código no existe. Revisa las 7 letras y números.'; return; }
-  const m = lee('mio');
-  juega(p, m?.codigo === p.codigo ? m.num : await repartir(p.codigo));
+  juega(p, false);
 }
 $('f-unirse').onsubmit = e => { e.preventDefault(); $('e-codigo').textContent = ''; entra($('i-codigo').value); };
 

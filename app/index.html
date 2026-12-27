@@ -20,7 +20,7 @@
 
 <!-- Portada -->
 <main id="v-inicio" class="vista portada" hidden>
-  <div class="portada-disco" aria-hidden="true"><div class="disco"><div class="etiqueta"><b>¡Temazo!</b><span>¿Te lo sabes?</span></div></div></div>
+  <div class="portada-disco" aria-hidden="true"><div class="disco"><div class="etiqueta"><b>¡Dale<br>al play!</b><span>canta bingo</span></div></div></div>
   <div class="portada-texto">
     <h1>Bingo Musical</h1>
     <p>En lugar de números, suenan canciones desde los 60 hasta hoy. Un aparato conectado al altavoz y un cartón para cada jugador.</p>
@@ -62,7 +62,7 @@
   <header class="cab roja">
     <button class="volver" id="b-salir">Salir</button>
     <span class="codigo">Partida <b id="t-codigo"></b></span>
-    <nav><button id="b-cartones" class="boton claro">Cartones</button><button id="b-comprobar" class="boton claro">Comprobar cartón</button></nav>
+    <nav><button id="b-cartones" class="boton claro">Repartir</button><button id="b-comprobar" class="boton claro">Comprobar</button><button id="b-jugar" class="boton oro">Mis cartones</button></nav>
   </header>
   <section class="escena">
     <div class="tocadiscos">
@@ -87,15 +87,22 @@
   <section class="historial"><h2>Han sonado <span id="t-sonadas"></span></h2><ol id="lista"></ol></section>
 </main>
 
-<!-- Jugador -->
+<!-- Jugador (también lo usa quien presenta, con los controles de la música arriba) -->
 <main id="v-carton" class="vista jugador" hidden>
-  <header class="cab"><button class="volver" data-ir="inicio">Salir</button><h1>Cartón <b id="c-num"></b></h1><span class="codigo">Partida <b id="c-codigo"></b></span></header>
+  <header class="cab"><button id="c-volver" class="volver">Salir</button><h1 id="c-titulo"></h1><span class="codigo">Partida <b id="c-codigo"></b></span></header>
+  <section id="c-mando" class="mini" aria-label="Música" hidden>
+    <p><b id="m-tema"></b> <span id="m-quien"></span></p>
+    <p id="m-aviso" class="aviso" role="status"></p>
+    <div class="botones"><button id="m-play" class="boton oro"></button><button id="m-sig" class="boton claro">Siguiente</button><button id="m-comprobar" class="boton claro">Comprobar</button></div>
+  </section>
+  <div class="pestanas"><div id="c-pestanas" role="group" aria-label="Tus cartones"></div><button id="b-anadir" class="boton claro" aria-label="Añadir otro cartón">+ Cartón</button></div>
   <div id="c-carton"></div>
-  <p id="c-canta" class="canta" role="status"></p>
+  <div id="c-canta" class="canta"><span id="t-canta" role="status"></span><button id="b-vale" class="boton claro" hidden>Vale</button></div>
   <footer class="pie-jugador">
     <div id="o-marca" class="segmento"></div>
     <button id="b-limpiar" class="boton claro">Quitar marcas</button>
-    <button id="b-otrocarton" class="boton claro">Otro cartón</button>
+    <button id="b-otrocarton" class="boton claro">Cambiar cartón</button>
+    <button id="b-dejar" class="boton claro">Dejar cartón</button>
   </footer>
 </main>
 
@@ -106,6 +113,7 @@
     <section id="r-movil"><h3>En el móvil</h3><div id="qr"></div><p id="t-qr"></p><button id="b-copiar" class="boton claro" type="button">Copiar enlace</button></section>
     <section><h3>En papel</h3><p>Cuatro cartones por folio A4, todos distintos y numerados. Corta por la línea de puntos: cada uno mide media cuartilla (A6).</p>
       <label for="i-cuantos">¿Cuántos cartones?</label><div class="fila"><input id="i-cuantos" type="number" min="1" max="200" value="10" inputmode="numeric"><button id="b-imprimir" class="boton" type="button">Imprimir</button></div></section>
+    <section class="ancho"><h3>¿Tú también juegas?</h3><p>Puedes presentar y jugar a la vez en este aparato, con uno o varios cartones.</p><button id="b-jugar2" class="boton oro" type="button">Coger mis cartones</button></section>
   </div>
 </dialog>
 
@@ -113,6 +121,7 @@
   <form method="dialog"><button class="volver">Cerrar</button></form>
   <h2>Comprobar cartón</h2>
   <form id="f-comprobar" class="fila"><input id="i-num" type="number" min="1" max="99999" inputmode="numeric" placeholder="Número del cartón" aria-label="Número del cartón"><button class="boton">Comprobar</button></form>
+  <div id="mis-nums" class="mis-nums"></div>
   <p id="veredicto" role="status"></p><div id="v-comprobado"></div>
 </dialog>
 

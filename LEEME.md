@@ -7,9 +7,11 @@
 1. Abre esa dirección en el aparato que va a presentar (móvil, tablet u ordenador) y conéctalo al altavoz por Bluetooth. Pulsa **Probar sonido**.
 2. Elige décadas, idioma y duración, y pulsa **Crear partida**.
 3. Reparte los cartones con el código QR, enviando el enlace o en papel con **Imprimir** (cuatro cartones por folio A4, para cortar). Los jugadores solo necesitan internet.
-4. Pulsa **Empezar**. Cuando alguien cante línea o bingo, pulsa **Comprobar cartón** y escribe su número.
+4. Pulsa **Empezar**. Cuando alguien cante línea o bingo, pulsa **Comprobar** y escribe su número.
 
 En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
+
+**Varios cartones:** cada jugador puede llevar hasta 6 en su móvil con **+ Cartón** y pasar de uno a otro deslizando. Quien presenta también juega en el mismo aparato: **Mis cartones**.
 
 **Cartones por adelantado:** en la portada, **Imprimir cartones** los prepara sin empezar partida. El día del juego, pulsa **Presentar una partida** y escribe el código que llevan impreso.
 
