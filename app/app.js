@@ -397,6 +397,27 @@ function arranca() {
   const j = new URLSearchParams(location.hash.slice(1)).get('j');
   if (j) entra(j); else ver('inicio');
 }
+
+// El acceso directo del móvil no tiene botón de recargar: al abrirlo o volver a él se mira si hay
+// una versión nueva y, solo si se está en la portada, se carga. Nunca interrumpe una partida.
+const PIEZAS = [location.pathname + location.search, 'estilo.css', 'catalogo.js', 'nucleo.js', 'app.js'];
+const piezas = cache => Promise.all(PIEZAS.map(f => fetch(f, { cache }).then(r => r.ok ? r.text() : Promise.reject(r.status))));
+const cargadas = piezas('force-cache').catch(() => null);
+let hayNueva = false, revisado = -Infinity;
+async function actualiza() {
+  if (document.hidden || !navigator.onLine) return;
+  if (!hayNueva && performance.now() - revisado > 20000) {
+    revisado = performance.now();
+    try { const a = await cargadas, b = await piezas('no-cache'); hayNueva = !!a && b.some((t, i) => t !== a[i]); } catch { return; }
+  }
+  if (!hayNueva || $('v-inicio').hidden || $('i-codigo').value) return;
+  // Como mucho una recarga por minuto, por si la web está a medio publicar.
+  try { if (Date.now() - (+sessionStorage.getItem('bm.act') || 0) < 60000) return; sessionStorage.setItem('bm.act', Date.now()); } catch { return; }
+  location.reload();
+}
+document.addEventListener('visibilitychange', actualiza);
+addEventListener('pageshow', actualiza);
+document.querySelectorAll('[data-ir=inicio]').forEach(b => b.addEventListener('click', actualiza));
 addEventListener('hashchange', arranca);
 arranca();
 }
