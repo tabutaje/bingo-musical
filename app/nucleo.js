@@ -1,0 +1,84 @@
+// Reglas del juego, sin pantalla. Todo sale del código de partida: cualquier móvil
+// que lo conozca reconstruye los mismos cartones, sin servidor ni cuentas.
+(function (g) {
+  const ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+  const DECADAS = [1960, 1970, 1980, 1990, 2000, 2010, 2020];
+  const TAMANOS = [40, 60, 90];
+  const IDIOMAS = ['todo', 'e', 'i'];
+  const MINIMO = 30;
+
+  const decada = y => Math.floor(y / 10) * 10;
+
+  // Código = semilla (20 bits) + décadas (7) + idioma (2) + tamaño (2)
+  function codifica({ semilla, decadas, idioma, tamano }) {
+    let n = semilla * 2048 + decadas * 16 + idioma * 4 + tamano, s = '';
+    for (let i = 0; i < 7; i++) { s = ABC[n % 32] + s; n = Math.floor(n / 32); }
+    return s;
+  }
+  function descifra(txt) {
+    const s = String(txt || '').toUpperCase().replace(/[^0-9A-Z]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1');
+    if (s.length !== 7) return null;
+    let n = 0;
+    for (const c of s) { const v = ABC.indexOf(c); if (v < 0) return null; n = n * 32 + v; }
+    const p = { codigo: s, tamano: n % 4, idioma: Math.floor(n / 4) % 4, decadas: Math.floor(n / 16) % 128, semilla: Math.floor(n / 2048) };
+    return p.tamano < 3 && p.idioma < 3 && p.decadas && p.semilla < 2 ** 20 ? p : null;
+  }
+
+  function azar(texto) {
+    let h = 1779033703 ^ texto.length;
+    for (let i = 0; i < texto.length; i++) { h = Math.imul(h ^ texto.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); }
+    let a = h >>> 0;
+    return () => {
+      a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const azarReal = () => crypto.getRandomValues(new Uint32Array(1))[0] / 4294967296;
+  function baraja(lista, r = azarReal) {
+    const a = lista.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+
+  function candidatas(cat, decadas, idioma) {
+    const out = [];
+    cat.forEach((c, i) => {
+      if ((decadas >> DECADAS.indexOf(decada(c.y))) & 1 && (idioma === 0 || c.l === IDIOMAS[idioma])) out.push(i);
+    });
+    return out;
+  }
+
+  // Canciones de la partida: repartidas por igual entre las décadas elegidas.
+  function bombo(cat, p) {
+    const r = azar('bombo' + p.codigo), pilas = {};
+    for (const i of baraja(candidatas(cat, p.decadas, p.idioma), r)) (pilas[decada(cat[i].y)] ??= []).push(i);
+    const grupos = Object.values(pilas), out = [], tope = TAMANOS[p.tamano];
+    while (out.length < tope && grupos.some(x => x.length))
+      for (const x of baraja(grupos, r)) if (x.length && out.length < tope) out.push(x.pop());
+    return out;
+  }
+
+  // Cartón de 3 líneas x 5 columnas; las columnas van de la más antigua a la más nueva.
+  function carton(cat, p, num) {
+    const r = azar('carton' + p.codigo + '#' + num);
+    const q = baraja(bombo(cat, p), r).slice(0, 15).sort((a, b) => cat[a].y - cat[b].y || a - b);
+    const lineas = [[], [], []];
+    for (let c = 0; c < 5; c++) baraja(q.slice(c * 3, c * 3 + 3), r).forEach((s, f) => lineas[f].push(s));
+    return lineas;
+  }
+
+  function comprueba(lineas, sonadas) {
+    const s = new Set(sonadas), completas = [];
+    lineas.forEach((l, i) => { if (l.every(x => s.has(x))) completas.push(i + 1); });
+    const faltan = lineas.flat().filter(x => !s.has(x));
+    return { completas, faltan, bingo: !faltan.length };
+  }
+
+  // Canciones que suelen sonar hasta el primer bingo con 10 cartones
+  const estimadas = n => Math.round(n * 0.84);
+
+  g.Bingo = { DECADAS, TAMANOS, MINIMO, decada, codifica, descifra, azarReal, baraja, candidatas, bombo, carton, comprueba, estimadas };
+  if (typeof module !== 'undefined') module.exports = g.Bingo;
+})(typeof window !== 'undefined' ? window : globalThis);

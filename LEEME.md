@@ -1,0 +1,38 @@
+# Bingo Musical
+
+## Jugar
+
+**https://tabutaje.github.io/bingo-musical/**
+
+1. Abre esa dirección en el aparato que va a presentar (móvil, tablet u ordenador) y conéctalo al altavoz por Bluetooth. Pulsa **Probar sonido**.
+2. Elige décadas, idioma y duración, y pulsa **Crear partida**.
+3. Reparte los cartones con el código QR, enviando el enlace o en papel con **Imprimir**. Los jugadores solo necesitan internet.
+4. Pulsa **Empezar**. Cuando alguien cante línea o bingo, pulsa **Comprobar cartón** y escribe su número.
+
+Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas.
+
+**Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
+
+## Jugar sin publicar nada (red local)
+
+**Iniciar Bingo** abre el juego desde este PC (necesita Node.js). En ese modo los móviles deben estar en la misma wifi. Si no entran, desactiva la VPN y revisa que el cortafuegos de Windows permite Node.js.
+
+## Música
+
+El sonido son los fragmentos oficiales de 30 segundos de Apple Music y Deezer, así que hace falta internet pero no una cuenta. Están pensados para uso privado: para un bar o un acto público consulta las licencias (en España, SGAE y AGEDI-AIE) y las condiciones de Apple y Deezer.
+
+En **Música > Con mi app**, el juego elige la canción y dice en qué minuto está el estribillo; tú la pones en Spotify, Apple Music, YouTube Music o Deezer. Spotify no se maneja solo porque sus normas para desarrolladores prohíben usar su API en juegos.
+
+## Añadir canciones
+
+Añade líneas a `herramientas/canciones.txt` con el formato `año|título|artista|e` (`e` español, `i` internacional) y ejecuta:
+
+    node herramientas/actualizar.mjs
+
+Busca solo lo nuevo. Para que llegue a la web, súbelo:
+
+    git add -A
+    git commit -m "Nuevas canciones"
+    git push
+
+La web se actualiza sola en un par de minutos. Hazlo entre partidas: al cambiar la lista cambian los cartones de las partidas ya creadas.

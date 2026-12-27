@@ -1,0 +1,635 @@
+# año|título|artista|e (español) o i (internacional)|búsqueda alternativa (opcional)
+# ---- 60 ----
+1960|Quince años tiene mi amor|Dúo Dinámico|e
+1961|Quisiera ser|Dúo Dinámico|e
+1964|Flamenco|Los Brincos|e
+1966|Un sorbito de champagne|Los Brincos|e
+1967|Lola|Los Brincos|e
+1966|Black Is Black|Los Bravos|i
+1966|Yo soy aquel|Raphael|e
+1967|Mi gran noche|Raphael|e
+1967|Digan lo que digan|Raphael|e
+1968|La vida sigue igual|Julio Iglesias|e
+1968|La, la, la|Massiel|e
+1969|Vivo cantando|Salomé|e
+1969|Cuéntame|Fórmula V|e
+1965|Chica ye yé|Concha Velasco|e
+1969|María Isabel|Los Payos|e
+1969|Himno a la alegría|Miguel Ríos|e
+1965|La yenka|Johnny & Charley|e
+1969|Mi carro|Manolo Escobar|e
+1960|El porompompero|Manolo Escobar|e
+1969|Cantares|Joan Manuel Serrat|e
+1967|Adoro|Armando Manzanero|e
+1965|Il mondo|Jimmy Fontana|i
+1962|Tous les garçons et les filles|Françoise Hardy|i
+1963|Twist and Shout|The Beatles|i
+1963|She Loves You|The Beatles|i
+1964|A Hard Day's Night|The Beatles|i
+1965|Help!|The Beatles|i
+1965|Yesterday|The Beatles|i
+1966|Yellow Submarine|The Beatles|i
+1968|Hey Jude|The Beatles|i
+1968|Ob-La-Di, Ob-La-Da|The Beatles|i
+1969|Here Comes the Sun|The Beatles|i
+1965|(I Can't Get No) Satisfaction|The Rolling Stones|i
+1966|Paint It, Black|The Rolling Stones|i
+1963|Surfin' U.S.A.|The Beach Boys|i
+1966|Good Vibrations|The Beach Boys|i
+1964|Oh, Pretty Woman|Roy Orbison|i
+1961|Stand by Me|Ben E. King|i
+1967|Respect|Aretha Franklin|i
+1965|I Got You (I Feel Good)|James Brown|i
+1965|California Dreamin'|The Mamas & The Papas|i
+1967|What a Wonderful World|Louis Armstrong|i
+1966|Strangers in the Night|Frank Sinatra|i
+1969|My Way|Frank Sinatra|i
+1961|Can't Help Falling in Love|Elvis Presley|i
+1969|Suspicious Minds|Elvis Presley|i
+1963|Be My Baby|The Ronettes|i
+1966|These Boots Are Made for Walkin'|Nancy Sinatra|i
+1964|The House of the Rising Sun|The Animals|i
+1967|Light My Fire|The Doors|i
+1968|Mrs. Robinson|Simon & Garfunkel|i
+1967|Brown Eyed Girl|Van Morrison|i
+1968|Son of a Preacher Man|Dusty Springfield|i
+1968|I Heard It Through the Grapevine|Marvin Gaye|i
+1969|Proud Mary|Creedence Clearwater Revival|i
+1969|Bad Moon Rising|Creedence Clearwater Revival|i
+1969|Sugar, Sugar|The Archies|i
+1961|Let's Twist Again|Chubby Checker|i
+1961|Hit the Road Jack|Ray Charles|i
+1966|I'm a Believer|The Monkees|i
+1966|Wild Thing|The Troggs|i
+1964|You Really Got Me|The Kinks|i
+1964|My Girl|The Temptations|i
+1965|Unchained Melody|The Righteous Brothers|i
+1964|Downtown|Petula Clark|i
+1967|Happy Together|The Turtles|i
+1968|Build Me Up Buttercup|The Foundations|i
+1969|Sweet Caroline|Neil Diamond|i
+1967|Ain't No Mountain High Enough|Marvin Gaye & Tammi Terrell|i
+# ---- 70 ----
+1971|Mediterráneo|Joan Manuel Serrat|e
+1970|Te quiero, te quiero|Nino Bravo|e
+1972|Libre|Nino Bravo|e
+1972|Un beso y una flor|Nino Bravo|e
+1973|Eva María|Fórmula V|e
+1974|La fiesta de Blas|Fórmula V|e
+1972|Vacaciones de verano|Fórmula V|e
+1973|Eres tú|Mocedades|e
+1974|Tómame o déjame|Mocedades|e
+1975|Un ramito de violetas|Cecilia|e
+1974|Porque te vas|Jeanette|e
+1971|Soy rebelde|Jeanette|e
+1970|Achilipú|Dolores Vargas|e
+1973|Que viva España|Manolo Escobar|e
+1971|Borriquito|Peret|e
+1973|Entre dos aguas|Paco de Lucía|e
+1976|Libertad sin ira|Jarcha|e
+1975|El jardín prohibido|Sandro Giacobbe|e
+1978|Vivir así es morir de amor|Camilo Sesto|e
+1971|Algo de mí|Camilo Sesto|e
+1977|Gavilán o paloma|Pablo Abraira|e
+1974|Te estoy amando locamente|Las Grecas|e
+1975|Saca el güisqui, Cheli|Desmadre 75|e|Saca el guisky cheli
+1977|Soy un truhán, soy un señor|Julio Iglesias|e
+1979|Un velero llamado libertad|José Luis Perales|e
+1978|Pedro Navaja|Rubén Blades & Willie Colón|e
+1977|Amigo|Roberto Carlos|e
+1977|Fiesta|Raffaella Carrà|e
+1978|Hay que venir al sur|Raffaella Carrà|e
+1977|Ti amo|Umberto Tozzi|i
+1979|Gloria|Umberto Tozzi|i
+1974|Waterloo|ABBA|i
+1975|Mamma Mia|ABBA|i
+1976|Dancing Queen|ABBA|i
+1979|Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA|i
+1975|Bohemian Rhapsody|Queen|i
+1976|Somebody to Love|Queen|i
+1977|We Will Rock You|Queen|i
+1977|We Are the Champions|Queen|i
+1978|Don't Stop Me Now|Queen|i
+1977|Stayin' Alive|Bee Gees|i
+1977|Night Fever|Bee Gees|i
+1978|I Will Survive|Gloria Gaynor|i
+1978|Y.M.C.A.|Village People|i
+1976|Daddy Cool|Boney M.|i
+1978|Rasputin|Boney M.|i
+1978|Rivers of Babylon|Boney M.|i
+1970|Let It Be|The Beatles|i
+1971|Imagine|John Lennon|i
+1971|Stairway to Heaven|Led Zeppelin|i
+1972|Smoke on the Water|Deep Purple|i
+1979|Another Brick in the Wall, Pt. 2|Pink Floyd|i
+1976|Hotel California|Eagles|i
+1979|Highway to Hell|AC/DC|i
+1972|Superstition|Stevie Wonder|i
+1970|Your Song|Elton John|i
+1972|Rocket Man|Elton John|i
+1970|Bridge over Troubled Water|Simon & Garfunkel|i
+1973|Killing Me Softly with His Song|Roberta Flack|i
+1978|September|Earth, Wind & Fire|i
+1978|Le Freak|Chic|i
+1979|Hot Stuff|Donna Summer|i
+1979|Don't Stop 'Til You Get Enough|Michael Jackson|i
+1978|Heart of Glass|Blondie|i
+1979|My Sharona|The Knack|i
+1978|Roxanne|The Police|i
+1978|Sultans of Swing|Dire Straits|i
+1978|Baker Street|Gerry Rafferty|i
+1978|Is This Love|Bob Marley & The Wailers|i
+1970|ABC|The Jackson 5|i
+1972|Starman|David Bowie|i
+1977|"Heroes"|David Bowie|i
+1971|Take Me Home, Country Roads|John Denver|i
+1974|Kung Fu Fighting|Carl Douglas|i
+1978|You're the One That I Want|John Travolta & Olivia Newton-John|i
+1978|Summer Nights|John Travolta & Olivia Newton-John|i
+1977|Dreams|Fleetwood Mac|i
+1979|Video Killed the Radio Star|The Buggles|i
+1978|Born to Be Alive|Patrick Hernandez|i
+# ---- 80 ----
+1981|Hoy no me puedo levantar|Mecano|e
+1982|Me colé en una fiesta|Mecano|e
+1982|Maquillaje|Mecano|e
+1986|Hijo de la luna|Mecano|e
+1986|Cruz de navajas|Mecano|e
+1988|Mujer contra mujer|Mecano|e
+1988|La fuerza del destino|Mecano|e
+1984|Ni tú ni nadie|Alaska y Dinarama|e
+1986|A quién le importa|Alaska y Dinarama|e
+1982|Bailando|Alaska y los Pegamoides|e
+1984|Escuela de calor|Radio Futura|e
+1987|La negra flor|Radio Futura|e
+1980|Chica de ayer|Nacha Pop|e
+1985|Devuélveme a mi chica|Hombres G|e
+1985|Venezia|Hombres G|e
+1986|Marta tiene un marcapasos|Hombres G|e
+1986|Cien gaviotas|Duncan Dhu|e
+1987|En algún lugar|Duncan Dhu|e
+1983|Cadillac solitario|Loquillo y Trogloditas|e
+1987|Camino Soria|Gabinete Caligari|e
+1989|La culpa fue del cha-cha-chá|Gabinete Caligari|e
+1980|Déjame|Los Secretos|e
+1983|No mires a los ojos de la gente|Golpes Bajos|e
+1988|Sabor de amor|Danza Invisible|e
+1986|Insurrección|El Último de la Fila|e
+1989|No me importa nada|Luz Casal|e
+1982|Bienvenidos|Miguel Ríos|e
+1980|Santa Lucía|Miguel Ríos|e
+1988|Eloise|Tino Casal|e
+1983|Embrujada|Tino Casal|e
+1984|Lobo-hombre en París|La Unión|e
+1986|Mi agüita amarilla|Los Toreros Muertos|e
+1981|Como una ola|Rocío Jurado|e
+1985|Se nos rompió el amor|Rocío Jurado|e
+1985|Marinero de luces|Isabel Pantoja|e
+1982|¿Y cómo es él?|José Luis Perales|e
+1986|La Puerta de Alcalá|Ana Belén & Víctor Manuel|e
+1980|Pongamos que hablo de Madrid|Joaquín Sabina|e
+1985|Princesa|Joaquín Sabina|e
+1988|Resistiré|Dúo Dinámico|e
+1984|Amante bandido|Miguel Bosé|e
+1980|Don Diablo|Miguel Bosé|e
+1988|El chiringuito|Georgie Dann|e
+1981|El baile de los pajaritos|María Jesús y su Acordeón|e
+1983|Vamos a la playa|Righeira|e
+1988|La incondicional|Luis Miguel|e
+1983|No controles|Olé Olé|e
+1982|Billie Jean|Michael Jackson|i
+1982|Thriller|Michael Jackson|i
+1982|Beat It|Michael Jackson|i
+1984|Like a Virgin|Madonna|i
+1986|La isla bonita|Madonna|i
+1989|Like a Prayer|Madonna|i
+1980|Another One Bites the Dust|Queen|i
+1984|I Want to Break Free|Queen|i
+1984|Radio Ga Ga|Queen|i
+1983|Girls Just Want to Have Fun|Cyndi Lauper|i
+1985|Take On Me|a-ha|i
+1983|Sweet Dreams (Are Made of This)|Eurythmics|i
+1983|Every Breath You Take|The Police|i
+1982|Africa|TOTO|i
+1982|Eye of the Tiger|Survivor|i
+1986|The Final Countdown|Europe|i
+1986|Livin' on a Prayer|Bon Jovi|i
+1987|Sweet Child o' Mine|Guns N' Roses|i
+1987|I Wanna Dance with Somebody|Whitney Houston|i
+1984|Wake Me Up Before You Go-Go|Wham!|i
+1984|Careless Whisper|George Michael|i
+1987|Never Gonna Give You Up|Rick Astley|i
+1984|Footloose|Kenny Loggins|i
+1984|Ghostbusters|Ray Parker Jr.|i
+1983|Flashdance... What a Feeling|Irene Cara|i
+1987|(I've Had) The Time of My Life|Bill Medley & Jennifer Warnes|i
+1984|I Just Called to Say I Love You|Stevie Wonder|i
+1981|Just Can't Get Enough|Depeche Mode|i
+1987|With or Without You|U2|i
+1985|Money for Nothing|Dire Straits|i
+1989|The Best|Tina Turner|i
+1984|What's Love Got to Do with It|Tina Turner|i
+1983|Total Eclipse of the Heart|Bonnie Tyler|i
+1981|Don't Stop Believin'|Journey|i
+1980|Back in Black|AC/DC|i
+1984|Summer of '69|Bryan Adams|i
+1985|Tarzan Boy|Baltimora|i
+1984|Live Is Life|Opus|i
+1989|Lambada|Kaoma|i
+1984|You're My Heart, You're My Soul|Modern Talking|i
+1985|Don't You (Forget About Me)|Simple Minds|i
+1984|Forever Young|Alphaville|i
+1987|It's a Sin|Pet Shop Boys|i
+1988|Don't Worry, Be Happy|Bobby McFerrin|i
+1984|Purple Rain|Prince|i
+1984|Born in the U.S.A.|Bruce Springsteen|i
+# ---- 90 ----
+1993|Macarena|Los del Río|e
+1991|20 de abril|Celtas Cortos|e
+1990|Entre dos tierras|Héroes del Silencio|e
+1990|Maldito duende|Héroes del Silencio|e
+1991|Chiquilla|Seguridad Social|e
+1991|Cómo hemos cambiado|Presuntos Implicados|e
+1991|Bailar pegados|Sergio Dalma|e
+1991|Historias de amor|OBK|e
+1991|El 7 de septiembre|Mecano|e
+1991|Una rosa es una rosa|Mecano|e
+1993|Sin documentos|Los Rodríguez|e
+1997|Corazón partío|Alejandro Sanz|e
+1991|Pisando fuerte|Alejandro Sanz|e
+1996|Lo echamos a suertes|Ella Baila Sola|e
+1999|La raja de tu falda|Estopa|e
+1999|Tu calorro|Estopa|e
+1999|Como Camarón|Estopa|e
+1996|So payaso|Extremoduro|e
+1999|19 días y 500 noches|Joaquín Sabina|e
+1992|Y nos dieron las diez|Joaquín Sabina|e
+1991|Piensa en mí|Luz Casal|e
+1998|Cuéntame al oído|La Oreja de Van Gogh|e
+1996|La flaca|Jarabe de Palo|e
+1998|Depende|Jarabe de Palo|e
+1995|Estoy aquí|Shakira|e
+1998|Ciega, sordomuda|Shakira|e
+1999|Bailamos|Enrique Iglesias|e
+1995|María|Ricky Martin|e
+1998|La copa de la vida|Ricky Martin|e
+1999|Livin' la vida loca|Ricky Martin|e
+1998|Salomé|Chayanne|e
+1993|La gota fría|Carlos Vives|e
+1990|La bilirrubina|Juan Luis Guerra 4.40|e
+1990|Burbujas de amor|Juan Luis Guerra 4.40|e
+1993|Mi tierra|Gloria Estefan|e
+1992|Oye mi amor|Maná|e
+1997|En el muelle de San Blas|Maná|e
+1998|Suavemente|Elvis Crespo|e
+1994|Lágrimas de amor|Camela|e
+1993|Matador|Los Fabulosos Cadillacs|e
+1997|Desátame|Mónica Naranjo|e
+1993|Desesperada|Marta Sánchez|e
+1996|A fuego lento|Rosana|e
+1998|Pájaros de barro|Manolo García|e
+1994|La soledad|Laura Pausini|e
+1996|La cosa más bella|Eros Ramazzotti|e
+1991|Así me gusta a mí|Chimo Bayo|e
+1992|Escándalo|Raphael|e
+1998|Noches de bohemia|Navajita Plateá|e
+1992|Amigos para siempre|Los Manolos|e
+1990|Bandido|Azúcar Moreno|e
+1991|Smells Like Teen Spirit|Nirvana|i
+1992|I Will Always Love You|Whitney Houston|i
+1996|Wannabe|Spice Girls|i
+1997|Everybody (Backstreet's Back)|Backstreet Boys|i
+1999|I Want It That Way|Backstreet Boys|i
+1998|...Baby One More Time|Britney Spears|i
+1997|My Heart Will Go On|Céline Dion|i
+1995|Wonderwall|Oasis|i
+1997|Song 2|Blur|i
+1992|Creep|Radiohead|i
+1994|Zombie|The Cranberries|i
+1991|Losing My Religion|R.E.M.|i
+1990|Enjoy the Silence|Depeche Mode|i
+1997|Barbie Girl|Aqua|i
+1998|Blue (Da Ba Dee)|Eiffel 65|i
+1998|Believe|Cher|i
+1990|U Can't Touch This|MC Hammer|i
+1990|Ice Ice Baby|Vanilla Ice|i
+1993|What Is Love|Haddaway|i
+1992|Rhythm Is a Dancer|Snap!|i
+1993|The Rhythm of the Night|Corona|i
+1993|No Limit|2 Unlimited|i
+1998|Boom, Boom, Boom, Boom!!|Vengaboys|i
+1996|Freed from Desire|Gala|i
+1992|All That She Wants|Ace of Base|i
+1992|What's Up?|4 Non Blondes|i
+1995|Ironic|Alanis Morissette|i
+1997|Torn|Natalie Imbruglia|i
+1997|Bitter Sweet Symphony|The Verve|i
+1991|Under the Bridge|Red Hot Chili Peppers|i
+1999|Californication|Red Hot Chili Peppers|i
+1991|Nothing Else Matters|Metallica|i
+1998|I Don't Want to Miss a Thing|Aerosmith|i
+1991|Black or White|Michael Jackson|i
+1995|Don't Speak|No Doubt|i
+1995|Gangsta's Paradise|Coolio|i
+1997|Men in Black|Will Smith|i
+1999|Mambo No. 5|Lou Bega|i
+1991|Joyride|Roxette|i
+1990|Wind of Change|Scorpions|i
+1990|Nothing Compares 2 U|Sinéad O'Connor|i
+1999|Smooth|Santana & Rob Thomas|i
+1994|Basket Case|Green Day|i
+1997|Around the World|Daft Punk|i
+1997|Tubthumping|Chumbawamba|i
+1993|I Like to Move It|Reel 2 Real|i
+1997|Devil Came to Me|Dover|i
+# ---- 2000 ----
+2002|Aserejé|Las Ketchup|e
+2000|La playa|La Oreja de Van Gogh|e
+2003|Rosas|La Oreja de Van Gogh|e
+2003|Puedes contar conmigo|La Oreja de Van Gogh|e
+2006|Muñeca de trapo|La Oreja de Van Gogh|e
+2002|Sin ti no soy nada|Amaral|e
+2005|El universo sobre mí|Amaral|e
+2005|Días de verano|Amaral|e
+2001|Vino tinto|Estopa|e
+2005|Zapatillas|El Canto del Loco|e
+2002|La madre de José|El Canto del Loco|e
+2002|Ave María|David Bisbal|e
+2004|Bulería|David Bisbal|e
+2002|Cuando tú vas|Chenoa|e
+2002|Europe's Living a Celebration|Rosa|e
+2004|Malo|Bebe|e
+2005|Caminando por la vida|Melendi|e
+2003|Soldadito marinero|Fito & Fitipaldis|e
+2003|La casa por el tejado|Fito & Fitipaldis|e
+2006|Por la boca vive el pez|Fito & Fitipaldis|e
+2002|A Dios le pido|Juanes|e
+2004|La camisa negra|Juanes|e
+2001|Suerte|Shakira|e
+2005|La tortura|Shakira & Alejandro Sanz|e
+2009|Loba|Shakira|e
+2004|Gasolina|Daddy Yankee|e
+2001|Dile que la quiero|David Civera|e
+2001|Yo quiero bailar|Sonia & Selena|e
+2000|Sueño su boca|Raúl|e
+2001|El baile del gorila|Melody|e
+2005|Princesas|Pereza|e
+2009|Lady Madrid|Pereza|e
+2009|Moving|Macaco|e
+2006|Pa' mi guerrera|Huecco|e
+2002|Ahí estás tú|Chambao|e
+2008|Tenía tanto que darte|Nena Daconte|e
+2005|Esta soy yo|El Sueño de Morfeo|e
+2003|Son de amores|Andy & Lucas|e
+2001|Sin miedo a nada|Álex Ubago|e
+2002|Torero|Chayanne|e
+2006|Ni una sola palabra|Paulina Rubio|e
+2008|Colgando en tus manos|Carlos Baute & Marta Sánchez|e
+2002|Obsesión|Aventura|e
+2000|La bomba|King África|e
+2000|Sobreviviré|Mónica Naranjo|e
+2006|Nada que perder|Pignoise|e
+2006|Me voy|Julieta Venegas|e
+2001|Me gustas tú|Manu Chao|e
+2008|Quiero ser|Amaia Montero|e
+2003|Bonito|Jarabe de Palo|e
+2009|El secreto de las tortugas|Maldita Nerea|e
+2006|Hips Don't Lie|Shakira & Wyclef Jean|i
+2003|Crazy in Love|Beyoncé & JAY-Z|i
+2008|Single Ladies (Put a Ring on It)|Beyoncé|i
+2002|Lose Yourself|Eminem|i
+2007|Umbrella|Rihanna & JAY-Z|i
+2007|Don't Stop the Music|Rihanna|i
+2008|Poker Face|Lady Gaga|i
+2009|Bad Romance|Lady Gaga|i
+2009|I Gotta Feeling|Black Eyed Peas|i
+2003|Where Is the Love?|Black Eyed Peas|i
+2000|Yellow|Coldplay|i
+2008|Viva la Vida|Coldplay|i
+2006|Rehab|Amy Winehouse|i
+2006|Back to Black|Amy Winehouse|i
+2003|Toxic|Britney Spears|i
+2000|Oops!... I Did It Again|Britney Spears|i
+2001|Can't Get You Out of My Head|Kylie Minogue|i
+2001|Murder on the Dancefloor|Sophie Ellis-Bextor|i
+2003|Bring Me to Life|Evanescence|i
+2000|In the End|Linkin Park|i
+2003|Seven Nation Army|The White Stripes|i
+2003|Mr. Brightside|The Killers|i
+2006|Crazy|Gnarls Barkley|i
+2003|Hey Ya!|Outkast|i
+2003|Dragostea Din Tei|O-Zone|i
+2000|One More Time|Daft Punk|i
+2000|It's My Life|Bon Jovi|i
+2002|Complicated|Avril Lavigne|i
+2004|You're Beautiful|James Blunt|i
+2008|I Kissed a Girl|Katy Perry|i
+2005|Feel Good Inc.|Gorillaz|i
+2008|Sex on Fire|Kings of Leon|i
+2004|Boulevard of Broken Dreams|Green Day|i
+2008|I'm Yours|Jason Mraz|i
+2003|In da Club|50 Cent|i
+2002|All the Things She Said|t.A.T.u.|i
+2008|Love Story|Taylor Swift|i|Love Story (Taylor's Version)
+2009|When Love Takes Over|David Guetta & Kelly Rowland|i
+2002|A Thousand Miles|Vanessa Carlton|i
+2009|Party in the U.S.A.|Miley Cyrus|i
+# ---- 2010 ----
+2017|Despacito|Luis Fonsi & Daddy Yankee|e
+2014|Bailando|Enrique Iglesias & Gente de Zona|e
+2016|Duele el corazón|Enrique Iglesias & Wisin|e
+2010|Solamente tú|Pablo Alborán|e
+2017|Saturno|Pablo Alborán|e
+2018|Malamente|ROSALÍA|e
+2019|Con altura|ROSALÍA & J Balvin|e
+2017|Mala mujer|C. Tangana|e
+2018|Lo malo|Aitana & Ana Guerra|e
+2018|Vas a quedarte|Aitana|e
+2018|Teléfono|Aitana|e
+2017|Besos en guerra|Morat & Juanes|e
+2015|Cómo te atreves|Morat|e
+2015|El mismo sol|Álvaro Soler|e
+2016|Sofia|Álvaro Soler|e
+2018|La cintura|Álvaro Soler|e
+2013|Vivir mi vida|Marc Anthony|e
+2011|Bailando por ahí|Juan Magán|e
+2012|Pan y mantequilla|Efecto Pasillo|e
+2013|Cero|Dani Martín|e
+2014|Terriblemente cruel|Leiva|e
+2012|La mujer de verde|IZAL|e
+2018|Qué bonito es querer|Manuel Carrasco|e
+2010|Blanco y negro|Malú|e
+2015|Mi héroe|Antonio Orozco|e
+2016|Destino o casualidad|Melendi & Ha*Ash|e
+2012|Tu jardín con enanitos|Melendi|e
+2017|Felices los 4|Maluma|e
+2017|Mi gente|J Balvin & Willy William|e
+2015|Ginza|J Balvin|e
+2015|El perdón|Nicky Jam & Enrique Iglesias|e
+2017|El amante|Nicky Jam|e
+2012|Limbo|Daddy Yankee|e
+2018|Dura|Daddy Yankee|e
+2019|Con calma|Daddy Yankee & Snow|e
+2016|Reggaetón lento|CNCO|e
+2016|La bicicleta|Carlos Vives & Shakira|e
+2010|Waka Waka (Esto es África)|Shakira|e
+2010|Loca|Shakira|e
+2016|Chantaje|Shakira & Maluma|e
+2010|Danza Kuduro|Don Omar & Lucenzo|e
+2015|La gozadera|Gente de Zona & Marc Anthony|e
+2018|Sin pijama|Becky G & Natti Natasha|e
+2016|Me rehúso|Danny Ocean|e
+2011|¡Corre!|Jesse & Joy|e
+2018|Ya no quiero ná|Lola Indigo|e
+2018|Calma (Remix)|Pedro Capó & Farruko|e
+2016|Traicionera|Sebastián Yatra|e
+2017|La puerta violeta|Rozalén|e
+2018|Lo siento|Beret|e
+2019|Tutu|Camilo & Pedro Capó|e
+2019|Tusa|KAROL G & Nicki Minaj|e
+2011|Ai se eu te pego|Michel Teló|i
+2010|Rolling in the Deep|Adele|i
+2011|Someone Like You|Adele|i
+2015|Hello|Adele|i
+2014|Thinking Out Loud|Ed Sheeran|i
+2017|Shape of You|Ed Sheeran|i
+2017|Perfect|Ed Sheeran|i
+2014|Uptown Funk|Mark Ronson & Bruno Mars|i
+2010|Just the Way You Are|Bruno Mars|i
+2012|Locked out of Heaven|Bruno Mars|i
+2013|Happy|Pharrell Williams|i
+2013|Get Lucky|Daft Punk & Pharrell Williams|i
+2011|Call Me Maybe|Carly Rae Jepsen|i
+2012|Gangnam Style|PSY|i
+2011|Levels|Avicii|i
+2013|Wake Me Up|Avicii|i
+2010|Firework|Katy Perry|i
+2013|Roar|Katy Perry|i
+2011|Moves Like Jagger|Maroon 5 & Christina Aguilera|i
+2014|Sugar|Maroon 5|i
+2011|Party Rock Anthem|LMFAO|i
+2011|Somebody That I Used to Know|Gotye & Kimbra|i
+2017|Believer|Imagine Dragons|i
+2013|Counting Stars|OneRepublic|i
+2011|What Makes You Beautiful|One Direction|i
+2014|Shake It Off|Taylor Swift|i|Shake It Off (Taylor's Version)
+2013|Wrecking Ball|Miley Cyrus|i
+2013|All of Me|John Legend|i
+2013|Take Me to Church|Hozier|i
+2014|Chandelier|Sia|i
+2010|Baby|Justin Bieber|i
+2015|Sorry|Justin Bieber|i
+2015|Lean On|Major Lazer & DJ Snake|i
+2017|New Rules|Dua Lipa|i
+2019|Don't Start Now|Dua Lipa|i
+2019|bad guy|Billie Eilish|i
+2018|Shallow|Lady Gaga & Bradley Cooper|i
+2019|Señorita|Shawn Mendes & Camila Cabello|i
+2017|Havana|Camila Cabello|i
+2019|Blinding Lights|The Weeknd|i
+2019|Dance Monkey|Tones And I|i
+2018|Someone You Loved|Lewis Capaldi|i
+2011|We Found Love|Rihanna & Calvin Harris|i
+2012|Diamonds|Rihanna|i
+2012|Let Her Go|Passenger|i
+2013|Let It Go|Idina Menzel|i
+2011|Give Me Everything|Pitbull & Ne-Yo|i
+2016|One Dance|Drake|i
+# ---- 2020 ----
+2020|Tú me dejaste de querer|C. Tangana|e
+2020|Demasiadas mujeres|C. Tangana|e
+2020|DÁKITI|Bad Bunny & JHAYCO|e
+2020|Vida de rico|Camilo|e
+2020|Hawái|Maluma|e
+2020|BICHOTA|KAROL G|e
+2021|Todo de ti|Rauw Alejandro|e
+2021|Tacones rojos|Sebastián Yatra|e
+2021|Ay mamá|Rigoberta Bandini|e
+2021|SloMo|Chanel|e
+2021|Música ligera|Ana Mena|e
+2021|La niña de la escuela|Lola Indigo, TINI & Belinda|e
+2021|El fin del mundo|La La Love You & Axolotes Mexicanos|e
+2022|Quédate (BZRP Session 52)|Bizarrap & Quevedo|e|Quevedo: Bzrp Music Sessions, Vol. 52
+2022|DESPECHÁ|ROSALÍA|e
+2022|SAOKO|ROSALÍA|e
+2022|Tití me preguntó|Bad Bunny|e
+2022|Ojitos lindos|Bad Bunny & Bomba Estéreo|e
+2022|PROVENZA|KAROL G|e
+2022|La bachata|Manuel Turizo|e
+2022|Formentera|Aitana & Nicki Nicole|e
+2022|Las 12|Ana Mena & Belinda|e
+2022|Te felicito|Shakira & Rauw Alejandro|e
+2022|Si no estás|Íñigo Quintero|e
+2023|Shakira (BZRP Session 53)|Bizarrap & Shakira|e|Shakira: Bzrp Music Sessions, Vol. 53
+2023|TQG|KAROL G & Shakira|e
+2023|LALA|Myke Towers|e
+2023|Columbia|Quevedo|e
+2023|Ella baila sola|Eslabon Armado & Peso Pluma|e
+2023|Los ángeles|Aitana|e
+2023|LAS BABYS|Aitana|e
+2023|El tonto|Lola Indigo & Quevedo|e
+2023|Madrid City|Ana Mena|e
+2023|ZORRA|Nebulossa|e
+2023|LUNA|Feid & ATL Jacob|e
+2024|Si antes te hubiera conocido|KAROL G|e
+2024|GRAN VÍA|Quevedo & Aitana|e
+2024|LA REINA|Lola Indigo|e
+2024|ESA DIVA|Melody|e
+2025|DtMF|Bad Bunny|e
+2025|BAILE INoLVIDABLE|Bad Bunny|e
+2025|NUEVAYoL|Bad Bunny|e
+2025|La Plena (W Sound 05)|W Sound, Beéle & Ovy On The Drums|e
+2025|SUPERESTRELLA|Aitana|e
+2025|6 de febrero|Aitana|e
+2025|Me has invitado a bailar|Dani Fernández|e
+2025|La Perla|ROSALÍA & Yahritza y su Esencia|e
+2025|Berghain|ROSALÍA, Björk & Yves Tumor|e
+2025|Dardos|Romeo Santos & Prince Royce|e
+2026|LA GRACIOSA|Quevedo & Elvis Crespo|e
+2026|AL GOLPITO|Quevedo & Nueva Línea|e
+2026|KOKO|Omar Courtz|e
+2026|BbY WOW|KAROL G, Judeline & rusowsky|e
+2026|pa ti toa <3|Ana Mena & Lola Indigo|e
+2026|RETRICA|Lucho RK|e
+2026|Dai Dai|Shakira|e
+2020|Dynamite|BTS|i
+2020|Levitating|Dua Lipa|i
+2020|Save Your Tears|The Weeknd|i
+2020|Heat Waves|Glass Animals|i
+2019|Watermelon Sugar|Harry Styles|i
+2020|Head & Heart|Joel Corry & MNEK|i
+2021|good 4 u|Olivia Rodrigo|i
+2021|drivers license|Olivia Rodrigo|i
+2021|ZITTI E BUONI|Måneskin|i
+2021|I WANNA BE YOUR SLAVE|Måneskin|i
+2021|Cold Heart (PNAU Remix)|Elton John & Dua Lipa|i
+2021|Bad Habits|Ed Sheeran|i
+2021|Shivers|Ed Sheeran|i
+2022|As It Was|Harry Styles|i
+2022|Anti-Hero|Taylor Swift|i
+2022|Unholy|Sam Smith & Kim Petras|i
+2022|Calm Down|Rema & Selena Gomez|i
+2022|I'm Good (Blue)|David Guetta & Bebe Rexha|i
+2022|End of Beginning|Djo|i
+2023|Flowers|Miley Cyrus|i
+2023|Houdini|Dua Lipa|i
+2023|Lose Control|Teddy Swims|i
+2024|Beautiful Things|Benson Boone|i
+2024|Espresso|Sabrina Carpenter|i
+2024|BIRDS OF A FEATHER|Billie Eilish|i
+2024|Good Luck, Babe!|Chappell Roan|i
+2024|TEXAS HOLD 'EM|Beyoncé|i
+2024|Not Like Us|Kendrick Lamar|i
+2024|Die With A Smile|Lady Gaga & Bruno Mars|i
+2024|APT.|ROSÉ & Bruno Mars|i
+2024|Messy|Lola Young|i
+2025|Abracadabra|Lady Gaga|i
+2025|Ordinary|Alex Warren|i
+2025|Golden|HUNTR/X|i
+2025|The Fate of Ophelia|Taylor Swift|i
+2025|Opalite|Taylor Swift|i
+2025|Man I Need|Olivia Dean|i
+2025|So Easy (To Fall in Love)|Olivia Dean|i
+2025|Dracula|Tame Impala|i
+2026|I Just Might|Bruno Mars|i
+2026|drop dead|Olivia Rodrigo|i

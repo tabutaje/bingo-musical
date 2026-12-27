@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bingo Musical</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Bingo con canciones desde los 60 hasta hoy.">
+<meta name="theme-color" content="#c81e3a">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- Portada -->
+<main id="v-inicio" class="vista portada" hidden>
+  <div class="portada-disco" aria-hidden="true"><div class="disco"><div class="etiqueta"><b>15</b><span>canciones</span></div></div></div>
+  <div class="portada-texto">
+    <h1>Bingo Musical</h1>
+    <p>En lugar de números, suenan canciones desde los 60 hasta hoy. Un aparato conectado al altavoz y un cartón para cada jugador.</p>
+    <button id="b-presentar" class="boton oro grande">Presentar una partida</button>
+    <button id="b-reanudar" class="boton claro grande" hidden>Seguir la partida anterior</button>
+    <form id="f-unirse">
+      <label for="i-codigo">¿Te han dado un código? Coge tu cartón</label>
+      <div class="fila"><input id="i-codigo" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="Código de 7 letras"><button class="boton claro">Entrar</button></div>
+      <p id="e-codigo" class="error" role="alert"></p>
+    </form>
+  </div>
+</main>
+
+<!-- Preparar partida -->
+<main id="v-preparar" class="vista panel" hidden>
+  <header class="cab"><button class="volver" data-ir="inicio">Volver</button><h1>Prepara la partida</h1></header>
+  <div class="ajustes">
+    <fieldset><legend>Décadas</legend><div id="o-decadas" class="chips"></div></fieldset>
+    <fieldset><legend>Canciones</legend><div id="o-idioma" class="segmento"></div></fieldset>
+    <fieldset><legend>Duración</legend><div id="o-tamano" class="segmento"></div><p id="t-tamano" class="nota"></p></fieldset>
+    <fieldset><legend>Fragmento de cada canción</legend><div id="o-segundos" class="segmento"></div></fieldset>
+    <fieldset><legend>Siguiente canción</legend><div id="o-ritmo" class="segmento"></div></fieldset>
+    <fieldset><legend>Título en pantalla</legend><div id="o-revelar" class="segmento"></div></fieldset>
+    <fieldset><legend>Música</legend><div id="o-fuente" class="segmento"></div><p id="t-fuente" class="nota"></p></fieldset>
+    <fieldset><legend>Altavoz</legend><button id="b-altavoz" class="boton claro">Probar sonido</button><p class="nota">Empareja este aparato con el altavoz en los ajustes de Bluetooth y pulsa. Si oyes la melodía por el altavoz, está listo.</p></fieldset>
+  </div>
+  <footer class="pie"><p id="t-resumen"></p><button id="b-crear" class="boton grande">Crear partida</button></footer>
+</main>
+
+<!-- Presentador -->
+<main id="v-partida" class="vista partida" hidden>
+  <header class="cab roja">
+    <button class="volver" id="b-salir">Salir</button>
+    <span class="codigo">Partida <b id="t-codigo"></b></span>
+    <nav><button id="b-cartones" class="boton claro">Cartones</button><button id="b-comprobar" class="boton claro">Comprobar cartón</button></nav>
+  </header>
+  <section class="escena">
+    <div class="tocadiscos">
+      <svg class="aro" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle id="aro" cx="100" cy="100" r="96" pathLength="100"/></svg>
+      <div id="disco" class="disco"><div class="etiqueta"><b id="t-num">–</b><span id="t-de"></span></div></div>
+    </div>
+    <div class="mando">
+      <div id="cartel" class="cartel" aria-live="polite"></div>
+      <div class="botones">
+        <button id="b-play" class="boton oro grande"></button>
+        <button id="b-sig" class="boton claro grande">Siguiente</button>
+      </div>
+      <div class="botones menor">
+        <button id="b-rep" class="boton linea">Repetir</button>
+        <button id="b-otro" class="boton linea">Otro fragmento</button>
+        <button id="b-rev" class="boton linea">Mostrar título</button>
+      </div>
+      <div id="enlaces" class="enlaces"></div>
+      <p id="aviso" class="aviso" role="status"></p>
+    </div>
+  </section>
+  <section class="historial"><h2>Han sonado <span id="t-sonadas"></span></h2><ol id="lista"></ol></section>
+</main>
+
+<!-- Jugador -->
+<main id="v-carton" class="vista jugador" hidden>
+  <header class="cab"><button class="volver" data-ir="inicio">Salir</button><h1>Cartón <b id="c-num"></b></h1><span class="codigo">Partida <b id="c-codigo"></b></span></header>
+  <div id="c-carton"></div>
+  <p id="c-canta" class="canta" role="status"></p>
+  <footer class="pie-jugador">
+    <div id="o-marca" class="segmento"></div>
+    <button id="b-limpiar" class="boton claro">Quitar marcas</button>
+    <button id="b-otrocarton" class="boton claro">Otro cartón</button>
+  </footer>
+</main>
+
+<dialog id="d-cartones">
+  <form method="dialog"><button class="volver">Cerrar</button></form>
+  <h2>Reparte los cartones</h2>
+  <div class="reparto">
+    <section id="r-movil"><h3>En el móvil</h3><div id="qr"></div><p id="t-qr"></p><button id="b-copiar" class="boton claro" type="button">Copiar enlace</button></section>
+    <section><h3>En papel</h3><p>Dos cartones por hoja A4, todos distintos y numerados.</p>
+      <label for="i-cuantos">¿Cuántos cartones?</label><div class="fila"><input id="i-cuantos" type="number" min="1" max="200" value="10" inputmode="numeric"><button id="b-imprimir" class="boton" type="button">Imprimir</button></div></section>
+  </div>
+</dialog>
+
+<dialog id="d-comprobar">
+  <form method="dialog"><button class="volver">Cerrar</button></form>
+  <h2>Comprobar cartón</h2>
+  <form id="f-comprobar" class="fila"><input id="i-num" type="number" min="1" max="99999" inputmode="numeric" placeholder="Número del cartón" aria-label="Número del cartón"><button class="boton">Comprobar</button></form>
+  <p id="veredicto" role="status"></p><div id="v-comprobado"></div>
+</dialog>
+
+<dialog id="d-confirmar"><p id="t-confirmar"></p><form method="dialog" class="fila"><button class="boton claro" value="no">Cancelar</button><button class="boton" value="si" id="b-si"></button></form></dialog>
+
+<div id="impresion"></div>
+<audio id="audio" preload="auto"></audio>
+
+<script src="catalogo.js"></script>
+<script src="nucleo.js"></script>
+<script src="qr.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

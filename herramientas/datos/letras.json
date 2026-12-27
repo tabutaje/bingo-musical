@@ -1,0 +1,5004 @@
+{
+ "Flamenco|Los Brincos": {
+  "id": 33308847,
+  "d": 123,
+  "e": 92.7,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Lola|Los Brincos": {
+  "id": 29841729,
+  "d": 152,
+  "e": 98,
+  "r": 0.14,
+  "sd": 11.7,
+  "t": 1
+ },
+ "Un sorbito de champagne|Los Brincos": {
+  "id": 30430780,
+  "d": 170,
+  "e": 16,
+  "r": 0.8,
+  "sd": 0,
+  "t": 0
+ },
+ "Quisiera ser|Dúo Dinámico": {
+  "id": 8440587,
+  "d": 174,
+  "e": 144.7,
+  "r": 0.64,
+  "sd": 6.1,
+  "t": 1
+ },
+ "Quince años tiene mi amor|Dúo Dinámico": {
+  "id": 32752689,
+  "d": 149,
+  "e": 123,
+  "r": 0.71,
+  "sd": 3,
+  "t": 1
+ },
+ "Vivo cantando|Salomé": {
+  "id": 9201182,
+  "d": 130,
+  "e": 42.8,
+  "r": 0.88,
+  "sd": 8.7,
+  "t": 1
+ },
+ "La, la, la|Massiel": {
+  "id": 9090410,
+  "d": 154,
+  "e": 49.6,
+  "r": 1,
+  "sd": 0.6,
+  "t": 1
+ },
+ "Cuéntame|Fórmula V": {
+  "id": 15406296,
+  "d": 168,
+  "e": 139.4,
+  "r": 0.27,
+  "sd": 1.5,
+  "t": 1
+ },
+ "Black Is Black|Los Bravos": {
+  "id": 8261531,
+  "d": 176,
+  "e": 153.8,
+  "r": 0.44,
+  "sd": 0,
+  "t": 0
+ },
+ "Yo soy aquel|Raphael": {
+  "id": 29679461,
+  "d": 158,
+  "e": 41.9,
+  "r": 0.75,
+  "sd": 0,
+  "t": 0
+ },
+ "María Isabel|Los Payos": {
+  "id": 12580635,
+  "d": 199,
+  "e": 38.6,
+  "r": 0.83,
+  "sd": 0,
+  "t": 1
+ },
+ "Digan lo que digan|Raphael": {
+  "id": 30411998,
+  "d": 162,
+  "e": 131.7,
+  "r": 0.27,
+  "sd": 0,
+  "t": 1
+ },
+ "La vida sigue igual|Julio Iglesias": {
+  "id": 18867445,
+  "d": 214,
+  "e": 107.5,
+  "r": 0.43,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Mi gran noche|Raphael": {
+  "id": 7177168,
+  "d": 181,
+  "e": 160,
+  "r": 0.09,
+  "sd": 0.2,
+  "t": 0
+ },
+ "Chica ye yé|Concha Velasco": {
+  "id": 9818326,
+  "d": 143,
+  "e": 53.8,
+  "r": 1,
+  "sd": 4.8,
+  "t": 1
+ },
+ "La yenka|Johnny & Charley": {
+  "id": 32871178,
+  "d": 116,
+  "e": 91.3,
+  "r": 0.84,
+  "sd": 13.7,
+  "t": 0
+ },
+ "Mi carro|Manolo Escobar": {
+  "id": 23264726,
+  "d": 167,
+  "e": 34.2,
+  "r": 0.85,
+  "sd": 10.4,
+  "t": 1
+ },
+ "Himno a la alegría|Miguel Ríos": {
+  "id": 8630684,
+  "d": 285,
+  "e": 224.3,
+  "r": 0.9,
+  "sd": 0,
+  "t": 0
+ },
+ "Adoro|Armando Manzanero": {
+  "id": 18177754,
+  "d": 145,
+  "e": 126.5,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "El porompompero|Manolo Escobar": {
+  "id": 32744998,
+  "d": 161,
+  "e": 142.4,
+  "r": 0.17,
+  "sd": 0,
+  "t": 0
+ },
+ "Cantares|Joan Manuel Serrat": {
+  "id": 20131666,
+  "d": 195,
+  "e": 168.9,
+  "r": 0,
+  "sd": 8.1,
+  "t": 0
+ },
+ "Il mondo|Jimmy Fontana": {
+  "id": 4912785,
+  "d": 166,
+  "e": 66,
+  "r": 0.83,
+  "sd": 17,
+  "t": 1
+ },
+ "Twist and Shout|The Beatles": {
+  "id": 7394441,
+  "d": 153,
+  "e": 37.4,
+  "r": 0.3,
+  "sd": 0,
+  "t": 0
+ },
+ "She Loves You|The Beatles": {
+  "id": 7112218,
+  "d": 141,
+  "e": 101.4,
+  "r": 0.96,
+  "sd": 7.7,
+  "t": 1
+ },
+ "Tous les garçons et les filles|Françoise Hardy": {
+  "id": 5504906,
+  "d": 187,
+  "e": 75.1,
+  "r": 0.36,
+  "sd": 12.1,
+  "t": 1
+ },
+ "A Hard Day's Night|The Beatles": {
+  "id": 32065485,
+  "d": 153,
+  "e": 58.6,
+  "r": 1,
+  "sd": 9.6,
+  "t": 1
+ },
+ "Yesterday|The Beatles": {
+  "id": 7227347,
+  "d": 125,
+  "e": 58.5,
+  "r": 1,
+  "sd": 9.5,
+  "t": 1
+ },
+ "Here Comes the Sun|The Beatles": {
+  "id": 8114807,
+  "d": 183,
+  "e": 150.3,
+  "r": 0.19,
+  "sd": 1,
+  "t": 1
+ },
+ "Yellow Submarine|The Beatles": {
+  "id": 5257195,
+  "d": 159,
+  "e": 36.8,
+  "r": 0.46,
+  "sd": 13,
+  "t": 1
+ },
+ "(I Can't Get No) Satisfaction|The Rolling Stones": {
+  "id": 8163899,
+  "d": 223,
+  "e": 15.4,
+  "r": 0.71,
+  "sd": 9.8,
+  "t": 1
+ },
+ "Help!|The Beatles": {
+  "id": 40764602,
+  "d": 138,
+  "e": 29.9,
+  "r": 0.38,
+  "sd": 12.1,
+  "t": 1
+ },
+ "Paint It, Black|The Rolling Stones": {
+  "id": 17952350,
+  "d": 202,
+  "e": 17.5,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Ob-La-Di, Ob-La-Da|The Beatles": {
+  "id": 7807054,
+  "d": 189,
+  "e": 27.4,
+  "r": 0.43,
+  "sd": 11.9,
+  "t": 1
+ },
+ "Hey Jude|The Beatles": {
+  "id": 5353471,
+  "d": 428,
+  "e": 196,
+  "r": 0.06,
+  "sd": 4,
+  "t": 1
+ },
+ "Surfin' U.S.A.|The Beach Boys": {
+  "id": 8026465,
+  "d": 149,
+  "e": 117,
+  "r": 0.17,
+  "sd": 7.1,
+  "t": 1
+ },
+ "Good Vibrations|The Beach Boys": {
+  "id": 8000617,
+  "d": 214,
+  "e": 31.8,
+  "r": 0.09,
+  "sd": 14,
+  "t": 1
+ },
+ "Oh, Pretty Woman|Roy Orbison": {
+  "id": 7218844,
+  "d": 179,
+  "e": 21.9,
+  "r": 0,
+  "sd": 0.9,
+  "t": 0
+ },
+ "Respect|Aretha Franklin": {
+  "id": 8155143,
+  "d": 148,
+  "e": 108,
+  "r": 0.33,
+  "sd": 0.3,
+  "t": 0
+ },
+ "Stand by Me|Ben E. King": {
+  "id": 18691728,
+  "d": 175,
+  "e": 148.3,
+  "r": 0.56,
+  "sd": 2.3,
+  "t": 1
+ },
+ "I Got You (I Feel Good)|James Brown": {
+  "id": 7674412,
+  "d": 165,
+  "e": 8.2,
+  "r": 0.58,
+  "sd": 12.5,
+  "t": 1
+ },
+ "My Way|Frank Sinatra": {
+  "id": 5851783,
+  "d": 274,
+  "e": 43.6,
+  "r": 0.8,
+  "sd": 0,
+  "t": 1
+ },
+ "California Dreamin'|The Mamas & The Papas": {
+  "id": 23593571,
+  "d": 157,
+  "e": 135.6,
+  "r": 0.42,
+  "sd": 9.4,
+  "t": 1
+ },
+ "What a Wonderful World|Louis Armstrong": {
+  "id": 7894496,
+  "d": 137,
+  "e": 105.4,
+  "r": 0.5,
+  "sd": 2.8,
+  "t": 1
+ },
+ "Can't Help Falling in Love|Elvis Presley": {
+  "id": 7991469,
+  "d": 181,
+  "e": 147.8,
+  "r": 0.6,
+  "sd": 6.9,
+  "t": 0
+ },
+ "Be My Baby|The Ronettes": {
+  "id": 7131267,
+  "d": 161,
+  "e": 36,
+  "r": 0.07,
+  "sd": 1.3,
+  "t": 0
+ },
+ "Strangers in the Night|Frank Sinatra": {
+  "id": 7473020,
+  "d": 156,
+  "e": 77.2,
+  "r": 0.67,
+  "sd": 4.9,
+  "t": 1
+ },
+ "Suspicious Minds|Elvis Presley": {
+  "id": 8026518,
+  "d": 270,
+  "e": 175.9,
+  "r": 0.25,
+  "sd": 0,
+  "t": 1
+ },
+ "Light My Fire|The Doors": {
+  "id": 7070973,
+  "d": 430,
+  "e": 388.9,
+  "r": 0.58,
+  "sd": 0.3,
+  "t": 1
+ },
+ "The House of the Rising Sun|The Animals": {
+  "id": 7372137,
+  "d": 271,
+  "e": 18.9,
+  "r": 0,
+  "sd": 4,
+  "t": 0
+ },
+ "Brown Eyed Girl|Van Morrison": {
+  "id": 7262394,
+  "d": 185,
+  "e": 79.6,
+  "r": 0,
+  "sd": 3.4,
+  "t": 0
+ },
+ "These Boots Are Made for Walkin'|Nancy Sinatra": {
+  "id": 4830473,
+  "d": 163,
+  "e": 34.4,
+  "r": 0,
+  "sd": 2.2,
+  "t": 0
+ },
+ "Son of a Preacher Man|Dusty Springfield": {
+  "id": 7022077,
+  "d": 146,
+  "e": 106.8,
+  "r": 0.82,
+  "sd": 12.7,
+  "t": 1
+ },
+ "I Heard It Through the Grapevine|Marvin Gaye": {
+  "id": 7958342,
+  "d": 193,
+  "e": 49.1,
+  "r": 1,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Mrs. Robinson|Simon & Garfunkel": {
+  "id": 11060121,
+  "d": 242,
+  "e": 37,
+  "r": 0.45,
+  "sd": 1.7,
+  "t": 0
+ },
+ "Proud Mary|Creedence Clearwater Revival": {
+  "id": 5719035,
+  "d": 186,
+  "e": 151.3,
+  "r": 0.83,
+  "sd": 11.6,
+  "t": 1
+ },
+ "Sugar, Sugar|The Archies": {
+  "id": 7072417,
+  "d": 167,
+  "e": 14.8,
+  "r": 0.8,
+  "sd": 9,
+  "t": 1
+ },
+ "Bad Moon Rising|Creedence Clearwater Revival": {
+  "id": 8223789,
+  "d": 139,
+  "e": 116.5,
+  "r": 0.57,
+  "sd": 12,
+  "t": 0
+ },
+ "Let's Twist Again|Chubby Checker": {
+  "id": 7234088,
+  "d": 144,
+  "e": 92.8,
+  "r": 0.5,
+  "sd": 8.4,
+  "t": 1
+ },
+ "Wild Thing|The Troggs": {
+  "id": 7519125,
+  "d": 157,
+  "e": 8.1,
+  "r": 0.86,
+  "sd": 6.2,
+  "t": 1
+ },
+ "I'm a Believer|The Monkees": {
+  "id": 7232695,
+  "d": 165,
+  "e": 117.5,
+  "r": 0.2,
+  "sd": 12.5,
+  "t": 1
+ },
+ "Hit the Road Jack|Ray Charles": {
+  "id": 7290088,
+  "d": 120,
+  "e": 8.2,
+  "r": 0.64,
+  "sd": 0,
+  "t": 1
+ },
+ "My Girl|The Temptations": {
+  "id": 7864910,
+  "d": 165,
+  "e": 132.9,
+  "r": 0.79,
+  "sd": 14.8,
+  "t": 1
+ },
+ "You Really Got Me|The Kinks": {
+  "id": 7812255,
+  "d": 134,
+  "e": 20.9,
+  "r": 1,
+  "sd": 6.7,
+  "t": 1
+ },
+ "Downtown|Petula Clark": {
+  "id": 7835316,
+  "d": 186,
+  "e": 170.3,
+  "r": 0.31,
+  "sd": 0,
+  "t": 1
+ },
+ "Unchained Melody|The Righteous Brothers": {
+  "id": 8013095,
+  "d": 217,
+  "e": 57.1,
+  "r": 1,
+  "sd": 8.1,
+  "t": 0
+ },
+ "Happy Together|The Turtles": {
+  "id": 7316628,
+  "d": 176,
+  "e": 127.1,
+  "r": 0.59,
+  "sd": 6,
+  "t": 1
+ },
+ "Sweet Caroline|Neil Diamond": {
+  "id": 7252813,
+  "d": 201,
+  "e": 170.6,
+  "r": 0.64,
+  "sd": 3,
+  "t": 1
+ },
+ "Build Me Up Buttercup|The Foundations": {
+  "id": 7924407,
+  "d": 180,
+  "e": 21.7,
+  "r": 0.46,
+  "sd": 10.6,
+  "t": 0
+ },
+ "Mediterráneo|Joan Manuel Serrat": {
+  "id": 5116682,
+  "d": 205,
+  "e": 174.7,
+  "r": 0,
+  "sd": 1.8,
+  "t": 0
+ },
+ "Ain't No Mountain High Enough|Marvin Gaye & Tammi Terrell": {
+  "id": 7817359,
+  "d": 149,
+  "e": 112.9,
+  "r": 0.74,
+  "sd": 11.6,
+  "t": 1
+ },
+ "Un beso y una flor|Nino Bravo": {
+  "id": 9318254,
+  "d": 274,
+  "e": 61.5,
+  "r": 1,
+  "sd": 12.5,
+  "t": 1
+ },
+ "Libre|Nino Bravo": {
+  "id": 7296639,
+  "d": 249,
+  "e": 43.8,
+  "r": 0.9,
+  "sd": 2,
+  "t": 1
+ },
+ "Te quiero, te quiero|Nino Bravo": {
+  "id": 30746837,
+  "d": 170,
+  "e": 69.9,
+  "r": 0.6,
+  "sd": 0.1,
+  "t": 0
+ },
+ "Eva María|Fórmula V": {
+  "id": 12160310,
+  "d": 170,
+  "e": 133.2,
+  "r": 0.27,
+  "sd": 12.9,
+  "t": 0
+ },
+ "La fiesta de Blas|Fórmula V": {
+  "id": 37204506,
+  "d": 156,
+  "e": 39.4,
+  "r": 0.56,
+  "sd": 0,
+  "t": 1
+ },
+ "Tómame o déjame|Mocedades": {
+  "id": 30021412,
+  "d": 180,
+  "e": 12.5,
+  "r": 0.25,
+  "sd": 12.9,
+  "t": 0
+ },
+ "Vacaciones de verano|Fórmula V": {
+  "id": 29389116,
+  "d": 155,
+  "e": 121,
+  "r": 0.35,
+  "sd": 0.4,
+  "t": 1
+ },
+ "Un ramito de violetas|Cecilia": {
+  "id": 32617295,
+  "d": 251,
+  "e": 217.4,
+  "r": 0.5,
+  "sd": 7.8,
+  "t": 1
+ },
+ "Porque te vas|Jeanette": {
+  "id": 7474042,
+  "d": 201,
+  "e": 55.4,
+  "r": 1,
+  "sd": 6.4,
+  "t": 1
+ },
+ "Eres tú|Mocedades": {
+  "id": 5987453,
+  "d": 213,
+  "e": 176.9,
+  "r": 0.81,
+  "sd": 13.2,
+  "t": 1
+ },
+ "Soy rebelde|Jeanette": {
+  "id": 3064352,
+  "d": 193,
+  "e": 21.8,
+  "r": 0.8,
+  "sd": 11.2,
+  "t": 0
+ },
+ "Que viva España|Manolo Escobar": {
+  "id": 15137910,
+  "d": 221,
+  "e": 36.1,
+  "r": 0.83,
+  "sd": 0,
+  "t": 1
+ },
+ "Entre dos aguas|Paco de Lucía": null,
+ "Libertad sin ira|Jarcha": {
+  "id": 5856160,
+  "d": 222,
+  "e": 199.9,
+  "r": 0.88,
+  "sd": 2.7,
+  "t": 0
+ },
+ "Achilipú|Dolores Vargas": {
+  "id": 39113679,
+  "d": 151,
+  "e": 110.1,
+  "r": 0.86,
+  "sd": 2.8,
+  "t": 1
+ },
+ "El jardín prohibido|Sandro Giacobbe": {
+  "id": 26073822,
+  "d": 248,
+  "e": 59.5,
+  "r": 1,
+  "sd": 10.5,
+  "t": 0
+ },
+ "Borriquito|Peret": {
+  "id": 9179049,
+  "d": 214,
+  "e": 155.1,
+  "r": 0,
+  "sd": 2.2,
+  "t": 0
+ },
+ "Gavilán o paloma|Pablo Abraira": {
+  "id": 37789139,
+  "d": 277,
+  "e": 68.8,
+  "r": 0.38,
+  "sd": 12.3,
+  "t": 0
+ },
+ "Algo de mí|Camilo Sesto": {
+  "id": 19383598,
+  "d": 245,
+  "e": 90.5,
+  "r": 0.31,
+  "sd": 4.2,
+  "t": 1
+ },
+ "Te estoy amando locamente|Las Grecas": {
+  "id": 31338497,
+  "d": 190,
+  "e": 161.9,
+  "r": 0.8,
+  "sd": 0,
+  "t": 0
+ },
+ "Vivir así es morir de amor|Camilo Sesto": {
+  "id": 8014336,
+  "d": 224,
+  "e": 32.3,
+  "r": 0.93,
+  "sd": 4.6,
+  "t": 1
+ },
+ "Soy un truhán, soy un señor|Julio Iglesias": {
+  "id": 8191352,
+  "d": 185,
+  "e": 69.6,
+  "r": 0.73,
+  "sd": 12.8,
+  "t": 1
+ },
+ "Pedro Navaja|Rubén Blades & Willie Colón": {
+  "id": 9083939,
+  "d": 442,
+  "e": 249.1,
+  "r": 0,
+  "sd": 2.4,
+  "t": 0
+ },
+ "Un velero llamado libertad|José Luis Perales": {
+  "id": 29353155,
+  "d": 222,
+  "e": 60.9,
+  "r": 1,
+  "sd": 11.9,
+  "t": 0
+ },
+ "Fiesta|Raffaella Carrà": {
+  "id": 12207142,
+  "d": 201,
+  "e": 175.2,
+  "r": 0.64,
+  "sd": 11.8,
+  "t": 1
+ },
+ "Hay que venir al sur|Raffaella Carrà": {
+  "id": 37745430,
+  "d": 226,
+  "e": 200.5,
+  "r": 0.9,
+  "sd": 0,
+  "t": 1
+ },
+ "Amigo|Roberto Carlos": {
+  "id": 3959645,
+  "d": 211,
+  "e": 158.1,
+  "r": 0,
+  "sd": 4.1,
+  "t": 0
+ },
+ "Waterloo|ABBA": {
+  "id": 8161295,
+  "d": 166,
+  "e": 45.5,
+  "r": 0.74,
+  "sd": 3,
+  "t": 1
+ },
+ "Gloria|Umberto Tozzi": {
+  "id": 30578776,
+  "d": 266,
+  "e": 86.4,
+  "r": 0.59,
+  "sd": 11.8,
+  "t": 1
+ },
+ "Mamma Mia|ABBA": {
+  "id": 32909320,
+  "d": 211,
+  "e": 49.7,
+  "r": 1,
+  "sd": 0.7,
+  "t": 1
+ },
+ "Ti amo|Umberto Tozzi": {
+  "id": 7344654,
+  "d": 246,
+  "e": 228.2,
+  "r": 0.17,
+  "sd": 11.5,
+  "t": 1
+ },
+ "Dancing Queen|ABBA": {
+  "id": 11073454,
+  "d": 231,
+  "e": 186.3,
+  "r": 0,
+  "sd": 14.3,
+  "t": 0
+ },
+ "Don't Stop Me Now|Queen": {
+  "id": 8167612,
+  "d": 212,
+  "e": 66,
+  "r": 0.59,
+  "sd": 10.3,
+  "t": 1
+ },
+ "We Will Rock You|Queen": {
+  "id": 25937959,
+  "d": 124,
+  "e": 25,
+  "r": 0.63,
+  "sd": 0,
+  "t": 1
+ },
+ "Bohemian Rhapsody|Queen": {
+  "id": 7510479,
+  "d": 355,
+  "e": 15.5,
+  "r": 0,
+  "sd": 11.6,
+  "t": 0
+ },
+ "We Are the Champions|Queen": {
+  "id": 7531618,
+  "d": 182,
+  "e": 34.1,
+  "r": 0.78,
+  "sd": 0.3,
+  "t": 1
+ },
+ "Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA": {
+  "id": 13918764,
+  "d": 289,
+  "e": 240.7,
+  "r": 0.71,
+  "sd": 11.9,
+  "t": 1
+ },
+ "Somebody to Love|Queen": {
+  "id": 7443681,
+  "d": 298,
+  "e": 181.1,
+  "r": 0.24,
+  "sd": 0.7,
+  "t": 1
+ },
+ "Stayin' Alive|Bee Gees": {
+  "id": 8268970,
+  "d": 285,
+  "e": 28,
+  "r": 0.05,
+  "sd": 13.3,
+  "t": 0
+ },
+ "Y.M.C.A.|Village People": {
+  "id": 7764912,
+  "d": 223,
+  "e": 201.1,
+  "r": 0.61,
+  "sd": 0,
+  "t": 1
+ },
+ "Night Fever|Bee Gees": {
+  "id": 8268442,
+  "d": 210,
+  "e": 171.5,
+  "r": 0.75,
+  "sd": 0.3,
+  "t": 1
+ },
+ "Daddy Cool|Boney M.": {
+  "id": 9157039,
+  "d": 206,
+  "e": 53.3,
+  "r": 1,
+  "sd": 4.3,
+  "t": 1
+ },
+ "I Will Survive|Gloria Gaynor": {
+  "id": 5401158,
+  "d": 217,
+  "e": 73,
+  "r": 0.73,
+  "sd": 14.6,
+  "t": 0
+ },
+ "Rasputin|Boney M.": {
+  "id": 1912005,
+  "d": 352,
+  "e": 78.5,
+  "r": 0.15,
+  "sd": 2.2,
+  "t": 0
+ },
+ "Let It Be|The Beatles": {
+  "id": 8111925,
+  "d": 243,
+  "e": 32.1,
+  "r": 0.43,
+  "sd": 15.6,
+  "t": 1
+ },
+ "Stairway to Heaven|Led Zeppelin": {
+  "id": 39065322,
+  "d": 483,
+  "e": 58,
+  "r": 1,
+  "sd": 9,
+  "t": 1
+ },
+ "Imagine|John Lennon": {
+  "id": 5505973,
+  "d": 184,
+  "e": 39.4,
+  "r": 0.17,
+  "sd": 4.5,
+  "t": 1
+ },
+ "Rivers of Babylon|Boney M.": {
+  "id": 8122977,
+  "d": 260,
+  "e": 160.1,
+  "r": 0.35,
+  "sd": 6.5,
+  "t": 1
+ },
+ "Smoke on the Water|Deep Purple": {
+  "id": 19224196,
+  "d": 341,
+  "e": 84.8,
+  "r": 0,
+  "sd": 2,
+  "t": 0
+ },
+ "Highway to Hell|AC/DC": {
+  "id": 37508312,
+  "d": 208,
+  "e": 52.5,
+  "r": 1,
+  "sd": 3.5,
+  "t": 1
+ },
+ "Hotel California|Eagles": {
+  "id": 12898916,
+  "d": 391,
+  "e": 104.8,
+  "r": 0,
+  "sd": 3.8,
+  "t": 0
+ },
+ "Superstition|Stevie Wonder": {
+  "id": 8069254,
+  "d": 245,
+  "e": 68.8,
+  "r": 0.88,
+  "sd": 14.3,
+  "t": 0
+ },
+ "Another Brick in the Wall, Pt. 2|Pink Floyd": {
+  "id": 8137150,
+  "d": 239,
+  "e": 112.3,
+  "r": 0.75,
+  "sd": 8.1,
+  "t": 0
+ },
+ "Bridge over Troubled Water|Simon & Garfunkel": {
+  "id": 9341066,
+  "d": 293,
+  "e": 65.6,
+  "r": 1,
+  "sd": 16.6,
+  "t": 1
+ },
+ "Rocket Man|Elton John": {
+  "id": 7220871,
+  "d": 283,
+  "e": 60.5,
+  "r": 1,
+  "sd": 11.5,
+  "t": 1
+ },
+ "Your Song|Elton John": {
+  "id": 15681380,
+  "d": 242,
+  "e": 80,
+  "r": 0.15,
+  "sd": 14.1,
+  "t": 0
+ },
+ "September|Earth, Wind & Fire": {
+  "id": 3721164,
+  "d": 215,
+  "e": 175.5,
+  "r": 0.55,
+  "sd": 5.2,
+  "t": 1
+ },
+ "Hot Stuff|Donna Summer": {
+  "id": 7136559,
+  "d": 226,
+  "e": 210.3,
+  "r": 0.46,
+  "sd": 1,
+  "t": 1
+ },
+ "Don't Stop 'Til You Get Enough|Michael Jackson": {
+  "id": 7264604,
+  "d": 364,
+  "e": 283.7,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Le Freak|Chic": {
+  "id": 8152779,
+  "d": 327,
+  "e": 67,
+  "r": 0.72,
+  "sd": 13.9,
+  "t": 1
+ },
+ "Roxanne|The Police": {
+  "id": 4850024,
+  "d": 190,
+  "e": 61.1,
+  "r": 1,
+  "sd": 12.1,
+  "t": 1
+ },
+ "Sultans of Swing|Dire Straits": {
+  "id": 7053590,
+  "d": 349,
+  "e": 137.2,
+  "r": 0,
+  "sd": 0.1,
+  "t": 0
+ },
+ "Heart of Glass|Blondie": {
+  "id": 5728247,
+  "d": 229,
+  "e": 151.6,
+  "r": 0.42,
+  "sd": 3,
+  "t": 0
+ },
+ "Baker Street|Gerry Rafferty": {
+  "id": 7261385,
+  "d": 365,
+  "e": 60.3,
+  "r": 1,
+  "sd": 11.3,
+  "t": 1
+ },
+ "My Sharona|The Knack": {
+  "id": 9165534,
+  "d": 295,
+  "e": 147.6,
+  "r": 0.75,
+  "sd": 13.2,
+  "t": 1
+ },
+ "Is This Love|Bob Marley & The Wailers": {
+  "id": 9004141,
+  "d": 233,
+  "e": 50.1,
+  "r": 1,
+  "sd": 1.1,
+  "t": 1
+ },
+ "Killing Me Softly with His Song|Roberta Flack": {
+  "id": 7214853,
+  "d": 287,
+  "e": 71.7,
+  "r": 0.29,
+  "sd": 15.1,
+  "t": 0
+ },
+ "\"Heroes\"|David Bowie": {
+  "id": 24979577,
+  "d": 371,
+  "e": 297,
+  "r": 0.3,
+  "sd": 1.1,
+  "t": 1
+ },
+ "ABC|The Jackson 5": {
+  "id": 7469494,
+  "d": 178,
+  "e": 82.6,
+  "r": 0.07,
+  "sd": 1.5,
+  "t": 1
+ },
+ "Starman|David Bowie": {
+  "id": 7022157,
+  "d": 254,
+  "e": 56,
+  "r": 1,
+  "sd": 7,
+  "t": 1
+ },
+ "Take Me Home, Country Roads|John Denver": {
+  "id": 7300736,
+  "d": 198,
+  "e": 152.7,
+  "r": 0.31,
+  "sd": 0,
+  "t": 1
+ },
+ "Kung Fu Fighting|Carl Douglas": {
+  "id": 7020200,
+  "d": 198,
+  "e": 12.8,
+  "r": 0.42,
+  "sd": 15,
+  "t": 1
+ },
+ "You're the One That I Want|John Travolta & Olivia Newton-John": {
+  "id": 4768563,
+  "d": 169,
+  "e": 47.1,
+  "r": 0.8,
+  "sd": 0.6,
+  "t": 0
+ },
+ "Summer Nights|John Travolta & Olivia Newton-John": {
+  "id": 29976988,
+  "d": 216,
+  "e": 99.8,
+  "r": 0.82,
+  "sd": 12.1,
+  "t": 1
+ },
+ "Dreams|Fleetwood Mac": {
+  "id": 7523577,
+  "d": 258,
+  "e": 52.8,
+  "r": 1,
+  "sd": 3.8,
+  "t": 0
+ },
+ "Video Killed the Radio Star|The Buggles": {
+  "id": 7088180,
+  "d": 254,
+  "e": 164.8,
+  "r": 0.43,
+  "sd": 0.2,
+  "t": 1
+ },
+ "Me colé en una fiesta|Mecano": {
+  "id": 29420882,
+  "d": 256,
+  "e": 192.8,
+  "r": 0.9,
+  "sd": 11.4,
+  "t": 0
+ },
+ "Born to Be Alive|Patrick Hernandez": {
+  "id": 7262206,
+  "d": 188,
+  "e": 118.7,
+  "r": 0.91,
+  "sd": 5.1,
+  "t": 1
+ },
+ "Hoy no me puedo levantar|Mecano": {
+  "id": 9265820,
+  "d": 200,
+  "e": 161,
+  "r": 0.11,
+  "sd": 7.6,
+  "t": 0
+ },
+ "Cruz de navajas|Mecano": {
+  "id": 8142627,
+  "d": 302,
+  "e": 271.1,
+  "r": 0,
+  "sd": 3.9,
+  "t": 0
+ },
+ "Hijo de la luna|Mecano": {
+  "id": 7955354,
+  "d": 259,
+  "e": 74.8,
+  "r": 0.5,
+  "sd": 17.5,
+  "t": 0
+ },
+ "Mujer contra mujer|Mecano": {
+  "id": 7711979,
+  "d": 247,
+  "e": 80.1,
+  "r": 0.17,
+  "sd": 16.1,
+  "t": 0
+ },
+ "La fuerza del destino|Mecano": {
+  "id": 7966230,
+  "d": 311,
+  "e": 251.9,
+  "r": 0.2,
+  "sd": 5,
+  "t": 0
+ },
+ "A quién le importa|Alaska y Dinarama": {
+  "id": 8337229,
+  "d": 205,
+  "e": 64.3,
+  "r": 0.81,
+  "sd": 10.8,
+  "t": 1
+ },
+ "Chica de ayer|Nacha Pop": {
+  "id": 8212357,
+  "d": 208,
+  "e": 161.7,
+  "r": 0.67,
+  "sd": 12.9,
+  "t": 1
+ },
+ "Escuela de calor|Radio Futura": {
+  "id": 7941288,
+  "d": 211,
+  "e": 20.3,
+  "r": 0.09,
+  "sd": 2.9,
+  "t": 1
+ },
+ "Maquillaje|Mecano": {
+  "id": 32346414,
+  "d": 152,
+  "e": 34.3,
+  "r": 0.5,
+  "sd": 0,
+  "t": 0
+ },
+ "Bailando|Alaska y los Pegamoides": {
+  "id": 8165699,
+  "d": 308,
+  "e": 204,
+  "r": 0.13,
+  "sd": 2,
+  "t": 0
+ },
+ "La negra flor|Radio Futura": {
+  "id": 31076225,
+  "d": 327,
+  "e": 37.1,
+  "r": 0.85,
+  "sd": 0,
+  "t": 1
+ },
+ "Ni tú ni nadie|Alaska y Dinarama": {
+  "id": 7145991,
+  "d": 217,
+  "e": 72.1,
+  "r": 0.72,
+  "sd": 14.6,
+  "t": 1
+ },
+ "Devuélveme a mi chica|Hombres G": {
+  "id": 8997600,
+  "d": 194,
+  "e": 55.8,
+  "r": 1,
+  "sd": 6.8,
+  "t": 1
+ },
+ "Venezia|Hombres G": {
+  "id": 4830288,
+  "d": 270,
+  "e": 148.4,
+  "r": 0.67,
+  "sd": 3.8,
+  "t": 0
+ },
+ "Marta tiene un marcapasos|Hombres G": {
+  "id": 31519147,
+  "d": 132,
+  "e": 24.9,
+  "r": 0.75,
+  "sd": 15.7,
+  "t": 0
+ },
+ "Cadillac solitario|Loquillo y Trogloditas": {
+  "id": 8149001,
+  "d": 156,
+  "e": 8.2,
+  "r": 0,
+  "sd": 4.1,
+  "t": 0
+ },
+ "Cien gaviotas|Duncan Dhu": {
+  "id": 32225057,
+  "d": 169,
+  "e": 133.4,
+  "r": 0.13,
+  "sd": 0.9,
+  "t": 0
+ },
+ "En algún lugar|Duncan Dhu": {
+  "id": 4156140,
+  "d": 236,
+  "e": 212.3,
+  "r": 0.17,
+  "sd": 2.6,
+  "t": 0
+ },
+ "La culpa fue del cha-cha-chá|Gabinete Caligari": {
+  "id": 4085411,
+  "d": 214,
+  "e": 99.5,
+  "r": 0,
+  "sd": 3.2,
+  "t": 0
+ },
+ "Camino Soria|Gabinete Caligari": {
+  "id": 24700631,
+  "d": 387,
+  "e": 86.3,
+  "r": 0,
+  "sd": 10.7,
+  "t": 0
+ },
+ "No mires a los ojos de la gente|Golpes Bajos": {
+  "id": 8368450,
+  "d": 223,
+  "e": 67.4,
+  "r": 0.7,
+  "sd": 7.6,
+  "t": 0
+ },
+ "Déjame|Los Secretos": {
+  "id": 8389294,
+  "d": 160,
+  "e": 53.5,
+  "r": 1,
+  "sd": 4.5,
+  "t": 1
+ },
+ "Insurrección|El Último de la Fila": {
+  "id": 3053341,
+  "d": 133,
+  "e": 111,
+  "r": 0.33,
+  "sd": 7.1,
+  "t": 0
+ },
+ "Sabor de amor|Danza Invisible": {
+  "id": 30303693,
+  "d": 219,
+  "e": 69.3,
+  "r": 0.58,
+  "sd": 8.4,
+  "t": 1
+ },
+ "Bienvenidos|Miguel Ríos": {
+  "id": 30204071,
+  "d": 240,
+  "e": 190.5,
+  "r": 0.11,
+  "sd": 0,
+  "t": 0
+ },
+ "No me importa nada|Luz Casal": {
+  "id": 8396567,
+  "d": 248,
+  "e": 152.6,
+  "r": 0.63,
+  "sd": 16.7,
+  "t": 1
+ },
+ "Santa Lucía|Miguel Ríos": {
+  "id": 32384797,
+  "d": 225,
+  "e": 97.3,
+  "r": 0,
+  "sd": 1.7,
+  "t": 0
+ },
+ "Eloise|Tino Casal": {
+  "id": 29495623,
+  "d": 328,
+  "e": 107.5,
+  "r": 0.67,
+  "sd": 2.3,
+  "t": 1
+ },
+ "Mi agüita amarilla|Los Toreros Muertos": {
+  "id": 9266257,
+  "d": 338,
+  "e": 140.5,
+  "r": 0.04,
+  "sd": 1.5,
+  "t": 0
+ },
+ "Embrujada|Tino Casal": {
+  "id": 32700592,
+  "d": 265,
+  "e": 232,
+  "r": 0.33,
+  "sd": 5.4,
+  "t": 0
+ },
+ "Lobo-hombre en París|La Unión": {
+  "id": 8370094,
+  "d": 233,
+  "e": 150.8,
+  "r": 0.5,
+  "sd": 14.7,
+  "t": 0
+ },
+ "Marinero de luces|Isabel Pantoja": {
+  "id": 33219093,
+  "d": 180,
+  "e": 44.9,
+  "r": 1,
+  "sd": 2,
+  "t": 0
+ },
+ "Como una ola|Rocío Jurado": {
+  "id": 30215412,
+  "d": 258,
+  "e": 174.3,
+  "r": 0.93,
+  "sd": 12.7,
+  "t": 1
+ },
+ "Se nos rompió el amor|Rocío Jurado": {
+  "id": 31460457,
+  "d": 279,
+  "e": 33.6,
+  "r": 0.9,
+  "sd": 3,
+  "t": 1
+ },
+ "¿Y cómo es él?|José Luis Perales": {
+  "id": 8319000,
+  "d": 248,
+  "e": 202.6,
+  "r": 0.93,
+  "sd": 2.6,
+  "t": 1
+ },
+ "Pongamos que hablo de Madrid|Joaquín Sabina": {
+  "id": 8421475,
+  "d": 246,
+  "e": 181.1,
+  "r": 0.6,
+  "sd": 13.6,
+  "t": 1
+ },
+ "La Puerta de Alcalá|Ana Belén & Víctor Manuel": {
+  "id": 30975252,
+  "d": 285,
+  "e": 250.4,
+  "r": 0.33,
+  "sd": 9.4,
+  "t": 1
+ },
+ "Princesa|Joaquín Sabina": {
+  "id": 18467652,
+  "d": 244,
+  "e": 181.5,
+  "r": 0.72,
+  "sd": 9.2,
+  "t": 1
+ },
+ "Resistiré|Dúo Dinámico": {
+  "id": 11793324,
+  "d": 244,
+  "e": 80.2,
+  "r": 0.75,
+  "sd": 11.2,
+  "t": 1
+ },
+ "Amante bandido|Miguel Bosé": {
+  "id": 33268060,
+  "d": 260,
+  "e": 70.1,
+  "r": 0.58,
+  "sd": 13.5,
+  "t": 0
+ },
+ "Don Diablo|Miguel Bosé": {
+  "id": 32730419,
+  "d": 225,
+  "e": 186.9,
+  "r": 0.29,
+  "sd": 0,
+  "t": 1
+ },
+ "El chiringuito|Georgie Dann": {
+  "id": 24737326,
+  "d": 189,
+  "e": 111.7,
+  "r": 0.83,
+  "sd": 0,
+  "t": 1
+ },
+ "Vamos a la playa|Righeira": {
+  "id": 7481360,
+  "d": 218,
+  "e": 187.5,
+  "r": 0.93,
+  "sd": 11.5,
+  "t": 1
+ },
+ "El baile de los pajaritos|María Jesús y su Acordeón": {
+  "id": 32039047,
+  "d": 200,
+  "e": 89.8,
+  "r": 0.91,
+  "sd": 0,
+  "t": 0
+ },
+ "La incondicional|Luis Miguel": {
+  "id": 3960622,
+  "d": 257,
+  "e": 91.5,
+  "r": 0,
+  "sd": 13.4,
+  "t": 0
+ },
+ "No controles|Olé Olé": {
+  "id": 3664336,
+  "d": 241,
+  "e": 218.2,
+  "r": 0.28,
+  "sd": 1.5,
+  "t": 1
+ },
+ "Thriller|Michael Jackson": {
+  "id": 30266809,
+  "d": 358,
+  "e": 226.3,
+  "r": 0,
+  "sd": 10.2,
+  "t": 0
+ },
+ "Like a Virgin|Madonna": {
+  "id": 7077454,
+  "d": 219,
+  "e": 148.2,
+  "r": 0.33,
+  "sd": 2.6,
+  "t": 1
+ },
+ "I Want to Break Free|Queen": {
+  "id": 7315725,
+  "d": 201,
+  "e": 16.3,
+  "r": 0,
+  "sd": 2.5,
+  "t": 0
+ },
+ "La isla bonita|Madonna": {
+  "id": 7293145,
+  "d": 243,
+  "e": 43,
+  "r": 0.88,
+  "sd": 0,
+  "t": 1
+ },
+ "Billie Jean|Michael Jackson": {
+  "id": 7087586,
+  "d": 292,
+  "e": 274.7,
+  "r": 0.03,
+  "sd": 5.4,
+  "t": 1
+ },
+ "Girls Just Want to Have Fun|Cyndi Lauper": {
+  "id": 7289114,
+  "d": 235,
+  "e": 154.9,
+  "r": 0.6,
+  "sd": 9.1,
+  "t": 0
+ },
+ "Take On Me|a-ha": {
+  "id": 7300777,
+  "d": 228,
+  "e": 194.4,
+  "r": 0.88,
+  "sd": 5.2,
+  "t": 1
+ },
+ "Another One Bites the Dust|Queen": {
+  "id": 7351133,
+  "d": 216,
+  "e": 85.7,
+  "r": 0.46,
+  "sd": 0,
+  "t": 1
+ },
+ "Beat It|Michael Jackson": {
+  "id": 7959088,
+  "d": 258,
+  "e": 65.5,
+  "r": 0.81,
+  "sd": 13,
+  "t": 1
+ },
+ "Radio Ga Ga|Queen": {
+  "id": 7799744,
+  "d": 346,
+  "e": 211.9,
+  "r": 0,
+  "sd": 6.3,
+  "t": 0
+ },
+ "Like a Prayer|Madonna": {
+  "id": 7293767,
+  "d": 339,
+  "e": 293.6,
+  "r": 0.27,
+  "sd": 2,
+  "t": 1
+ },
+ "Sweet Dreams (Are Made of This)|Eurythmics": {
+  "id": 7323472,
+  "d": 217,
+  "e": 135.1,
+  "r": 0.75,
+  "sd": 1.7,
+  "t": 1
+ },
+ "Every Breath You Take|The Police": {
+  "id": 7083731,
+  "d": 251,
+  "e": 179.6,
+  "r": 0.46,
+  "sd": 16,
+  "t": 0
+ },
+ "Africa|TOTO": {
+  "id": 7817049,
+  "d": 296,
+  "e": 209.8,
+  "r": 0.06,
+  "sd": 17.1,
+  "t": 0
+ },
+ "The Final Countdown|Europe": {
+  "id": 7372100,
+  "d": 310,
+  "e": 260.2,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Eye of the Tiger|Survivor": {
+  "id": 7226413,
+  "d": 245,
+  "e": 83.5,
+  "r": 0.06,
+  "sd": 12.7,
+  "t": 0
+ },
+ "Footloose|Kenny Loggins": {
+  "id": 9433773,
+  "d": 226,
+  "e": 179.3,
+  "r": 0.5,
+  "sd": 15.6,
+  "t": 1
+ },
+ "Livin' on a Prayer|Bon Jovi": {
+  "id": 7293885,
+  "d": 249,
+  "e": 207.8,
+  "r": 0,
+  "sd": 0.7,
+  "t": 0
+ },
+ "Sweet Child o' Mine|Guns N' Roses": {
+  "id": 41582086,
+  "d": 356,
+  "e": 76.3,
+  "r": 0,
+  "sd": 12,
+  "t": 0
+ },
+ "Never Gonna Give You Up|Rick Astley": {
+  "id": 33061899,
+  "d": 212,
+  "e": 40.9,
+  "r": 0.68,
+  "sd": 0,
+  "t": 0
+ },
+ "Careless Whisper|George Michael": {
+  "id": 8301553,
+  "d": 300,
+  "e": 58.5,
+  "r": 1,
+  "sd": 9.5,
+  "t": 0
+ },
+ "I Wanna Dance with Somebody|Whitney Houston": {
+  "id": 4684516,
+  "d": 293,
+  "e": 253.9,
+  "r": 0.47,
+  "sd": 14.1,
+  "t": 1
+ },
+ "Wake Me Up Before You Go-Go|Wham!": {
+  "id": 7395227,
+  "d": 231,
+  "e": 37.2,
+  "r": 0.58,
+  "sd": 0,
+  "t": 1
+ },
+ "I Just Called to Say I Love You|Stevie Wonder": {
+  "id": 4816661,
+  "d": 263,
+  "e": 241.2,
+  "r": 0.16,
+  "sd": 15.5,
+  "t": 1
+ },
+ "Ghostbusters|Ray Parker Jr.": {
+  "id": 3188516,
+  "d": 239,
+  "e": 202.2,
+  "r": 0.36,
+  "sd": 3.4,
+  "t": 0
+ },
+ "(I've Had) The Time of My Life|Bill Medley & Jennifer Warnes": {
+  "id": 7815689,
+  "d": 289,
+  "e": 15.6,
+  "r": 0,
+  "sd": 12.7,
+  "t": 0
+ },
+ "Flashdance... What a Feeling|Irene Cara": {
+  "id": 7945059,
+  "d": 244,
+  "e": 80.3,
+  "r": 0.57,
+  "sd": 9.8,
+  "t": 0
+ },
+ "Just Can't Get Enough|Depeche Mode": {
+  "id": 7292640,
+  "d": 222,
+  "e": 104.5,
+  "r": 0.44,
+  "sd": 14.3,
+  "t": 1
+ },
+ "Money for Nothing|Dire Straits": {
+  "id": 7217515,
+  "d": 506,
+  "e": 332,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "The Best|Tina Turner": {
+  "id": 5016439,
+  "d": 333,
+  "e": 66,
+  "r": 0.71,
+  "sd": 17,
+  "t": 1
+ },
+ "What's Love Got to Do with It|Tina Turner": {
+  "id": 4809384,
+  "d": 226,
+  "e": 51.9,
+  "r": 1,
+  "sd": 2.9,
+  "t": 0
+ },
+ "Don't Stop Believin'|Journey": {
+  "id": 30723513,
+  "d": 249,
+  "e": 201.4,
+  "r": 0,
+  "sd": 17,
+  "t": 0
+ },
+ "Total Eclipse of the Heart|Bonnie Tyler": {
+  "id": 7302605,
+  "d": 268,
+  "e": 43.9,
+  "r": 0.92,
+  "sd": 0.6,
+  "t": 0
+ },
+ "With or Without You|U2": {
+  "id": 7227133,
+  "d": 296,
+  "e": 162.6,
+  "r": 0.5,
+  "sd": 11.9,
+  "t": 1
+ },
+ "Summer of '69|Bryan Adams": {
+  "id": 7300169,
+  "d": 213,
+  "e": 76.8,
+  "r": 0.14,
+  "sd": 14.7,
+  "t": 0
+ },
+ "Lambada|Kaoma": {
+  "id": 7967615,
+  "d": 207,
+  "e": 46.2,
+  "r": 0.88,
+  "sd": 0.1,
+  "t": 0
+ },
+ "Live Is Life|Opus": {
+  "id": 7969742,
+  "d": 250,
+  "e": 44.5,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Tarzan Boy|Baltimora": {
+  "id": 7300825,
+  "d": 379,
+  "e": 234,
+  "r": 0.33,
+  "sd": 14.8,
+  "t": 0
+ },
+ "You're My Heart, You're My Soul|Modern Talking": {
+  "id": 8993577,
+  "d": 332,
+  "e": 266.9,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Back in Black|AC/DC": {
+  "id": 27494196,
+  "d": 255,
+  "e": 93.3,
+  "r": 0.92,
+  "sd": 3,
+  "t": 1
+ },
+ "Don't You (Forget About Me)|Simple Minds": {
+  "id": 7834928,
+  "d": 260,
+  "e": 156.7,
+  "r": 0.93,
+  "sd": 4,
+  "t": 1
+ },
+ "Forever Young|Alphaville": {
+  "id": 12898569,
+  "d": 227,
+  "e": 143.4,
+  "r": 0.8,
+  "sd": 8.7,
+  "t": 1
+ },
+ "It's a Sin|Pet Shop Boys": {
+  "id": 7292159,
+  "d": 301,
+  "e": 244.6,
+  "r": 0.54,
+  "sd": 16.6,
+  "t": 1
+ },
+ "Purple Rain|Prince": {
+  "id": 21285215,
+  "d": 523,
+  "e": 48.3,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Born in the U.S.A.|Bruce Springsteen": {
+  "id": 12897790,
+  "d": 279,
+  "e": 166.6,
+  "r": 0.92,
+  "sd": 15.8,
+  "t": 1
+ },
+ "Don't Worry, Be Happy|Bobby McFerrin": {
+  "id": 7339217,
+  "d": 289,
+  "e": 232.8,
+  "r": 0.67,
+  "sd": 12.4,
+  "t": 1
+ },
+ "Macarena|Los del Río": {
+  "id": 7793434,
+  "d": 225,
+  "e": 207.1,
+  "r": 0.58,
+  "sd": 6.7,
+  "t": 1
+ },
+ "Maldito duende|Héroes del Silencio": {
+  "id": 7127509,
+  "d": 253,
+  "e": 39.3,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "Entre dos tierras|Héroes del Silencio": {
+  "id": 7768771,
+  "d": 368,
+  "e": 154.4,
+  "r": 0,
+  "sd": 15.2,
+  "t": 0
+ },
+ "20 de abril|Celtas Cortos": {
+  "id": 8365968,
+  "d": 235,
+  "e": 44.1,
+  "r": 0.88,
+  "sd": 0,
+  "t": 0
+ },
+ "Cómo hemos cambiado|Presuntos Implicados": {
+  "id": 18901445,
+  "d": 279,
+  "e": 82.4,
+  "r": 0.09,
+  "sd": 9.1,
+  "t": 0
+ },
+ "Chiquilla|Seguridad Social": {
+  "id": 3052349,
+  "d": 188,
+  "e": 65.5,
+  "r": 1,
+  "sd": 16.5,
+  "t": 1
+ },
+ "El 7 de septiembre|Mecano": {
+  "id": 21186229,
+  "d": 303,
+  "e": 152.9,
+  "r": 0,
+  "sd": 3.6,
+  "t": 0
+ },
+ "Bailar pegados|Sergio Dalma": {
+  "id": 33058689,
+  "d": 271,
+  "e": 120.9,
+  "r": 0.46,
+  "sd": 12.8,
+  "t": 1
+ },
+ "Historias de amor|OBK": {
+  "id": 15368099,
+  "d": 246,
+  "e": 56.6,
+  "r": 1,
+  "sd": 7.6,
+  "t": 1
+ },
+ "Sin documentos|Los Rodríguez": {
+  "id": 8386846,
+  "d": 285,
+  "e": 146.4,
+  "r": 0.64,
+  "sd": 2.5,
+  "t": 0
+ },
+ "Una rosa es una rosa|Mecano": {
+  "id": 3664453,
+  "d": 286,
+  "e": 51.4,
+  "r": 1,
+  "sd": 2.4,
+  "t": 1
+ },
+ "Pisando fuerte|Alejandro Sanz": {
+  "id": 8243156,
+  "d": 270,
+  "e": 197.9,
+  "r": 0,
+  "sd": 1.6,
+  "t": 0
+ },
+ "La raja de tu falda|Estopa": {
+  "id": 31497219,
+  "d": 273,
+  "e": 52.8,
+  "r": 1,
+  "sd": 3.8,
+  "t": 1
+ },
+ "Lo echamos a suertes|Ella Baila Sola": {
+  "id": 4090380,
+  "d": 237,
+  "e": 45.6,
+  "r": 0.75,
+  "sd": 1.8,
+  "t": 1
+ },
+ "Corazón partío|Alejandro Sanz": {
+  "id": 8241773,
+  "d": 343,
+  "e": 89.1,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "So payaso|Extremoduro": {
+  "id": 32483013,
+  "d": 281,
+  "e": 41.6,
+  "r": 0.74,
+  "sd": 0.2,
+  "t": 0
+ },
+ "Como Camarón|Estopa": {
+  "id": 8414936,
+  "d": 202,
+  "e": 168.7,
+  "r": 0.76,
+  "sd": 0,
+  "t": 0
+ },
+ "19 días y 500 noches|Joaquín Sabina": {
+  "id": 20279009,
+  "d": 286,
+  "e": 85.4,
+  "r": 0,
+  "sd": 1.3,
+  "t": 0
+ },
+ "Cuéntame al oído|La Oreja de Van Gogh": {
+  "id": 7929793,
+  "d": 191,
+  "e": 57.8,
+  "r": 1,
+  "sd": 8.8,
+  "t": 1
+ },
+ "Piensa en mí|Luz Casal": {
+  "id": 7029403,
+  "d": 269,
+  "e": 73.3,
+  "r": 0.38,
+  "sd": 11.6,
+  "t": 1
+ },
+ "La flaca|Jarabe de Palo": {
+  "id": 8388854,
+  "d": 261,
+  "e": 76.5,
+  "r": 0.42,
+  "sd": 15.6,
+  "t": 1
+ },
+ "Y nos dieron las diez|Joaquín Sabina": {
+  "id": 21161268,
+  "d": 302,
+  "e": 257.8,
+  "r": 0,
+  "sd": 3.5,
+  "t": 0
+ },
+ "Tu calorro|Estopa": {
+  "id": 21196589,
+  "d": 191,
+  "e": 50,
+  "r": 1,
+  "sd": 1,
+  "t": 0
+ },
+ "Depende|Jarabe de Palo": {
+  "id": 8389685,
+  "d": 265,
+  "e": 40.9,
+  "r": 0.5,
+  "sd": 1.5,
+  "t": 1
+ },
+ "Ciega, sordomuda|Shakira": {
+  "id": 8264147,
+  "d": 268,
+  "e": 225,
+  "r": 0.53,
+  "sd": 12.4,
+  "t": 1
+ },
+ "Bailamos|Enrique Iglesias": {
+  "id": 7610208,
+  "d": 213,
+  "e": 174.6,
+  "r": 0.91,
+  "sd": 1.7,
+  "t": 1
+ },
+ "María|Ricky Martin": {
+  "id": 30696077,
+  "d": 270,
+  "e": 76.4,
+  "r": 0.5,
+  "sd": 13.1,
+  "t": 1
+ },
+ "La copa de la vida|Ricky Martin": {
+  "id": 9060691,
+  "d": 268,
+  "e": 69,
+  "r": 0.95,
+  "sd": 12.1,
+  "t": 0
+ },
+ "Estoy aquí|Shakira": {
+  "id": 9337262,
+  "d": 233,
+  "e": 169.3,
+  "r": 0.61,
+  "sd": 15.5,
+  "t": 1
+ },
+ "Salomé|Chayanne": {
+  "id": 2178689,
+  "d": 253,
+  "e": 224.2,
+  "r": 0.93,
+  "sd": 11.8,
+  "t": 1
+ },
+ "Livin' la vida loca|Ricky Martin": {
+  "id": 7296295,
+  "d": 243,
+  "e": 121.7,
+  "r": 0.95,
+  "sd": 10.3,
+  "t": 1
+ },
+ "La gota fría|Carlos Vives": {
+  "id": 8152733,
+  "d": 215,
+  "e": 50.7,
+  "r": 1,
+  "sd": 1.7,
+  "t": 0
+ },
+ "La bilirrubina|Juan Luis Guerra 4.40": {
+  "id": 8111647,
+  "d": 243,
+  "e": 77.3,
+  "r": 0.53,
+  "sd": 14.7,
+  "t": 1
+ },
+ "Burbujas de amor|Juan Luis Guerra 4.40": {
+  "id": 32879165,
+  "d": 250,
+  "e": 35.1,
+  "r": 0.88,
+  "sd": 0.6,
+  "t": 0
+ },
+ "Oye mi amor|Maná": {
+  "id": 8410563,
+  "d": 263,
+  "e": 96.5,
+  "r": 0,
+  "sd": 12.4,
+  "t": 0
+ },
+ "En el muelle de San Blas|Maná": {
+  "id": 7940264,
+  "d": 352,
+  "e": 300.3,
+  "r": 0,
+  "sd": 5.8,
+  "t": 0
+ },
+ "Desesperada|Marta Sánchez": {
+  "id": 32250475,
+  "d": 226,
+  "e": 45.8,
+  "r": 0.96,
+  "sd": 0,
+  "t": 1
+ },
+ "Mi tierra|Gloria Estefan": {
+  "id": 7974087,
+  "d": 278,
+  "e": 48,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "Lágrimas de amor|Camela": {
+  "id": 8360807,
+  "d": 242,
+  "e": 62.9,
+  "r": 0.85,
+  "sd": 9.5,
+  "t": 1
+ },
+ "Desátame|Mónica Naranjo": {
+  "id": 18367285,
+  "d": 287,
+  "e": 244.3,
+  "r": 0.11,
+  "sd": 16,
+  "t": 1
+ },
+ "Matador|Los Fabulosos Cadillacs": {
+  "id": 25048114,
+  "d": 273,
+  "e": 98.3,
+  "r": 0.2,
+  "sd": 0,
+  "t": 1
+ },
+ "Pájaros de barro|Manolo García": {
+  "id": 3452149,
+  "d": 246,
+  "e": 159.2,
+  "r": 0.33,
+  "sd": 0,
+  "t": 1
+ },
+ "La cosa más bella|Eros Ramazzotti": {
+  "id": 7237591,
+  "d": 264,
+  "e": 107.1,
+  "r": 0,
+  "sd": 9.1,
+  "t": 0
+ },
+ "Noches de bohemia|Navajita Plateá": {
+  "id": 21131110,
+  "d": 248,
+  "e": 224.8,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Bandido|Azúcar Moreno": {
+  "id": 36993531,
+  "d": 182,
+  "e": 150.9,
+  "r": 0.74,
+  "sd": 11.9,
+  "t": 1
+ },
+ "La soledad|Laura Pausini": {
+  "id": 30671433,
+  "d": 239,
+  "e": 176.1,
+  "r": 0.13,
+  "sd": 10.4,
+  "t": 1
+ },
+ "Escándalo|Raphael": {
+  "id": 29546776,
+  "d": 304,
+  "e": 82.7,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Así me gusta a mí|Chimo Bayo": {
+  "id": 30412325,
+  "d": 370,
+  "e": 77.8,
+  "r": 0.1,
+  "sd": 5.3,
+  "t": 0
+ },
+ "Amigos para siempre|Los Manolos": {
+  "id": 35907696,
+  "d": 262,
+  "e": 204.1,
+  "r": 0.79,
+  "sd": 0,
+  "t": 1
+ },
+ "Suavemente|Elvis Crespo": {
+  "id": 4030264,
+  "d": 267,
+  "e": 61.8,
+  "r": 1,
+  "sd": 12.8,
+  "t": 1
+ },
+ "Smells Like Teen Spirit|Nirvana": {
+  "id": 29577101,
+  "d": 301,
+  "e": 51.1,
+  "r": 1,
+  "sd": 2.1,
+  "t": 0
+ },
+ "I Will Always Love You|Whitney Houston": {
+  "id": 7852079,
+  "d": 271,
+  "e": 199.3,
+  "r": 0.44,
+  "sd": 6,
+  "t": 1
+ },
+ "Everybody (Backstreet's Back)|Backstreet Boys": {
+  "id": 7838109,
+  "d": 225,
+  "e": 56.6,
+  "r": 1,
+  "sd": 7.6,
+  "t": 1
+ },
+ "A fuego lento|Rosana": {
+  "id": 23946589,
+  "d": 220,
+  "e": 169.4,
+  "r": 0.86,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Enjoy the Silence|Depeche Mode": {
+  "id": 8130296,
+  "d": 255,
+  "e": 43.2,
+  "r": 0.75,
+  "sd": 0,
+  "t": 0
+ },
+ "...Baby One More Time|Britney Spears": {
+  "id": 15886314,
+  "d": 211,
+  "e": 164,
+  "r": 0.83,
+  "sd": 0,
+  "t": 1
+ },
+ "My Heart Will Go On|Céline Dion": {
+  "id": 3661776,
+  "d": 280,
+  "e": 77.9,
+  "r": 0.33,
+  "sd": 9.4,
+  "t": 0
+ },
+ "I Want It That Way|Backstreet Boys": {
+  "id": 7959335,
+  "d": 213,
+  "e": 48.3,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Wannabe|Spice Girls": {
+  "id": 7499345,
+  "d": 173,
+  "e": 35.1,
+  "r": 0.33,
+  "sd": 0,
+  "t": 0
+ },
+ "Zombie|The Cranberries": {
+  "id": 8294069,
+  "d": 306,
+  "e": 111.6,
+  "r": 0,
+  "sd": 0.5,
+  "t": 0
+ },
+ "Creep|Radiohead": {
+  "id": 7243962,
+  "d": 239,
+  "e": 60.1,
+  "r": 1,
+  "sd": 11.1,
+  "t": 1
+ },
+ "Song 2|Blur": {
+  "id": 5221019,
+  "d": 121,
+  "e": 44,
+  "r": 0.76,
+  "sd": 0,
+  "t": 0
+ },
+ "Wonderwall|Oasis": {
+  "id": 34599533,
+  "d": 259,
+  "e": 205.3,
+  "r": 0.18,
+  "sd": 2,
+  "t": 0
+ },
+ "Blue (Da Ba Dee)|Eiffel 65": {
+  "id": 9206761,
+  "d": 283,
+  "e": 33.3,
+  "r": 0.75,
+  "sd": 0,
+  "t": 0
+ },
+ "Believe|Cher": {
+  "id": 12897679,
+  "d": 239,
+  "e": 17.4,
+  "r": 0.83,
+  "sd": 10,
+  "t": 1
+ },
+ "Losing My Religion|R.E.M.": {
+  "id": 7078767,
+  "d": 266,
+  "e": 54,
+  "r": 1,
+  "sd": 5,
+  "t": 1
+ },
+ "U Can't Touch This|MC Hammer": {
+  "id": 7721099,
+  "d": 257,
+  "e": 227.8,
+  "r": 0.67,
+  "sd": 16.5,
+  "t": 1
+ },
+ "Rhythm Is a Dancer|Snap!": {
+  "id": 7297563,
+  "d": 332,
+  "e": 206.5,
+  "r": 0.41,
+  "sd": 0,
+  "t": 0
+ },
+ "What Is Love|Haddaway": {
+  "id": 8016699,
+  "d": 268,
+  "e": 228.9,
+  "r": 0.88,
+  "sd": 4.9,
+  "t": 1
+ },
+ "No Limit|2 Unlimited": {
+  "id": 7497638,
+  "d": 224,
+  "e": 77.3,
+  "r": 0.77,
+  "sd": 7.7,
+  "t": 1
+ },
+ "The Rhythm of the Night|Corona": {
+  "id": 7105487,
+  "d": 264,
+  "e": 130.8,
+  "r": 0.86,
+  "sd": 14.8,
+  "t": 1
+ },
+ "Freed from Desire|Gala": {
+  "id": 7370392,
+  "d": 214,
+  "e": 42.5,
+  "r": 0.79,
+  "sd": 0,
+  "t": 1
+ },
+ "Boom, Boom, Boom, Boom!!|Vengaboys": {
+  "id": 7924303,
+  "d": 202,
+  "e": 107.8,
+  "r": 0.8,
+  "sd": 2.7,
+  "t": 1
+ },
+ "Ice Ice Baby|Vanilla Ice": {
+  "id": 7611193,
+  "d": 254,
+  "e": 44.9,
+  "r": 0.93,
+  "sd": 0.3,
+  "t": 1
+ },
+ "All That She Wants|Ace of Base": {
+  "id": 40984459,
+  "d": 211,
+  "e": 51.5,
+  "r": 1,
+  "sd": 2.5,
+  "t": 1
+ },
+ "What's Up?|4 Non Blondes": {
+  "id": 9543992,
+  "d": 295,
+  "e": 85.7,
+  "r": 0.42,
+  "sd": 8.5,
+  "t": 0
+ },
+ "Torn|Natalie Imbruglia": {
+  "id": 7156110,
+  "d": 245,
+  "e": 59.7,
+  "r": 1,
+  "sd": 10.7,
+  "t": 1
+ },
+ "Bitter Sweet Symphony|The Verve": {
+  "id": 7600852,
+  "d": 358,
+  "e": 335.6,
+  "r": 0.17,
+  "sd": 17.4,
+  "t": 1
+ },
+ "Ironic|Alanis Morissette": {
+  "id": 5881009,
+  "d": 229,
+  "e": 33.6,
+  "r": 0.5,
+  "sd": 1.1,
+  "t": 0
+ },
+ "Under the Bridge|Red Hot Chili Peppers": {
+  "id": 7497971,
+  "d": 264,
+  "e": 193.9,
+  "r": 0,
+  "sd": 8.6,
+  "t": 0
+ },
+ "Californication|Red Hot Chili Peppers": {
+  "id": 21740950,
+  "d": 330,
+  "e": 90.5,
+  "r": 0.08,
+  "sd": 6.7,
+  "t": 1
+ },
+ "Don't Speak|No Doubt": {
+  "id": 7498519,
+  "d": 263,
+  "e": 187.7,
+  "r": 0.8,
+  "sd": 0,
+  "t": 1
+ },
+ "Black or White|Michael Jackson": {
+  "id": 7261983,
+  "d": 255,
+  "e": 185.4,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "I Don't Want to Miss a Thing|Aerosmith": {
+  "id": 5090290,
+  "d": 299,
+  "e": 139.5,
+  "r": 0.17,
+  "sd": 13.5,
+  "t": 0
+ },
+ "Mambo No. 5|Lou Bega": {
+  "id": 5692795,
+  "d": 220,
+  "e": 109.8,
+  "r": 0.86,
+  "sd": 0,
+  "t": 0
+ },
+ "Gangsta's Paradise|Coolio": {
+  "id": 3815996,
+  "d": 240,
+  "e": 48.7,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Wind of Change|Scorpions": {
+  "id": 7437486,
+  "d": 312,
+  "e": 174,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Nothing Else Matters|Metallica": {
+  "id": 7712170,
+  "d": 389,
+  "e": 60.3,
+  "r": 1,
+  "sd": 11.3,
+  "t": 1
+ },
+ "Men in Black|Will Smith": {
+  "id": 31474926,
+  "d": 227,
+  "e": 16.6,
+  "r": 1,
+  "sd": 11.1,
+  "t": 1
+ },
+ "Nothing Compares 2 U|Sinéad O'Connor": {
+  "id": 7838211,
+  "d": 299,
+  "e": 244.8,
+  "r": 0.2,
+  "sd": 14.8,
+  "t": 0
+ },
+ "Joyride|Roxette": {
+  "id": 8355497,
+  "d": 263,
+  "e": 199.6,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Smooth|Santana & Rob Thomas": {
+  "id": 4896933,
+  "d": 295,
+  "e": 214.7,
+  "r": 0.24,
+  "sd": 9.9,
+  "t": 1
+ },
+ "Basket Case|Green Day": {
+  "id": 7077774,
+  "d": 182,
+  "e": 70.3,
+  "r": 0.33,
+  "sd": 15,
+  "t": 0
+ },
+ "Around the World|Daft Punk": {
+  "id": 4688474,
+  "d": 430,
+  "e": 65,
+  "r": 0.8,
+  "sd": 16,
+  "t": 1
+ },
+ "Tubthumping|Chumbawamba": {
+  "id": 7704860,
+  "d": 213,
+  "e": 169,
+  "r": 0.92,
+  "sd": 5.8,
+  "t": 0
+ },
+ "I Like to Move It|Reel 2 Real": {
+  "id": 3451380,
+  "d": 238,
+  "e": 9.4,
+  "r": 0.26,
+  "sd": 0,
+  "t": 0
+ },
+ "Barbie Girl|Aqua": {
+  "id": 8248044,
+  "d": 196,
+  "e": 126.4,
+  "r": 0.47,
+  "sd": 8.3,
+  "t": 1
+ },
+ "Vino tinto|Estopa": {
+  "id": 20178408,
+  "d": 196,
+  "e": 22,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Devil Came to Me|Dover": {
+  "id": 7257099,
+  "d": 276,
+  "e": 12.8,
+  "r": 0.93,
+  "sd": 3.3,
+  "t": 1
+ },
+ "Rosas|La Oreja de Van Gogh": {
+  "id": 8153089,
+  "d": 237,
+  "e": 54.1,
+  "r": 1,
+  "sd": 5.1,
+  "t": 1
+ },
+ "Muñeca de trapo|La Oreja de Van Gogh": {
+  "id": 991099,
+  "d": 234,
+  "e": 78.4,
+  "r": 0.8,
+  "sd": 4,
+  "t": 0
+ },
+ "Puedes contar conmigo|La Oreja de Van Gogh": {
+  "id": 32088997,
+  "d": 236,
+  "e": 60.8,
+  "r": 1,
+  "sd": 11.8,
+  "t": 0
+ },
+ "Aserejé|Las Ketchup": {
+  "id": 1664715,
+  "d": 203,
+  "e": 36,
+  "r": 0.62,
+  "sd": 0,
+  "t": 1
+ },
+ "La playa|La Oreja de Van Gogh": {
+  "id": 33186661,
+  "d": 247,
+  "e": 65,
+  "r": 0.75,
+  "sd": 10.5,
+  "t": 0
+ },
+ "Zapatillas|El Canto del Loco": {
+  "id": 33159899,
+  "d": 174,
+  "e": 36.2,
+  "r": 0.31,
+  "sd": 0,
+  "t": 0
+ },
+ "Sin ti no soy nada|Amaral": {
+  "id": 709292,
+  "d": 269,
+  "e": 82,
+  "r": 0.45,
+  "sd": 17.2,
+  "t": 1
+ },
+ "Días de verano|Amaral": {
+  "id": 8379022,
+  "d": 208,
+  "e": 171,
+  "r": 0.33,
+  "sd": 3.1,
+  "t": 1
+ },
+ "Cuando tú vas|Chenoa": {
+  "id": 1160419,
+  "d": 198,
+  "e": 59.6,
+  "r": 1,
+  "sd": 10.6,
+  "t": 1
+ },
+ "Bulería|David Bisbal": {
+  "id": 8425387,
+  "d": 252,
+  "e": 121.7,
+  "r": 0.2,
+  "sd": 11.1,
+  "t": 1
+ },
+ "El universo sobre mí|Amaral": {
+  "id": 12227723,
+  "d": 249,
+  "e": 85.6,
+  "r": 0.64,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Europe's Living a Celebration|Rosa": {
+  "id": 24892932,
+  "d": 173,
+  "e": 133.7,
+  "r": 0.68,
+  "sd": 0.6,
+  "t": 1
+ },
+ "Ave María|David Bisbal": {
+  "id": 8385561,
+  "d": 211,
+  "e": 172.9,
+  "r": 0.5,
+  "sd": 10,
+  "t": 1
+ },
+ "La madre de José|El Canto del Loco": {
+  "id": 2671939,
+  "d": 191,
+  "e": 42.2,
+  "r": 0.43,
+  "sd": 2.8,
+  "t": 0
+ },
+ "Soldadito marinero|Fito & Fitipaldis": {
+  "id": 3055340,
+  "d": 254,
+  "e": 190.4,
+  "r": 0.5,
+  "sd": 11.2,
+  "t": 1
+ },
+ "Caminando por la vida|Melendi": {
+  "id": 21192830,
+  "d": 212,
+  "e": 38.3,
+  "r": 0.68,
+  "sd": 0,
+  "t": 0
+ },
+ "Malo|Bebe": {
+  "id": 8452530,
+  "d": 213,
+  "e": 60.5,
+  "r": 1,
+  "sd": 11.5,
+  "t": 1
+ },
+ "Por la boca vive el pez|Fito & Fitipaldis": {
+  "id": 14856685,
+  "d": 269,
+  "e": 38.4,
+  "r": 0.2,
+  "sd": 2.9,
+  "t": 0
+ },
+ "Dile que la quiero|David Civera": {
+  "id": 10796639,
+  "d": 186,
+  "e": 116.4,
+  "r": 0.7,
+  "sd": 0,
+  "t": 0
+ },
+ "Suerte|Shakira": {
+  "id": 13592822,
+  "d": 194,
+  "e": 43,
+  "r": 0.63,
+  "sd": 0.6,
+  "t": 1
+ },
+ "A Dios le pido|Juanes": {
+  "id": 7918464,
+  "d": 205,
+  "e": 78.8,
+  "r": 0.81,
+  "sd": 0,
+  "t": 1
+ },
+ "La tortura|Shakira & Alejandro Sanz": {
+  "id": 30556743,
+  "d": 213,
+  "e": 52.6,
+  "r": 1,
+  "sd": 3.6,
+  "t": 0
+ },
+ "La camisa negra|Juanes": {
+  "id": 30665007,
+  "d": 216,
+  "e": 80.6,
+  "r": 0.29,
+  "sd": 1.4,
+  "t": 0
+ },
+ "Loba|Shakira": {
+  "id": 33273123,
+  "d": 188,
+  "e": 20.5,
+  "r": 0.5,
+  "sd": 13.8,
+  "t": 1
+ },
+ "Yo quiero bailar|Sonia & Selena": {
+  "id": 1160501,
+  "d": 213,
+  "e": 107.6,
+  "r": 0.88,
+  "sd": 1.4,
+  "t": 1
+ },
+ "La casa por el tejado|Fito & Fitipaldis": {
+  "id": 9266042,
+  "d": 267,
+  "e": 55.7,
+  "r": 1,
+  "sd": 6.7,
+  "t": 1
+ },
+ "Sueño su boca|Raúl": {
+  "id": 22868350,
+  "d": 235,
+  "e": 58.5,
+  "r": 1,
+  "sd": 9.5,
+  "t": 1
+ },
+ "Gasolina|Daddy Yankee": {
+  "id": 8152252,
+  "d": 193,
+  "e": 29.6,
+  "r": 0.55,
+  "sd": 13.8,
+  "t": 1
+ },
+ "Lady Madrid|Pereza": {
+  "id": 8396638,
+  "d": 192,
+  "e": 41.6,
+  "r": 0.67,
+  "sd": 1.1,
+  "t": 1
+ },
+ "Princesas|Pereza": {
+  "id": 8437913,
+  "d": 217,
+  "e": 53.5,
+  "r": 1,
+  "sd": 4.5,
+  "t": 1
+ },
+ "El baile del gorila|Melody": {
+  "id": 7995726,
+  "d": 188,
+  "e": 39.2,
+  "r": 0.56,
+  "sd": 0,
+  "t": 0
+ },
+ "Moving|Macaco": {
+  "id": 9598444,
+  "d": 199,
+  "e": 16.3,
+  "r": 0.58,
+  "sd": 8.3,
+  "t": 1
+ },
+ "Ahí estás tú|Chambao": {
+  "id": 3056346,
+  "d": 329,
+  "e": 207.2,
+  "r": 0,
+  "sd": 7.4,
+  "t": 0
+ },
+ "Pa' mi guerrera|Huecco": {
+  "id": 33769845,
+  "d": 260,
+  "e": 96.2,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Esta soy yo|El Sueño de Morfeo": {
+  "id": 4156198,
+  "d": 259,
+  "e": 215.2,
+  "r": 0.8,
+  "sd": 9.7,
+  "t": 1
+ },
+ "Son de amores|Andy & Lucas": {
+  "id": 20883929,
+  "d": 231,
+  "e": 64,
+  "r": 0.85,
+  "sd": 15,
+  "t": 1
+ },
+ "Ni una sola palabra|Paulina Rubio": {
+  "id": 8152950,
+  "d": 225,
+  "e": 49.7,
+  "r": 1,
+  "sd": 0.7,
+  "t": 1
+ },
+ "Torero|Chayanne": {
+  "id": 30304206,
+  "d": 217,
+  "e": 50,
+  "r": 1,
+  "sd": 1,
+  "t": 1
+ },
+ "Sin miedo a nada|Álex Ubago": {
+  "id": 17520015,
+  "d": 311,
+  "e": 238.8,
+  "r": 0,
+  "sd": 3.8,
+  "t": 0
+ },
+ "Bonito|Jarabe de Palo": {
+  "id": 5397662,
+  "d": 254,
+  "e": 103.4,
+  "r": 0.35,
+  "sd": 3.1,
+  "t": 1
+ },
+ "Colgando en tus manos|Carlos Baute & Marta Sánchez": {
+  "id": 2116262,
+  "d": 232,
+  "e": 209.3,
+  "r": 0.35,
+  "sd": 5.4,
+  "t": 1
+ },
+ "La bomba|King África": {
+  "id": 7791189,
+  "d": 199,
+  "e": 31.7,
+  "r": 0.52,
+  "sd": 1.8,
+  "t": 0
+ },
+ "Obsesión|Aventura": {
+  "id": 30652992,
+  "d": 254,
+  "e": 214.8,
+  "r": 0.2,
+  "sd": 10.1,
+  "t": 1
+ },
+ "Tenía tanto que darte|Nena Daconte": {
+  "id": 8279399,
+  "d": 205,
+  "e": 34.6,
+  "r": 0.63,
+  "sd": 1,
+  "t": 1
+ },
+ "Me voy|Julieta Venegas": {
+  "id": 7183877,
+  "d": 188,
+  "e": 154.7,
+  "r": 0.69,
+  "sd": 0,
+  "t": 1
+ },
+ "Nada que perder|Pignoise": {
+  "id": 40806123,
+  "d": 197,
+  "e": 159.9,
+  "r": 0.68,
+  "sd": 0.8,
+  "t": 1
+ },
+ "Sobreviviré|Mónica Naranjo": {
+  "id": 8370636,
+  "d": 297,
+  "e": 211.4,
+  "r": 0.56,
+  "sd": 12.8,
+  "t": 0
+ },
+ "Hips Don't Lie|Shakira & Wyclef Jean": {
+  "id": 5780133,
+  "d": 221,
+  "e": 62.5,
+  "r": 1,
+  "sd": 13.5,
+  "t": 0
+ },
+ "Crazy in Love|Beyoncé & JAY-Z": {
+  "id": 9171891,
+  "d": 235,
+  "e": 63.7,
+  "r": 1,
+  "sd": 14.7,
+  "t": 1
+ },
+ "Quiero ser|Amaia Montero": {
+  "id": 32224684,
+  "d": 258,
+  "e": 54.4,
+  "r": 1,
+  "sd": 5.4,
+  "t": 0
+ },
+ "Me gustas tú|Manu Chao": {
+  "id": 7885438,
+  "d": 240,
+  "e": 141.5,
+  "r": 0.67,
+  "sd": 0,
+  "t": 1
+ },
+ "Lose Yourself|Eminem": {
+  "id": 30651950,
+  "d": 326,
+  "e": 99.3,
+  "r": 0,
+  "sd": 0.3,
+  "t": 0
+ },
+ "Single Ladies (Put a Ring on It)|Beyoncé": {
+  "id": 41350058,
+  "d": 193,
+  "e": 168.8,
+  "r": 0.5,
+  "sd": 2,
+  "t": 0
+ },
+ "El secreto de las tortugas|Maldita Nerea": {
+  "id": 35724364,
+  "d": 247,
+  "e": 146.1,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Umbrella|Rihanna & JAY-Z": {
+  "id": 30813910,
+  "d": 275,
+  "e": 75.5,
+  "r": 0.8,
+  "sd": 10.9,
+  "t": 1
+ },
+ "Poker Face|Lady Gaga": {
+  "id": 30068429,
+  "d": 237,
+  "e": 218,
+  "r": 0.96,
+  "sd": 3.7,
+  "t": 1
+ },
+ "Don't Stop the Music|Rihanna": {
+  "id": 15952314,
+  "d": 267,
+  "e": 242.3,
+  "r": 0.09,
+  "sd": 14.8,
+  "t": 0
+ },
+ "Where Is the Love?|Black Eyed Peas": {
+  "id": 8066603,
+  "d": 273,
+  "e": 151.6,
+  "r": 0.26,
+  "sd": 13,
+  "t": 0
+ },
+ "Bad Romance|Lady Gaga": {
+  "id": 12897628,
+  "d": 295,
+  "e": 266.4,
+  "r": 0.39,
+  "sd": 13.9,
+  "t": 1
+ },
+ "I Gotta Feeling|Black Eyed Peas": {
+  "id": 8198647,
+  "d": 289,
+  "e": 47.9,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "Rehab|Amy Winehouse": {
+  "id": 5521656,
+  "d": 211,
+  "e": 65,
+  "r": 0.88,
+  "sd": 16,
+  "t": 1
+ },
+ "Yellow|Coldplay": {
+  "id": 7831633,
+  "d": 267,
+  "e": 235.3,
+  "r": 0.11,
+  "sd": 1.2,
+  "t": 1
+ },
+ "Viva la Vida|Coldplay": {
+  "id": 4147944,
+  "d": 242,
+  "e": 69.1,
+  "r": 0.44,
+  "sd": 12.3,
+  "t": 0
+ },
+ "Oops!... I Did It Again|Britney Spears": {
+  "id": 7470366,
+  "d": 211,
+  "e": 48.2,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Toxic|Britney Spears": {
+  "id": 7483746,
+  "d": 199,
+  "e": 167.8,
+  "r": 0.92,
+  "sd": 11.9,
+  "t": 1
+ },
+ "Back to Black|Amy Winehouse": {
+  "id": 7802475,
+  "d": 240,
+  "e": 129.1,
+  "r": 0.05,
+  "sd": 7.3,
+  "t": 1
+ },
+ "Can't Get You Out of My Head|Kylie Minogue": {
+  "id": 8316193,
+  "d": 231,
+  "e": 14.5,
+  "r": 0.63,
+  "sd": 0.4,
+  "t": 1
+ },
+ "Bring Me to Life|Evanescence": {
+  "id": 8278913,
+  "d": 236,
+  "e": 199.9,
+  "r": 0.53,
+  "sd": 3.2,
+  "t": 0
+ },
+ "Mr. Brightside|The Killers": {
+  "id": 8164860,
+  "d": 223,
+  "e": 187.8,
+  "r": 0.56,
+  "sd": 14.1,
+  "t": 1
+ },
+ "Murder on the Dancefloor|Sophie Ellis-Bextor": {
+  "id": 8447504,
+  "d": 230,
+  "e": 54.1,
+  "r": 1,
+  "sd": 5.1,
+  "t": 0
+ },
+ "Crazy|Gnarls Barkley": {
+  "id": 7929180,
+  "d": 177,
+  "e": 35.1,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Seven Nation Army|The White Stripes": {
+  "id": 7020350,
+  "d": 232,
+  "e": 15.8,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "In the End|Linkin Park": {
+  "id": 38523685,
+  "d": 216,
+  "e": 53.2,
+  "r": 1,
+  "sd": 4.2,
+  "t": 1
+ },
+ "Hey Ya!|Outkast": {
+  "id": 5163627,
+  "d": 235,
+  "e": 34.2,
+  "r": 0.8,
+  "sd": 0.7,
+  "t": 1
+ },
+ "Dragostea Din Tei|O-Zone": {
+  "id": 7501841,
+  "d": 214,
+  "e": 174.7,
+  "r": 0.89,
+  "sd": 12.8,
+  "t": 1
+ },
+ "One More Time|Daft Punk": {
+  "id": 7737332,
+  "d": 320,
+  "e": 217.9,
+  "r": 0.81,
+  "sd": 14.4,
+  "t": 1
+ },
+ "You're Beautiful|James Blunt": {
+  "id": 7372580,
+  "d": 212,
+  "e": 59,
+  "r": 1,
+  "sd": 10,
+  "t": 1
+ },
+ "It's My Life|Bon Jovi": {
+  "id": 8277402,
+  "d": 224,
+  "e": 49.4,
+  "r": 1,
+  "sd": 0.4,
+  "t": 1
+ },
+ "I Kissed a Girl|Katy Perry": {
+  "id": 37713904,
+  "d": 180,
+  "e": 32.8,
+  "r": 0.63,
+  "sd": 2.4,
+  "t": 1
+ },
+ "Complicated|Avril Lavigne": {
+  "id": 7830499,
+  "d": 245,
+  "e": 65.1,
+  "r": 0.9,
+  "sd": 4.5,
+  "t": 1
+ },
+ "Feel Good Inc.|Gorillaz": {
+  "id": 40390829,
+  "d": 221,
+  "e": 10.8,
+  "r": 0.3,
+  "sd": 16.7,
+  "t": 0
+ },
+ "I'm Yours|Jason Mraz": {
+  "id": 7232691,
+  "d": 243,
+  "e": 221.6,
+  "r": 0,
+  "sd": 15.9,
+  "t": 0
+ },
+ "Sex on Fire|Kings of Leon": {
+  "id": 7839396,
+  "d": 203,
+  "e": 134.5,
+  "r": 0.63,
+  "sd": 1.5,
+  "t": 0
+ },
+ "Boulevard of Broken Dreams|Green Day": {
+  "id": 7601496,
+  "d": 261,
+  "e": 190.1,
+  "r": 0.88,
+  "sd": 0,
+  "t": 0
+ },
+ "All the Things She Said|t.A.T.u.": {
+  "id": 8278868,
+  "d": 213,
+  "e": 141.7,
+  "r": 0.71,
+  "sd": 5.3,
+  "t": 1
+ },
+ "Love Story|Taylor Swift": {
+  "id": 5671415,
+  "d": 236,
+  "e": 63,
+  "r": 1,
+  "sd": 14,
+  "t": 1
+ },
+ "In da Club|50 Cent": {
+  "id": 7783867,
+  "d": 193,
+  "e": 79.8,
+  "r": 0,
+  "sd": 1,
+  "t": 0
+ },
+ "When Love Takes Over|David Guetta & Kelly Rowland": {
+  "id": 29744083,
+  "d": 191,
+  "e": 86.9,
+  "r": 0,
+  "sd": 2,
+  "t": 0
+ },
+ "A Thousand Miles|Vanessa Carlton": {
+  "id": 7500086,
+  "d": 237,
+  "e": 37.5,
+  "r": 0.45,
+  "sd": 1.9,
+  "t": 1
+ },
+ "Despacito|Luis Fonsi & Daddy Yankee": {
+  "id": 5182264,
+  "d": 229,
+  "e": 204.9,
+  "r": 0.77,
+  "sd": 13.2,
+  "t": 1
+ },
+ "Bailando|Enrique Iglesias & Gente de Zona": {
+  "id": 7258449,
+  "d": 244,
+  "e": 47.1,
+  "r": 0.81,
+  "sd": 0.8,
+  "t": 1
+ },
+ "Saturno|Pablo Alborán": {
+  "id": 24944021,
+  "d": 254,
+  "e": 92.1,
+  "r": 0.6,
+  "sd": 13.4,
+  "t": 1
+ },
+ "Duele el corazón|Enrique Iglesias & Wisin": {
+  "id": 3009196,
+  "d": 200,
+  "e": 50.3,
+  "r": 1,
+  "sd": 1.3,
+  "t": 1
+ },
+ "Party in the U.S.A.|Miley Cyrus": {
+  "id": 7296431,
+  "d": 202,
+  "e": 50,
+  "r": 1,
+  "sd": 1,
+  "t": 1
+ },
+ "Malamente|ROSALÍA": {
+  "id": 2392361,
+  "d": 149,
+  "e": 126.6,
+  "r": 0.5,
+  "sd": 13.4,
+  "t": 1
+ },
+ "Con altura|ROSALÍA & J Balvin": {
+  "id": 5186191,
+  "d": 162,
+  "e": 57.7,
+  "r": 1,
+  "sd": 8.7,
+  "t": 1
+ },
+ "Lo malo|Aitana & Ana Guerra": {
+  "id": 11961361,
+  "d": 180,
+  "e": 136.3,
+  "r": 0.43,
+  "sd": 0,
+  "t": 0
+ },
+ "Vas a quedarte|Aitana": {
+  "id": 6433667,
+  "d": 226,
+  "e": 204.4,
+  "r": 0.79,
+  "sd": 14,
+  "t": 1
+ },
+ "Teléfono|Aitana": {
+  "id": 7914795,
+  "d": 163,
+  "e": 22.2,
+  "r": 0.62,
+  "sd": 10,
+  "t": 1
+ },
+ "Solamente tú|Pablo Alborán": {
+  "id": 8255308,
+  "d": 247,
+  "e": 109.8,
+  "r": 0.8,
+  "sd": 2.2,
+  "t": 1
+ },
+ "Besos en guerra|Morat & Juanes": {
+  "id": 6429120,
+  "d": 229,
+  "e": 68.6,
+  "r": 0.72,
+  "sd": 13.1,
+  "t": 0
+ },
+ "Cómo te atreves|Morat": {
+  "id": 7486812,
+  "d": 241,
+  "e": 73.4,
+  "r": 0.72,
+  "sd": 9.9,
+  "t": 1
+ },
+ "Mala mujer|C. Tangana": {
+  "id": 8077760,
+  "d": 220,
+  "e": 65,
+  "r": 0.85,
+  "sd": 12,
+  "t": 1
+ },
+ "Qué bonito es querer|Manuel Carrasco": {
+  "id": 6096162,
+  "d": 270,
+  "e": 61.2,
+  "r": 1,
+  "sd": 12.2,
+  "t": 1
+ },
+ "El mismo sol|Álvaro Soler": {
+  "id": 7517169,
+  "d": 180,
+  "e": 162.4,
+  "r": 0.36,
+  "sd": 2.6,
+  "t": 1
+ },
+ "Sofia|Álvaro Soler": {
+  "id": 8284692,
+  "d": 210,
+  "e": 39.7,
+  "r": 0.93,
+  "sd": 1.8,
+  "t": 1
+ },
+ "La cintura|Álvaro Soler": {
+  "id": 8052242,
+  "d": 205,
+  "e": 179.2,
+  "r": 0.9,
+  "sd": 8.4,
+  "t": 0
+ },
+ "Pan y mantequilla|Efecto Pasillo": {
+  "id": 32250272,
+  "d": 202,
+  "e": 32,
+  "r": 0.45,
+  "sd": 11.9,
+  "t": 0
+ },
+ "Vivir mi vida|Marc Anthony": {
+  "id": 5999847,
+  "d": 255,
+  "e": 74.6,
+  "r": 0.3,
+  "sd": 9.7,
+  "t": 0
+ },
+ "Cero|Dani Martín": {
+  "id": 32382597,
+  "d": 270,
+  "e": 71.3,
+  "r": 0.71,
+  "sd": 10.8,
+  "t": 1
+ },
+ "Bailando por ahí|Juan Magán": {
+  "id": 32907112,
+  "d": 182,
+  "e": 15.3,
+  "r": 0,
+  "sd": 0.3,
+  "t": 0
+ },
+ "Mi héroe|Antonio Orozco": {
+  "id": 8348766,
+  "d": 234,
+  "e": 94.1,
+  "r": 0.33,
+  "sd": 16,
+  "t": 0
+ },
+ "Terriblemente cruel|Leiva": {
+  "id": 5211086,
+  "d": 228,
+  "e": 55.8,
+  "r": 1,
+  "sd": 6.8,
+  "t": 1
+ },
+ "La mujer de verde|IZAL": {
+  "id": 5907552,
+  "d": 304,
+  "e": 88.5,
+  "r": 0.46,
+  "sd": 0,
+  "t": 0
+ },
+ "Destino o casualidad|Melendi & Ha*Ash": {
+  "id": 29924825,
+  "d": 258,
+  "e": 87.1,
+  "r": 0,
+  "sd": 1,
+  "t": 0
+ },
+ "Felices los 4|Maluma": {
+  "id": 3520202,
+  "d": 230,
+  "e": 49.5,
+  "r": 1,
+  "sd": 0.5,
+  "t": 1
+ },
+ "Tu jardín con enanitos|Melendi": {
+  "id": 9293960,
+  "d": 236,
+  "e": 65.2,
+  "r": 0.86,
+  "sd": 16.2,
+  "t": 1
+ },
+ "Mi gente|J Balvin & Willy William": {
+  "id": 8309536,
+  "d": 189,
+  "e": 37.8,
+  "r": 0.83,
+  "sd": 0,
+  "t": 1
+ },
+ "Ginza|J Balvin": {
+  "id": 29530625,
+  "d": 170,
+  "e": 10,
+  "r": 1,
+  "sd": 10.3,
+  "t": 0
+ },
+ "Limbo|Daddy Yankee": {
+  "id": 8380036,
+  "d": 225,
+  "e": 196.6,
+  "r": 0.28,
+  "sd": 1,
+  "t": 0
+ },
+ "El perdón|Nicky Jam & Enrique Iglesias": {
+  "id": 3960210,
+  "d": 207,
+  "e": 54.9,
+  "r": 1,
+  "sd": 5.9,
+  "t": 0
+ },
+ "Blanco y negro|Malú": {
+  "id": 3959800,
+  "d": 234,
+  "e": 47,
+  "r": 1,
+  "sd": 5.6,
+  "t": 0
+ },
+ "El amante|Nicky Jam": {
+  "id": 21235114,
+  "d": 216,
+  "e": 41.1,
+  "r": 0.92,
+  "sd": 2.5,
+  "t": 0
+ },
+ "Waka Waka (Esto es África)|Shakira": {
+  "id": 7986616,
+  "d": 203,
+  "e": 101.2,
+  "r": 0.67,
+  "sd": 0,
+  "t": 1
+ },
+ "La bicicleta|Carlos Vives & Shakira": {
+  "id": 40682506,
+  "d": 229,
+  "e": 45,
+  "r": 0.85,
+  "sd": 0,
+  "t": 0
+ },
+ "Reggaetón lento|CNCO": {
+  "id": 30414971,
+  "d": 222,
+  "e": 70.2,
+  "r": 0.41,
+  "sd": 11.7,
+  "t": 1
+ },
+ "Dura|Daddy Yankee": {
+  "id": 8279740,
+  "d": 200,
+  "e": 22.9,
+  "r": 0.52,
+  "sd": 13.8,
+  "t": 1
+ },
+ "Con calma|Daddy Yankee & Snow": {
+  "id": 30241328,
+  "d": 192,
+  "e": 58.1,
+  "r": 1,
+  "sd": 9.1,
+  "t": 1
+ },
+ "Loca|Shakira": {
+  "id": 31687817,
+  "d": 186,
+  "e": 60.7,
+  "r": 1,
+  "sd": 11.7,
+  "t": 1
+ },
+ "Chantaje|Shakira & Maluma": {
+  "id": 16771350,
+  "d": 196,
+  "e": 45.3,
+  "r": 0.97,
+  "sd": 0,
+  "t": 1
+ },
+ "Danza Kuduro|Don Omar & Lucenzo": {
+  "id": 7832183,
+  "d": 198,
+  "e": 21.1,
+  "r": 0.45,
+  "sd": 12.7,
+  "t": 0
+ },
+ "Sin pijama|Becky G & Natti Natasha": {
+  "id": 36578716,
+  "d": 188,
+  "e": 85.4,
+  "r": 0.25,
+  "sd": 14.4,
+  "t": 1
+ },
+ "Me rehúso|Danny Ocean": {
+  "id": 17868443,
+  "d": 206,
+  "e": 164.5,
+  "r": 0.94,
+  "sd": 5.8,
+  "t": 1
+ },
+ "La gozadera|Gente de Zona & Marc Anthony": {
+  "id": 4609623,
+  "d": 203,
+  "e": 73.3,
+  "r": 0.4,
+  "sd": 9.8,
+  "t": 1
+ },
+ "Ya no quiero ná|Lola Indigo": {
+  "id": 8343092,
+  "d": 192,
+  "e": 36,
+  "r": 1,
+  "sd": 1.8,
+  "t": 1
+ },
+ "Traicionera|Sebastián Yatra": {
+  "id": 29979018,
+  "d": 228,
+  "e": 191.9,
+  "r": 0.88,
+  "sd": 6.1,
+  "t": 1
+ },
+ "¡Corre!|Jesse & Joy": {
+  "id": 10081258,
+  "d": 288,
+  "e": 50.1,
+  "r": 1,
+  "sd": 1.1,
+  "t": 1
+ },
+ "Calma (Remix)|Pedro Capó & Farruko": {
+  "id": 33930071,
+  "d": 240,
+  "e": 37.1,
+  "r": 0.83,
+  "sd": 0,
+  "t": 0
+ },
+ "La puerta violeta|Rozalén": {
+  "id": 37606409,
+  "d": 200,
+  "e": 155.3,
+  "r": 0.8,
+  "sd": 10.5,
+  "t": 0
+ },
+ "Tutu|Camilo & Pedro Capó": {
+  "id": 5668557,
+  "d": 179,
+  "e": 33.1,
+  "r": 0.52,
+  "sd": 0,
+  "t": 1
+ },
+ "Ai se eu te pego|Michel Teló": {
+  "id": 4065651,
+  "d": 166,
+  "e": 103.6,
+  "r": 0.76,
+  "sd": 8.3,
+  "t": 1
+ },
+ "Tusa|KAROL G & Nicki Minaj": {
+  "id": 22604641,
+  "d": 200,
+  "e": 97.8,
+  "r": 0.5,
+  "sd": 0.8,
+  "t": 0
+ },
+ "Lo siento|Beret": {
+  "id": 11028795,
+  "d": 230,
+  "e": 58.2,
+  "r": 1,
+  "sd": 9.2,
+  "t": 1
+ },
+ "Rolling in the Deep|Adele": {
+  "id": 7137377,
+  "d": 228,
+  "e": 62.3,
+  "r": 1,
+  "sd": 13.3,
+  "t": 1
+ },
+ "Happy|Pharrell Williams": {
+  "id": 7957893,
+  "d": 233,
+  "e": 138.7,
+  "r": 0.3,
+  "sd": 11.6,
+  "t": 1
+ },
+ "Perfect|Ed Sheeran": {
+  "id": 8244758,
+  "d": 263,
+  "e": 161.1,
+  "r": 0.86,
+  "sd": 13.3,
+  "t": 0
+ },
+ "Someone Like You|Adele": {
+  "id": 7137504,
+  "d": 285,
+  "e": 217.6,
+  "r": 0.53,
+  "sd": 11.4,
+  "t": 1
+ },
+ "Hello|Adele": {
+  "id": 7136713,
+  "d": 296,
+  "e": 206.7,
+  "r": 0.07,
+  "sd": 4.6,
+  "t": 1
+ },
+ "Shape of You|Ed Sheeran": {
+  "id": 12900630,
+  "d": 234,
+  "e": 73.1,
+  "r": 0.8,
+  "sd": 11.7,
+  "t": 1
+ },
+ "Thinking Out Loud|Ed Sheeran": {
+  "id": 30437004,
+  "d": 282,
+  "e": 83.2,
+  "r": 0.14,
+  "sd": 0,
+  "t": 0
+ },
+ "Locked out of Heaven|Bruno Mars": {
+  "id": 12586557,
+  "d": 233,
+  "e": 58.7,
+  "r": 1,
+  "sd": 9.7,
+  "t": 1
+ },
+ "Just the Way You Are|Bruno Mars": {
+  "id": 7470259,
+  "d": 221,
+  "e": 51.4,
+  "r": 1,
+  "sd": 2.4,
+  "t": 1
+ },
+ "Get Lucky|Daft Punk & Pharrell Williams": {
+  "id": 3606695,
+  "d": 367,
+  "e": 230.2,
+  "r": 0.52,
+  "sd": 11.5,
+  "t": 1
+ },
+ "Uptown Funk|Mark Ronson & Bruno Mars": {
+  "id": 7721158,
+  "d": 270,
+  "e": 45.7,
+  "r": 0.93,
+  "sd": 1.1,
+  "t": 1
+ },
+ "Levels|Avicii": {
+  "id": 7491565,
+  "d": 336,
+  "e": 171.4,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Gangnam Style|PSY": {
+  "id": 7502064,
+  "d": 219,
+  "e": 196.7,
+  "r": 0.53,
+  "sd": 17.3,
+  "t": 0
+ },
+ "Firework|Katy Perry": {
+  "id": 8278213,
+  "d": 228,
+  "e": 53.4,
+  "r": 1,
+  "sd": 4.4,
+  "t": 1
+ },
+ "Roar|Katy Perry": {
+  "id": 12900438,
+  "d": 223,
+  "e": 139,
+  "r": 0.54,
+  "sd": 10.9,
+  "t": 1
+ },
+ "Wake Me Up|Avicii": {
+  "id": 7503575,
+  "d": 250,
+  "e": 38,
+  "r": 0.89,
+  "sd": 1.5,
+  "t": 1
+ },
+ "Moves Like Jagger|Maroon 5 & Christina Aguilera": {
+  "id": 7864435,
+  "d": 201,
+  "e": 54.2,
+  "r": 1,
+  "sd": 5.2,
+  "t": 1
+ },
+ "Somebody That I Used to Know|Gotye & Kimbra": {
+  "id": 8024768,
+  "d": 245,
+  "e": 119,
+  "r": 0,
+  "sd": 14,
+  "t": 0
+ },
+ "Party Rock Anthem|LMFAO": {
+  "id": 3160824,
+  "d": 263,
+  "e": 167.2,
+  "r": 0.21,
+  "sd": 0,
+  "t": 0
+ },
+ "Call Me Maybe|Carly Rae Jepsen": {
+  "id": 32317173,
+  "d": 193,
+  "e": 148.8,
+  "r": 0.58,
+  "sd": 0,
+  "t": 1
+ },
+ "Sugar|Maroon 5": {
+  "id": 36907785,
+  "d": 235,
+  "e": 24.5,
+  "r": 1,
+  "sd": 2.8,
+  "t": 1
+ },
+ "Believer|Imagine Dragons": {
+  "id": 8275520,
+  "d": 204,
+  "e": 54.7,
+  "r": 1,
+  "sd": 5.7,
+  "t": 1
+ },
+ "What Makes You Beautiful|One Direction": {
+  "id": 7161826,
+  "d": 200,
+  "e": 153.3,
+  "r": 0.75,
+  "sd": 0.6,
+  "t": 1
+ },
+ "Counting Stars|OneRepublic": {
+  "id": 7603442,
+  "d": 257,
+  "e": 234.4,
+  "r": 0.13,
+  "sd": 0,
+  "t": 0
+ },
+ "Shake It Off|Taylor Swift": {
+  "id": 8524654,
+  "d": 219,
+  "e": 119.9,
+  "r": 0.67,
+  "sd": 0,
+  "t": 1
+ },
+ "Wrecking Ball|Miley Cyrus": {
+  "id": 7503748,
+  "d": 222,
+  "e": 89.9,
+  "r": 0.5,
+  "sd": 0,
+  "t": 0
+ },
+ "Take Me to Church|Hozier": {
+  "id": 7517508,
+  "d": 242,
+  "e": 56.9,
+  "r": 1,
+  "sd": 7.9,
+  "t": 1
+ },
+ "Baby|Justin Bieber": {
+  "id": 4929666,
+  "d": 216,
+  "e": 48.1,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "All of Me|John Legend": {
+  "id": 7517034,
+  "d": 270,
+  "e": 53.4,
+  "r": 1,
+  "sd": 4.4,
+  "t": 1
+ },
+ "Lean On|Major Lazer & DJ Snake": {
+  "id": 7711420,
+  "d": 177,
+  "e": 32.4,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Sorry|Justin Bieber": {
+  "id": 27720340,
+  "d": 201,
+  "e": 151,
+  "r": 0.76,
+  "sd": 0,
+  "t": 1
+ },
+ "Chandelier|Sia": {
+  "id": 38409281,
+  "d": 216,
+  "e": 163.1,
+  "r": 0.6,
+  "sd": 14.9,
+  "t": 1
+ },
+ "Don't Start Now|Dua Lipa": {
+  "id": 12898293,
+  "d": 183,
+  "e": 119,
+  "r": 0.63,
+  "sd": 2.2,
+  "t": 0
+ },
+ "New Rules|Dua Lipa": {
+  "id": 4421568,
+  "d": 209,
+  "e": 118.5,
+  "r": 0.92,
+  "sd": 6.3,
+  "t": 1
+ },
+ "bad guy|Billie Eilish": {
+  "id": 7600274,
+  "d": 194,
+  "e": 52.3,
+  "r": 1,
+  "sd": 3.3,
+  "t": 1
+ },
+ "Shallow|Lady Gaga & Bradley Cooper": {
+  "id": 7877790,
+  "d": 216,
+  "e": 119.5,
+  "r": 0.08,
+  "sd": 1.3,
+  "t": 0
+ },
+ "Señorita|Shawn Mendes & Camila Cabello": {
+  "id": 8277643,
+  "d": 191,
+  "e": 15.3,
+  "r": 0.67,
+  "sd": 15.6,
+  "t": 1
+ },
+ "Blinding Lights|The Weeknd": {
+  "id": 8277104,
+  "d": 200,
+  "e": 53.5,
+  "r": 1,
+  "sd": 4.5,
+  "t": 0
+ },
+ "Dance Monkey|Tones And I": {
+  "id": 7370085,
+  "d": 209,
+  "e": 165.1,
+  "r": 0.82,
+  "sd": 0,
+  "t": 0
+ },
+ "Someone You Loved|Lewis Capaldi": {
+  "id": 7371891,
+  "d": 182,
+  "e": 155.4,
+  "r": 0.5,
+  "sd": 1.4,
+  "t": 1
+ },
+ "Havana|Camila Cabello": {
+  "id": 30178969,
+  "d": 216,
+  "e": 168.1,
+  "r": 0.42,
+  "sd": 12.6,
+  "t": 1
+ },
+ "We Found Love|Rihanna & Calvin Harris": {
+  "id": 2095549,
+  "d": 216,
+  "e": 108.2,
+  "r": 0.24,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Diamonds|Rihanna": {
+  "id": 7501764,
+  "d": 225,
+  "e": 76.5,
+  "r": 0.6,
+  "sd": 10.5,
+  "t": 1
+ },
+ "Give Me Everything|Pitbull & Ne-Yo": {
+  "id": 9294854,
+  "d": 256,
+  "e": 33.4,
+  "r": 0.56,
+  "sd": 0.1,
+  "t": 1
+ },
+ "Let Her Go|Passenger": {
+  "id": 7749149,
+  "d": 253,
+  "e": 195.9,
+  "r": 0.21,
+  "sd": 3.2,
+  "t": 1
+ },
+ "Let It Go|Idina Menzel": {
+  "id": 4913486,
+  "d": 224,
+  "e": 59.1,
+  "r": 1,
+  "sd": 10.1,
+  "t": 1
+ },
+ "One Dance|Drake": {
+  "id": 3629181,
+  "d": 174,
+  "e": 76.2,
+  "r": 0.14,
+  "sd": 12.6,
+  "t": 1
+ },
+ "Tú me dejaste de querer|C. Tangana": {
+  "id": 7946660,
+  "d": 198,
+  "e": 137.3,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "Demasiadas mujeres|C. Tangana": {
+  "id": 34108638,
+  "d": 153,
+  "e": 69.4,
+  "r": 0.59,
+  "sd": 14.6,
+  "t": 0
+ },
+ "DÁKITI|Bad Bunny & JHAYCO": {
+  "id": 3680099,
+  "d": 205,
+  "e": 34.6,
+  "r": 0.8,
+  "sd": 0,
+  "t": 0
+ },
+ "Vida de rico|Camilo": {
+  "id": 29996904,
+  "d": 187,
+  "e": 31,
+  "r": 0.4,
+  "sd": 0.7,
+  "t": 0
+ },
+ "Todo de ti|Rauw Alejandro": {
+  "id": 6910511,
+  "d": 203,
+  "e": 151.9,
+  "r": 0.71,
+  "sd": 5.4,
+  "t": 1
+ },
+ "BICHOTA|KAROL G": {
+  "id": 21235379,
+  "d": 178,
+  "e": 79,
+  "r": 0.17,
+  "sd": 13.2,
+  "t": 0
+ },
+ "Hawái|Maluma": {
+  "id": 31314235,
+  "d": 200,
+  "e": 51.5,
+  "r": 1,
+  "sd": 2.5,
+  "t": 1
+ },
+ "Ay mamá|Rigoberta Bandini": {
+  "id": 2977740,
+  "d": 181,
+  "e": 35.6,
+  "r": 0.9,
+  "sd": 1.7,
+  "t": 0
+ },
+ "Tacones rojos|Sebastián Yatra": {
+  "id": 8435247,
+  "d": 189,
+  "e": 22.4,
+  "r": 0.04,
+  "sd": 0.6,
+  "t": 0
+ },
+ "SloMo|Chanel": {
+  "id": 2399004,
+  "d": 176,
+  "e": 99.7,
+  "r": 0.25,
+  "sd": 4.1,
+  "t": 0
+ },
+ "El fin del mundo|La La Love You & Axolotes Mexicanos": {
+  "id": 8375657,
+  "d": 188,
+  "e": 151.9,
+  "r": 0.53,
+  "sd": 0,
+  "t": 0
+ },
+ "Música ligera|Ana Mena": {
+  "id": 8352140,
+  "d": 236,
+  "e": 52.2,
+  "r": 1,
+  "sd": 3.2,
+  "t": 1
+ },
+ "La niña de la escuela|Lola Indigo, TINI & Belinda": {
+  "id": 8253422,
+  "d": 204,
+  "e": 110.5,
+  "r": 0.86,
+  "sd": 7.1,
+  "t": 1
+ },
+ "DESPECHÁ|ROSALÍA": {
+  "id": 2947585,
+  "d": 157,
+  "e": 66.3,
+  "r": 0.74,
+  "sd": 17.3,
+  "t": 0
+ },
+ "Quédate (BZRP Session 52)|Bizarrap & Quevedo": {
+  "id": 10856399,
+  "d": 198,
+  "e": 68.3,
+  "r": 0.36,
+  "sd": 10.9,
+  "t": 0
+ },
+ "Tití me preguntó|Bad Bunny": {
+  "id": 3961837,
+  "d": 244,
+  "e": 10.2,
+  "r": 0,
+  "sd": 0.5,
+  "t": 0
+ },
+ "SAOKO|ROSALÍA": {
+  "id": 22368694,
+  "d": 138,
+  "e": 8.1,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "TQG|KAROL G & Shakira": {
+  "id": 20819455,
+  "d": 199,
+  "e": 31.6,
+  "r": 0,
+  "sd": 3.2,
+  "t": 0
+ },
+ "Te felicito|Shakira & Rauw Alejandro": {
+  "id": 38307917,
+  "d": 172,
+  "e": 37.3,
+  "r": 0.44,
+  "sd": 0,
+  "t": 1
+ },
+ "La bachata|Manuel Turizo": {
+  "id": 5119815,
+  "d": 162,
+  "e": 41.5,
+  "r": 1,
+  "sd": 1,
+  "t": 0
+ },
+ "Las 12|Ana Mena & Belinda": {
+  "id": 2461410,
+  "d": 165,
+  "e": 41.3,
+  "r": 0.59,
+  "sd": 7.1,
+  "t": 1
+ },
+ "Formentera|Aitana & Nicki Nicole": {
+  "id": 8251072,
+  "d": 207,
+  "e": 89.3,
+  "r": 0.14,
+  "sd": 0,
+  "t": 0
+ },
+ "PROVENZA|KAROL G": {
+  "id": 17104127,
+  "d": 210,
+  "e": 16.4,
+  "r": 0.38,
+  "sd": 3.1,
+  "t": 0
+ },
+ "Si no estás|Íñigo Quintero": {
+  "id": 8285102,
+  "d": 184,
+  "e": 12.2,
+  "r": 0.29,
+  "sd": 12.5,
+  "t": 0
+ },
+ "Ojitos lindos|Bad Bunny & Bomba Estéreo": {
+  "id": 3685586,
+  "d": 258,
+  "e": 111.9,
+  "r": 0.4,
+  "sd": 3,
+  "t": 0
+ },
+ "Shakira (BZRP Session 53)|Bizarrap & Shakira": {
+  "id": 9004452,
+  "d": 214,
+  "e": 45.9,
+  "r": 0.73,
+  "sd": 0.7,
+  "t": 0
+ },
+ "LAS BABYS|Aitana": {
+  "id": 30781370,
+  "d": 153,
+  "e": 72.6,
+  "r": 0.45,
+  "sd": 8.8,
+  "t": 1
+ },
+ "Ella baila sola|Eslabon Armado & Peso Pluma": {
+  "id": 25380111,
+  "d": 165,
+  "e": 24.2,
+  "r": 0,
+  "sd": 4.3,
+  "t": 0
+ },
+ "Columbia|Quevedo": {
+  "id": 3527940,
+  "d": 186,
+  "e": 27,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "LUNA|Feid & ATL Jacob": {
+  "id": 8998835,
+  "d": 196,
+  "e": 54.2,
+  "r": 1,
+  "sd": 5.2,
+  "t": 0
+ },
+ "Los ángeles|Aitana": {
+  "id": 5681809,
+  "d": 158,
+  "e": 37.8,
+  "r": 0.33,
+  "sd": 4.5,
+  "t": 1
+ },
+ "El tonto|Lola Indigo & Quevedo": {
+  "id": 5416417,
+  "d": 188,
+  "e": 40,
+  "r": 0.14,
+  "sd": 1.7,
+  "t": 0
+ },
+ "LALA|Myke Towers": {
+  "id": 21065623,
+  "d": 198,
+  "e": 30.5,
+  "r": 0,
+  "sd": 2.1,
+  "t": 0
+ },
+ "ZORRA|Nebulossa": {
+  "id": 31516255,
+  "d": 183,
+  "e": 94.3,
+  "r": 0.73,
+  "sd": 1.2,
+  "t": 1
+ },
+ "Madrid City|Ana Mena": {
+  "id": 42268396,
+  "d": 172,
+  "e": 48.3,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "6 de febrero|Aitana": {
+  "id": 31455810,
+  "d": 176,
+  "e": 148.4,
+  "r": 0.75,
+  "sd": 0,
+  "t": 1
+ },
+ "Si antes te hubiera conocido|KAROL G": {
+  "id": 33067041,
+  "d": 195,
+  "e": 63.4,
+  "r": 0.9,
+  "sd": 9.1,
+  "t": 1
+ },
+ "ESA DIVA|Melody": {
+  "id": 33298962,
+  "d": 178,
+  "e": 47.5,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ },
+ "LA REINA|Lola Indigo": {
+  "id": 18535258,
+  "d": 153,
+  "e": 117.9,
+  "r": 0.05,
+  "sd": 1,
+  "t": 1
+ },
+ "BAILE INoLVIDABLE|Bad Bunny": null,
+ "GRAN VÍA|Quevedo & Aitana": {
+  "id": 14938139,
+  "d": 213,
+  "e": 42.1,
+  "r": 0.7,
+  "sd": 0,
+  "t": 1
+ },
+ "SUPERESTRELLA|Aitana": {
+  "id": 31295352,
+  "d": 184,
+  "e": 159.3,
+  "r": 0.6,
+  "sd": 3.3,
+  "t": 1
+ },
+ "La Plena (W Sound 05)|W Sound, Beéle & Ovy On The Drums": {
+  "id": 30686080,
+  "d": 150,
+  "e": 115.3,
+  "r": 0.7,
+  "sd": 0,
+  "t": 1
+ },
+ "DtMF|Bad Bunny": {
+  "id": 30346957,
+  "d": 237,
+  "e": 152.1,
+  "r": 0,
+  "sd": 0.3,
+  "t": 0
+ },
+ "NUEVAYoL|Bad Bunny": {
+  "id": 29699271,
+  "d": 183,
+  "e": 164.1,
+  "r": 0,
+  "sd": 0.6,
+  "t": 0
+ },
+ "Me has invitado a bailar|Dani Fernández": {
+  "id": 34733862,
+  "d": 192,
+  "e": 122.8,
+  "r": 0.38,
+  "sd": 0,
+  "t": 0
+ },
+ "La Perla|ROSALÍA & Yahritza y su Esencia": {
+  "id": 24539149,
+  "d": 196,
+  "e": 43.7,
+  "r": 0.82,
+  "sd": 0,
+  "t": 0
+ },
+ "Berghain|ROSALÍA, Björk & Yves Tumor": {
+  "id": 25150938,
+  "d": 178,
+  "e": 160.3,
+  "r": 0.06,
+  "sd": 0.5,
+  "t": 0
+ },
+ "Dardos|Romeo Santos & Prince Royce": {
+  "id": 33538173,
+  "d": 243,
+  "e": 90.7,
+  "r": 0.34,
+  "sd": 11.5,
+  "t": 0
+ },
+ "LA GRACIOSA|Quevedo & Elvis Crespo": {
+  "id": 36577561,
+  "d": 257,
+  "e": 48.4,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "AL GOLPITO|Quevedo & Nueva Línea": {
+  "id": 41777064,
+  "d": 207,
+  "e": 95.5,
+  "r": 0,
+  "sd": 0,
+  "t": 0
+ },
+ "RETRICA|Lucho RK": {
+  "id": 41700699,
+  "d": 202,
+  "e": 40.8,
+  "r": 1,
+  "sd": 2.7,
+  "t": 1
+ },
+ "pa ti toa <3|Ana Mena & Lola Indigo": {
+  "id": 35892351,
+  "d": 213,
+  "e": 45.1,
+  "r": 1,
+  "sd": 0.2,
+  "t": 0
+ },
+ "KOKO|Omar Courtz": {
+  "id": 32323413,
+  "d": 195,
+  "e": 29.4,
+  "r": 0.13,
+  "sd": 0,
+  "t": 0
+ },
+ "BbY WOW|KAROL G, Judeline & rusowsky": {
+  "id": 40903180,
+  "d": 225,
+  "e": 206,
+  "r": 0.72,
+  "sd": 3.6,
+  "t": 0
+ },
+ "Dai Dai|Shakira": {
+  "id": 33712381,
+  "d": 223,
+  "e": 201.9,
+  "r": 0.33,
+  "sd": 9.8,
+  "t": 0
+ },
+ "Dynamite|BTS": {
+  "id": 7257237,
+  "d": 199,
+  "e": 127.5,
+  "r": 0.3,
+  "sd": 2.6,
+  "t": 1
+ },
+ "Save Your Tears|The Weeknd": {
+  "id": 8277637,
+  "d": 216,
+  "e": 179.2,
+  "r": 0.27,
+  "sd": 9.2,
+  "t": 0
+ },
+ "Head & Heart|Joel Corry & MNEK": {
+  "id": 7847312,
+  "d": 166,
+  "e": 38.2,
+  "r": 0.29,
+  "sd": 1.9,
+  "t": 0
+ },
+ "Watermelon Sugar|Harry Styles": {
+  "id": 9187625,
+  "d": 173,
+  "e": 80.6,
+  "r": 0.24,
+  "sd": 0,
+  "t": 1
+ },
+ "Levitating|Dua Lipa": {
+  "id": 7518172,
+  "d": 204,
+  "e": 106.7,
+  "r": 0.28,
+  "sd": 2.1,
+  "t": 1
+ },
+ "Heat Waves|Glass Animals": {
+  "id": 8278253,
+  "d": 239,
+  "e": 45,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "drivers license|Olivia Rodrigo": {
+  "id": 7518242,
+  "d": 242,
+  "e": 54.6,
+  "r": 1,
+  "sd": 5.6,
+  "t": 0
+ },
+ "good 4 u|Olivia Rodrigo": {
+  "id": 8076187,
+  "d": 178,
+  "e": 29.1,
+  "r": 0.18,
+  "sd": 0.7,
+  "t": 0
+ },
+ "ZITTI E BUONI|Måneskin": {
+  "id": 3873619,
+  "d": 192,
+  "e": 124.9,
+  "r": 0.36,
+  "sd": 0,
+  "t": 0
+ },
+ "Bad Habits|Ed Sheeran": {
+  "id": 12897626,
+  "d": 231,
+  "e": 72.5,
+  "r": 0.8,
+  "sd": 13.1,
+  "t": 1
+ },
+ "Cold Heart (PNAU Remix)|Elton John & Dua Lipa": {
+  "id": 7803002,
+  "d": 203,
+  "e": 31.8,
+  "r": 1,
+  "sd": 0.7,
+  "t": 0
+ },
+ "I WANNA BE YOUR SLAVE|Måneskin": {
+  "id": 7518153,
+  "d": 173,
+  "e": 108.8,
+  "r": 0.5,
+  "sd": 12.1,
+  "t": 0
+ },
+ "As It Was|Harry Styles": {
+  "id": 7802387,
+  "d": 167,
+  "e": 48.9,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Anti-Hero|Taylor Swift": {
+  "id": 8075665,
+  "d": 201,
+  "e": 153.4,
+  "r": 0.32,
+  "sd": 0.4,
+  "t": 1
+ },
+ "Shivers|Ed Sheeran": {
+  "id": 12900665,
+  "d": 208,
+  "e": 120.7,
+  "r": 0.92,
+  "sd": 3.3,
+  "t": 1
+ },
+ "Unholy|Sam Smith & Kim Petras": {
+  "id": 7519207,
+  "d": 157,
+  "e": 131.9,
+  "r": 0.64,
+  "sd": 2.4,
+  "t": 1
+ },
+ "I'm Good (Blue)|David Guetta & Bebe Rexha": {
+  "id": 7084863,
+  "d": 175,
+  "e": 25.1,
+  "r": 0.15,
+  "sd": 6.5,
+  "t": 1
+ },
+ "End of Beginning|Djo": {
+  "id": 7308721,
+  "d": 159,
+  "e": 37.8,
+  "r": 0.43,
+  "sd": 0.8,
+  "t": 1
+ },
+ "Calm Down|Rema & Selena Gomez": {
+  "id": 5573895,
+  "d": 239,
+  "e": 17.8,
+  "r": 0.14,
+  "sd": 0,
+  "t": 0
+ },
+ "Flowers|Miley Cyrus": {
+  "id": 7227123,
+  "d": 201,
+  "e": 114.7,
+  "r": 0.67,
+  "sd": 7.4,
+  "t": 0
+ },
+ "Houdini|Dua Lipa": {
+  "id": 9292422,
+  "d": 185,
+  "e": 18.5,
+  "r": 0.93,
+  "sd": 1.8,
+  "t": 1
+ },
+ "Lose Control|Teddy Swims": {
+  "id": 7234756,
+  "d": 211,
+  "e": 59.5,
+  "r": 1,
+  "sd": 10.5,
+  "t": 1
+ },
+ "BIRDS OF A FEATHER|Billie Eilish": {
+  "id": 10393822,
+  "d": 210,
+  "e": 54.8,
+  "r": 1,
+  "sd": 5.8,
+  "t": 0
+ },
+ "Beautiful Things|Benson Boone": {
+  "id": 7219775,
+  "d": 180,
+  "e": 83.5,
+  "r": 0.11,
+  "sd": 10.3,
+  "t": 0
+ },
+ "Good Luck, Babe!|Chappell Roan": {
+  "id": 39147458,
+  "d": 218,
+  "e": 53.3,
+  "r": 1,
+  "sd": 4.3,
+  "t": 1
+ },
+ "Espresso|Sabrina Carpenter": {
+  "id": 8236681,
+  "d": 175,
+  "e": 145.9,
+  "r": 0.74,
+  "sd": 8.8,
+  "t": 1
+ },
+ "Not Like Us|Kendrick Lamar": {
+  "id": 9181978,
+  "d": 274,
+  "e": 225.5,
+  "r": 0.19,
+  "sd": 10.1,
+  "t": 1
+ },
+ "Die With A Smile|Lady Gaga & Bruno Mars": {
+  "id": 17894176,
+  "d": 250,
+  "e": 214.2,
+  "r": 0.83,
+  "sd": 14.1,
+  "t": 1
+ },
+ "Ordinary|Alex Warren": {
+  "id": 29490344,
+  "d": 186,
+  "e": 92.9,
+  "r": 0.64,
+  "sd": 2.2,
+  "t": 1
+ },
+ "TEXAS HOLD 'EM|Beyoncé": {
+  "id": 7930191,
+  "d": 233,
+  "e": 93,
+  "r": 0.12,
+  "sd": 9.8,
+  "t": 0
+ },
+ "Golden|HUNTR/X": {
+  "id": 25264408,
+  "d": 193,
+  "e": 61.7,
+  "r": 1,
+  "sd": 12.7,
+  "t": 1
+ },
+ "APT.|ROSÉ & Bruno Mars": {
+  "id": 30401453,
+  "d": 170,
+  "e": 35.5,
+  "r": 0.8,
+  "sd": 1,
+  "t": 0
+ },
+ "Abracadabra|Lady Gaga": {
+  "id": 30368351,
+  "d": 223,
+  "e": 68.9,
+  "r": 0.83,
+  "sd": 8.1,
+  "t": 1
+ },
+ "Messy|Lola Young": {
+  "id": 30491928,
+  "d": 284,
+  "e": 247,
+  "r": 0.5,
+  "sd": 9.7,
+  "t": 1
+ },
+ "The Fate of Ophelia|Taylor Swift": {
+  "id": 30656945,
+  "d": 226,
+  "e": 66.9,
+  "r": 0.8,
+  "sd": 10.5,
+  "t": 0
+ },
+ "Man I Need|Olivia Dean": {
+  "id": 30539634,
+  "d": 184,
+  "e": 143.4,
+  "r": 0.54,
+  "sd": 10,
+  "t": 1
+ },
+ "So Easy (To Fall in Love)|Olivia Dean": {
+  "id": 30404882,
+  "d": 169,
+  "e": 122.7,
+  "r": 0.38,
+  "sd": 0.5,
+  "t": 1
+ },
+ "Opalite|Taylor Swift": {
+  "id": 30580551,
+  "d": 235,
+  "e": 141.9,
+  "r": 0.87,
+  "sd": 5.2,
+  "t": 1
+ },
+ "I Just Might|Bruno Mars": {
+  "id": 30504783,
+  "d": 213,
+  "e": 59.2,
+  "r": 1,
+  "sd": 10.2,
+  "t": 1
+ },
+ "Dracula|Tame Impala": {
+  "id": 32731380,
+  "d": 209,
+  "e": 91.3,
+  "r": 0.09,
+  "sd": 1.2,
+  "t": 0
+ },
+ "drop dead|Olivia Rodrigo": {
+  "id": 33144178,
+  "d": 225,
+  "e": 44.7,
+  "r": 0.91,
+  "sd": 0,
+  "t": 1
+ },
+ "Saca el güisqui, Cheli|Desmadre 75": {
+  "id": 32313612,
+  "d": 223,
+  "e": 38.1,
+  "r": 1,
+  "sd": 0,
+  "t": 0
+ }
+}

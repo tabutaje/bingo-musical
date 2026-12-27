@@ -1,0 +1,3286 @@
+{
+ "Quince años tiene mi amor|Dúo Dinámico": {
+  "sa": 13.4,
+  "sd": 3,
+  "f": "d",
+  "ok": 2.71
+ },
+ "Quisiera ser|Dúo Dinámico": {
+  "sd": 6.1,
+  "f": "d",
+  "ok": 2.64
+ },
+ "Flamenco|Los Brincos": {
+  "f": "d",
+  "ok": 0
+ },
+ "Un sorbito de champagne|Los Brincos": {
+  "f": "a",
+  "ok": 2.5
+ },
+ "Lola|Los Brincos": {
+  "sd": 11.7,
+  "f": "d",
+  "ok": 2.14
+ },
+ "Black Is Black|Los Bravos": {
+  "f": "a",
+  "ok": 0.67
+ },
+ "Yo soy aquel|Raphael": {
+  "sa": 8.3,
+  "f": "a",
+  "ok": 2.67
+ },
+ "Mi gran noche|Raphael": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/58/f6/2a58f664-02fd-484b-116e-ecd75d9330f0/mzaf_9657188855238198702.plus.aac.p.m4a",
+  "i": 1313301898,
+  "ok": 1
+ },
+ "Digan lo que digan|Raphael": {
+  "f": "a",
+  "ok": 3
+ },
+ "La vida sigue igual|Julio Iglesias": {
+  "sa": 1.3,
+  "f": "d",
+  "ok": 2.43
+ },
+ "La, la, la|Massiel": {
+  "f": "d",
+  "ok": 3
+ },
+ "Vivo cantando|Salomé": {
+  "sa": 12.2,
+  "sd": 8.7,
+  "f": "a",
+  "ok": 3
+ },
+ "Cuéntame|Fórmula V": {
+  "sa": 1.9,
+  "sd": 1.5,
+  "f": "d",
+  "ok": 2.27
+ },
+ "Chica ye yé|Concha Velasco": {
+  "sa": 6,
+  "sd": 4.8,
+  "f": "d",
+  "ok": 3
+ },
+ "María Isabel|Los Payos": {
+  "f": "d",
+  "ok": 2.83
+ },
+ "Himno a la alegría|Miguel Ríos": {
+  "sa": 6.7,
+  "f": "d",
+  "ok": 0.9
+ },
+ "La yenka|Johnny & Charley": {
+  "sd": 13.7,
+  "f": "d",
+  "ok": 0.84
+ },
+ "Mi carro|Manolo Escobar": {
+  "sd": 10.4,
+  "f": "a",
+  "ok": 3
+ },
+ "El porompompero|Manolo Escobar": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1c/15/d6/1c15d643-0bb5-a82a-274f-e444b929de72/mzaf_1738255118706753142.plus.aac.p.m4a",
+  "i": 581105694,
+  "sa": 14.9,
+  "ok": 1
+ },
+ "Cantares|Joan Manuel Serrat": {
+  "sa": 13.1,
+  "sd": 8.1,
+  "f": "a",
+  "ok": 0.08,
+  "famosa": 1
+ },
+ "Adoro|Armando Manzanero": {
+  "sa": 1.8,
+  "f": "a",
+  "ok": 2
+ },
+ "Il mondo|Jimmy Fontana": {
+  "sd": 17,
+  "f": "d",
+  "ok": 2.83
+ },
+ "Tous les garçons et les filles|Françoise Hardy": {
+  "sd": 12.1,
+  "f": "d",
+  "ok": 2.36
+ },
+ "Twist and Shout|The Beatles": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/da/db/3edadbdf-3378-550f-94fe-d5137328f160/mzaf_10806394947931923298.plus.aac.p.m4a",
+  "i": 1468027676,
+  "ok": 2
+ },
+ "She Loves You|The Beatles": {
+  "sa": 2.2,
+  "sd": 7.7,
+  "f": "a",
+  "ok": 3
+ },
+ "A Hard Day's Night|The Beatles": {
+  "sd": 9.6,
+  "f": "d",
+  "ok": 3
+ },
+ "Help!|The Beatles": {
+  "sd": 12.1,
+  "f": "a",
+  "ok": 3
+ },
+ "Yesterday|The Beatles": {
+  "sd": 9.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Yellow Submarine|The Beatles": {
+  "sd": 13,
+  "f": "a",
+  "ok": 3
+ },
+ "Hey Jude|The Beatles": {
+  "sd": 4,
+  "f": "d",
+  "ok": 2.06
+ },
+ "Ob-La-Di, Ob-La-Da|The Beatles": {
+  "sa": 8.2,
+  "sd": 11.9,
+  "f": "d",
+  "ok": 2.43
+ },
+ "Here Comes the Sun|The Beatles": {
+  "sa": 2,
+  "sd": 1,
+  "f": "d",
+  "ok": 2.19
+ },
+ "(I Can't Get No) Satisfaction|The Rolling Stones": {
+  "sa": 11.9,
+  "sd": 9.8,
+  "f": "a",
+  "ok": 3
+ },
+ "Paint It, Black|The Rolling Stones": {
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Surfin' U.S.A.|The Beach Boys": {
+  "sd": 7.1,
+  "f": "d",
+  "ok": 2.17
+ },
+ "Good Vibrations|The Beach Boys": {
+  "sa": 11.9,
+  "sd": 14,
+  "f": "a",
+  "ok": 2.25
+ },
+ "Oh, Pretty Woman|Roy Orbison": {
+  "f": "a",
+  "ok": 2.17
+ },
+ "Stand by Me|Ben E. King": {
+  "sd": 2.3,
+  "f": "a",
+  "ok": 2.92
+ },
+ "Respect|Aretha Franklin": {
+  "sa": 14.3,
+  "f": "a",
+  "ok": 0.75
+ },
+ "I Got You (I Feel Good)|James Brown": {
+  "sa": 23.6,
+  "sd": 12.5,
+  "f": "a",
+  "ok": 3
+ },
+ "California Dreamin'|The Mamas & The Papas": {
+  "sd": 9.4,
+  "f": "d",
+  "ok": 2.42
+ },
+ "What a Wonderful World|Louis Armstrong": {
+  "sa": 7.9,
+  "sd": 2.8,
+  "f": "a",
+  "ok": 2.58
+ },
+ "Strangers in the Night|Frank Sinatra": {
+  "sd": 4.9,
+  "f": "d",
+  "ok": 2.67
+ },
+ "My Way|Frank Sinatra": {
+  "f": "d",
+  "ok": 2.8
+ },
+ "Can't Help Falling in Love|Elvis Presley": {
+  "sd": 6.9,
+  "f": "a",
+  "ok": 2.5
+ },
+ "Suspicious Minds|Elvis Presley": {
+  "sa": 3,
+  "f": "d",
+  "ok": 2.25
+ },
+ "Be My Baby|The Ronettes": {
+  "sd": 1.3,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/38/d2/e738d292-d23b-3082-5ed7-8586c16682a7/mzaf_3390061462845140558.plus.aac.p.m4a",
+  "i": 6831092615,
+  "ok": 1
+ },
+ "These Boots Are Made for Walkin'|Nancy Sinatra": {
+  "sa": 3.4,
+  "sd": 2.2,
+  "f": "a",
+  "ok": 2.67
+ },
+ "The House of the Rising Sun|The Animals": {
+  "sd": 4,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Light My Fire|The Doors": {
+  "f": "d",
+  "ok": 2.58
+ },
+ "Mrs. Robinson|Simon & Garfunkel": {
+  "sa": 9.6,
+  "sd": 1.7,
+  "f": "a",
+  "ok": 0.92
+ },
+ "Brown Eyed Girl|Van Morrison": {
+  "sd": 3.4,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8c/87/2c/8c872c98-15e2-cceb-7566-494b37d3525e/mzaf_11278254527103349018.plus.aac.p.m4a",
+  "i": 551349526,
+  "sa": 13.3,
+  "ok": 1
+ },
+ "Son of a Preacher Man|Dusty Springfield": {
+  "sa": 15.5,
+  "sd": 12.7,
+  "f": "d",
+  "ok": 2.82
+ },
+ "I Heard It Through the Grapevine|Marvin Gaye": {
+  "sa": 5.9,
+  "f": "d",
+  "ok": 3
+ },
+ "Proud Mary|Creedence Clearwater Revival": {
+  "sa": 10.3,
+  "sd": 11.6,
+  "f": "d",
+  "ok": 2.83
+ },
+ "Bad Moon Rising|Creedence Clearwater Revival": {
+  "sa": 8,
+  "sd": 12,
+  "f": "a",
+  "ok": 0.67
+ },
+ "Sugar, Sugar|The Archies": {
+  "sd": 9,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Let's Twist Again|Chubby Checker": {
+  "sa": 21.3,
+  "sd": 8.4,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Hit the Road Jack|Ray Charles": {
+  "sa": 1.5,
+  "f": "a",
+  "ok": 3
+ },
+ "I'm a Believer|The Monkees": {
+  "sa": 6.7,
+  "sd": 12.5,
+  "f": "a",
+  "ok": 2.58
+ },
+ "Wild Thing|The Troggs": {
+  "sa": 17.2,
+  "sd": 6.2,
+  "f": "d",
+  "ok": 2.86
+ },
+ "You Really Got Me|The Kinks": {
+  "sd": 6.7,
+  "f": "d",
+  "ok": 3
+ },
+ "My Girl|The Temptations": {
+  "sa": 10.7,
+  "sd": 14.8,
+  "f": "d",
+  "ok": 2.79
+ },
+ "Unchained Melody|The Righteous Brothers": {
+  "sd": 8.1,
+  "f": "d",
+  "ok": 1
+ },
+ "Downtown|Petula Clark": {
+  "f": "d",
+  "ok": 2.31
+ },
+ "Happy Together|The Turtles": {
+  "sa": 5.2,
+  "sd": 6,
+  "f": "a",
+  "ok": 2.67
+ },
+ "Build Me Up Buttercup|The Foundations": {
+  "sd": 10.6,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/de/92/2cde92ee-84de-c2a6-ad23-3d8df3bef309/mzaf_290447028355463489.plus.aac.p.m4a",
+  "i": 1451974995,
+  "sa": 1.6,
+  "ok": 1
+ },
+ "Sweet Caroline|Neil Diamond": {
+  "sa": 11.8,
+  "sd": 3,
+  "f": "d",
+  "ok": 2.64
+ },
+ "Ain't No Mountain High Enough|Marvin Gaye & Tammi Terrell": {
+  "sd": 11.6,
+  "f": "a",
+  "ok": 3
+ },
+ "Mediterráneo|Joan Manuel Serrat": {
+  "sd": 1.8,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Te quiero, te quiero|Nino Bravo": {
+  "f": "d",
+  "ok": 0.6
+ },
+ "Libre|Nino Bravo": {
+  "sa": 1.9,
+  "sd": 2,
+  "f": "a",
+  "ok": 3
+ },
+ "Un beso y una flor|Nino Bravo": {
+  "sa": 13.2,
+  "sd": 12.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Eva María|Fórmula V": {
+  "sd": 12.9,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/03/a0/c303a0f3-e677-a88b-9e8b-ab2a4843c2de/mzaf_10747640612292454843.plus.aac.p.m4a",
+  "i": 212233011,
+  "sa": 13.2,
+  "ok": 1
+ },
+ "La fiesta de Blas|Fórmula V": {
+  "f": "a",
+  "ok": 3
+ },
+ "Vacaciones de verano|Fórmula V": {
+  "sa": 6,
+  "f": "a",
+  "ok": 3
+ },
+ "Eres tú|Mocedades": {
+  "sd": 13.2,
+  "f": "a",
+  "ok": 3
+ },
+ "Tómame o déjame|Mocedades": {
+  "sd": 12.9,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8b/82/86/8b8286f4-9f05-ffd5-4ac5-b9aa3c81f34e/mzaf_14638033900928232810.plus.aac.p.m4a",
+  "i": 1055226301,
+  "sa": 4.5,
+  "ok": 1
+ },
+ "Un ramito de violetas|Cecilia": {
+  "sa": 9.2,
+  "sd": 7.8,
+  "f": "a",
+  "ok": 2.83
+ },
+ "Porque te vas|Jeanette": {
+  "sa": 7.5,
+  "sd": 6.4,
+  "f": "d",
+  "ok": 3
+ },
+ "Soy rebelde|Jeanette": {
+  "sd": 11.2,
+  "f": "a",
+  "ok": 2.17
+ },
+ "Achilipú|Dolores Vargas": {
+  "sd": 2.8,
+  "f": "d",
+  "ok": 2.86
+ },
+ "Que viva España|Manolo Escobar": {
+  "f": "a",
+  "ok": 0
+ },
+ "Borriquito|Peret": {
+  "sd": 2.2,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/39/9f/89399ffa-75bb-5836-7890-71608bb48f8c/mzaf_3771696958876454073.plus.aac.p.m4a",
+  "i": 982926751,
+  "ok": 2
+ },
+ "Entre dos aguas|Paco de Lucía": {
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Libertad sin ira|Jarcha": {
+  "sa": 4.4,
+  "sd": 2.7,
+  "f": "a",
+  "ok": 3
+ },
+ "El jardín prohibido|Sandro Giacobbe": {
+  "sa": 7.6,
+  "sd": 10.5,
+  "f": "d",
+  "ok": 1
+ },
+ "Vivir así es morir de amor|Camilo Sesto": {
+  "sa": 1.9,
+  "sd": 4.6,
+  "f": "a",
+  "ok": 3
+ },
+ "Algo de mí|Camilo Sesto": {
+  "sa": 20.6,
+  "sd": 4.2,
+  "f": "a",
+  "ok": 2.33
+ },
+ "Gavilán o paloma|Pablo Abraira": {
+  "sa": 6.9,
+  "sd": 12.3,
+  "f": "a",
+  "ok": 1
+ },
+ "Te estoy amando locamente|Las Grecas": {
+  "f": "d",
+  "ok": 0.8
+ },
+ "Soy un truhán, soy un señor|Julio Iglesias": {
+  "sa": 12.7,
+  "sd": 12.8,
+  "f": "a",
+  "ok": 3
+ },
+ "Un velero llamado libertad|José Luis Perales": {
+  "sa": 15.9,
+  "sd": 11.9,
+  "f": "d",
+  "ok": 1
+ },
+ "Pedro Navaja|Rubén Blades & Willie Colón": {
+  "sd": 2.4,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/1b/a2/121ba26b-9e4b-9dfb-d329-7e362688fbd3/mzaf_2599490203075394893.plus.aac.p.m4a",
+  "i": 1434799868,
+  "ok": 1
+ },
+ "Amigo|Roberto Carlos": {
+  "sd": 4.1,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/ee/16/14ee1633-ffbc-ed58-0d09-d142a1cd5b39/mzaf_8156104885416548123.plus.aac.p.m4a",
+  "i": 649321347,
+  "sa": 22.2,
+  "ok": 2
+ },
+ "Fiesta|Raffaella Carrà": {
+  "sa": 3.2,
+  "sd": 11.8,
+  "f": "a",
+  "ok": 3
+ },
+ "Hay que venir al sur|Raffaella Carrà": {
+  "f": "a",
+  "ok": 3
+ },
+ "Ti amo|Umberto Tozzi": {
+  "sd": 11.5,
+  "f": "d",
+  "ok": 2.17
+ },
+ "Gloria|Umberto Tozzi": {
+  "sd": 11.8,
+  "f": "d",
+  "ok": 2.59
+ },
+ "Waterloo|ABBA": {
+  "sa": 6.2,
+  "sd": 3,
+  "f": "d",
+  "ok": 2.74
+ },
+ "Mamma Mia|ABBA": {
+  "sa": 7.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Dancing Queen|ABBA": {
+  "sa": 10.4,
+  "sd": 14.3,
+  "f": "a",
+  "ok": 0.75
+ },
+ "Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA": {
+  "sa": 15.8,
+  "sd": 11.9,
+  "f": "d",
+  "ok": 2.71
+ },
+ "Bohemian Rhapsody|Queen": {
+  "sa": 4.4,
+  "sd": 11.6,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Somebody to Love|Queen": {
+  "f": "a",
+  "ok": 2.67
+ },
+ "We Will Rock You|Queen": {
+  "f": "d",
+  "ok": 2.63
+ },
+ "We Are the Champions|Queen": {
+  "f": "d",
+  "ok": 2.78
+ },
+ "Don't Stop Me Now|Queen": {
+  "sa": 11.2,
+  "sd": 10.3,
+  "f": "a",
+  "ok": 3
+ },
+ "Stayin' Alive|Bee Gees": {
+  "sd": 13.3,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/ed/d6/36edd6a5-2093-3aea-43f3-318f2b75373b/mzaf_14646237435212422067.plus.aac.p.m4a",
+  "i": 1445669633,
+  "ok": 2
+ },
+ "Night Fever|Bee Gees": {
+  "sa": 1.8,
+  "f": "d",
+  "ok": 2.75
+ },
+ "I Will Survive|Gloria Gaynor": {
+  "sa": 1,
+  "sd": 14.6,
+  "f": "a",
+  "ok": 1
+ },
+ "Y.M.C.A.|Village People": {
+  "sa": 3.6,
+  "f": "d",
+  "ok": 2.61
+ },
+ "Daddy Cool|Boney M.": {
+  "sd": 4.3,
+  "f": "d",
+  "ok": 3
+ },
+ "Rasputin|Boney M.": {
+  "sd": 2.2,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/3a/d2/c63ad2c7-3fb8-6132-baa1-1d0718ce710f/mzaf_2475082276650909590.plus.aac.p.m4a",
+  "i": 973989537,
+  "sa": 16.9,
+  "ok": 1
+ },
+ "Rivers of Babylon|Boney M.": {
+  "sa": 7.5,
+  "sd": 6.5,
+  "f": "a",
+  "ok": 2.58
+ },
+ "Let It Be|The Beatles": {
+  "sd": 15.6,
+  "f": "a",
+  "ok": 2.83
+ },
+ "Imagine|John Lennon": {
+  "sa": 5.6,
+  "sd": 4.5,
+  "f": "d",
+  "ok": 2.17
+ },
+ "Stairway to Heaven|Led Zeppelin": {
+  "sa": 3.2,
+  "sd": 9,
+  "f": "d",
+  "ok": 3
+ },
+ "Smoke on the Water|Deep Purple": {
+  "sd": 2,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/64/ff/e864ffe0-85c6-d7fe-c8a3-5a3f2d18c05a/mzaf_1410427806498151226.plus.aac.p.m4a",
+  "i": 726174804,
+  "sa": 15.7,
+  "ok": 1
+ },
+ "Another Brick in the Wall, Pt. 2|Pink Floyd": {
+  "sd": 8.1,
+  "f": "d",
+  "ok": 0.75
+ },
+ "Hotel California|Eagles": {
+  "sa": 8.3,
+  "sd": 3.8,
+  "f": "a",
+  "ok": 2.58
+ },
+ "Highway to Hell|AC/DC": {
+  "sa": 2.2,
+  "sd": 3.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Superstition|Stevie Wonder": {
+  "sd": 14.3,
+  "f": "d",
+  "ok": 0.88
+ },
+ "Your Song|Elton John": {
+  "sa": 5.9,
+  "sd": 14.1,
+  "f": "a",
+  "ok": 3
+ },
+ "Rocket Man|Elton John": {
+  "sa": 15.3,
+  "sd": 11.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Bridge over Troubled Water|Simon & Garfunkel": {
+  "sa": 11.5,
+  "sd": 16.6,
+  "f": "d",
+  "ok": 3
+ },
+ "Killing Me Softly with His Song|Roberta Flack": {
+  "sd": 15.1,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/51/5c/57515caa-4272-d693-b695-d94137d1243b/mzaf_2296866038790999795.plus.aac.p.m4a",
+  "i": 1872221422,
+  "sa": 4.5,
+  "ok": 2
+ },
+ "September|Earth, Wind & Fire": {
+  "sd": 5.2,
+  "f": "d",
+  "ok": 2.55
+ },
+ "Le Freak|Chic": {
+  "sa": 12.1,
+  "sd": 13.9,
+  "f": "d",
+  "ok": 2.72
+ },
+ "Hot Stuff|Donna Summer": {
+  "sd": 1,
+  "f": "a",
+  "ok": 3
+ },
+ "Don't Stop 'Til You Get Enough|Michael Jackson": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/19/31/bc1931ec-1127-7df6-5db7-e0db0ee48e44/mzaf_14453549984806836570.plus.aac.p.m4a",
+  "i": 273598912,
+  "sa": 8.4,
+  "ok": 2
+ },
+ "Heart of Glass|Blondie": {
+  "sa": 7.6,
+  "sd": 3,
+  "f": "d",
+  "ok": 0.42
+ },
+ "My Sharona|The Knack": {
+  "sa": 11.4,
+  "sd": 13.2,
+  "f": "d",
+  "ok": 2.75
+ },
+ "Roxanne|The Police": {
+  "sa": 12.6,
+  "sd": 12.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Sultans of Swing|Dire Straits": {
+  "f": "a",
+  "ok": 2.17
+ },
+ "Baker Street|Gerry Rafferty": {
+  "sa": 17,
+  "sd": 11.3,
+  "f": "d",
+  "ok": 3
+ },
+ "Is This Love|Bob Marley & The Wailers": {
+  "sd": 1.1,
+  "f": "d",
+  "ok": 3
+ },
+ "ABC|The Jackson 5": {
+  "sa": 14.3,
+  "sd": 1.5,
+  "f": "d",
+  "ok": 2.07
+ },
+ "Starman|David Bowie": {
+  "sa": 8.8,
+  "sd": 7,
+  "f": "d",
+  "ok": 3
+ },
+ "\"Heroes\"|David Bowie": {
+  "sa": 3.6,
+  "sd": 1.1,
+  "f": "d",
+  "ok": 2.3
+ },
+ "Take Me Home, Country Roads|John Denver": {
+  "f": "d",
+  "ok": 2.31
+ },
+ "Kung Fu Fighting|Carl Douglas": {
+  "sa": 14.7,
+  "sd": 15,
+  "f": "d",
+  "ok": 2.42
+ },
+ "You're the One That I Want|John Travolta & Olivia Newton-John": {
+  "f": "a",
+  "ok": 3
+ },
+ "Summer Nights|John Travolta & Olivia Newton-John": {
+  "sd": 12.1,
+  "f": "d",
+  "ok": 2.82
+ },
+ "Dreams|Fleetwood Mac": {
+  "sa": 4.6,
+  "sd": 3.8,
+  "f": "d",
+  "ok": 1
+ },
+ "Video Killed the Radio Star|The Buggles": {
+  "f": "a",
+  "ok": 3
+ },
+ "Born to Be Alive|Patrick Hernandez": {
+  "sd": 5.1,
+  "f": "d",
+  "ok": 2.91
+ },
+ "Hoy no me puedo levantar|Mecano": {
+  "sd": 7.6,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/37/56/cf37567a-6b0e-b5d3-62c4-8626e82f4c56/mzaf_14779411620445234438.plus.aac.p.m4a",
+  "i": 1559526114,
+  "ok": 2
+ },
+ "Me colé en una fiesta|Mecano": {
+  "sa": 3.4,
+  "sd": 11.4,
+  "f": "d",
+  "ok": 0.9
+ },
+ "Maquillaje|Mecano": {
+  "sa": 2.6,
+  "f": "a",
+  "ok": 3
+ },
+ "Hijo de la luna|Mecano": {
+  "sd": 17.5,
+  "f": "a",
+  "ok": 2.33
+ },
+ "Cruz de navajas|Mecano": {
+  "sd": 3.9,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Mujer contra mujer|Mecano": {
+  "sa": 7,
+  "sd": 16.1,
+  "f": "d",
+  "ok": 0.17
+ },
+ "La fuerza del destino|Mecano": {
+  "sa": 16.5,
+  "sd": 5,
+  "f": "a",
+  "ok": 2.33
+ },
+ "Ni tú ni nadie|Alaska y Dinarama": {
+  "sa": 16.7,
+  "sd": 14.6,
+  "f": "d",
+  "ok": 2.72
+ },
+ "A quién le importa|Alaska y Dinarama": {
+  "sa": 15.7,
+  "sd": 10.8,
+  "f": "a",
+  "ok": 3
+ },
+ "Bailando|Alaska y los Pegamoides": {
+  "sa": 2.1,
+  "sd": 2,
+  "f": "a",
+  "ok": 0.33
+ },
+ "Escuela de calor|Radio Futura": {
+  "sa": 7.7,
+  "sd": 2.9,
+  "f": "a",
+  "ok": 2.17
+ },
+ "La negra flor|Radio Futura": {
+  "f": "a",
+  "ok": 3
+ },
+ "Chica de ayer|Nacha Pop": {
+  "sa": 4.9,
+  "sd": 12.9,
+  "f": "d",
+  "ok": 2.67
+ },
+ "Devuélveme a mi chica|Hombres G": {
+  "sa": 12.7,
+  "sd": 6.8,
+  "f": "d",
+  "ok": 3
+ },
+ "Venezia|Hombres G": {
+  "sd": 3.8,
+  "f": "d",
+  "ok": 0.67
+ },
+ "Marta tiene un marcapasos|Hombres G": {
+  "sa": 13.7,
+  "sd": 15.7,
+  "f": "a",
+  "ok": 1
+ },
+ "Cien gaviotas|Duncan Dhu": {
+  "sa": 15.1,
+  "f": "a",
+  "ok": 0.58
+ },
+ "En algún lugar|Duncan Dhu": {
+  "sd": 2.6,
+  "f": "a",
+  "ok": 2.25
+ },
+ "Cadillac solitario|Loquillo y Trogloditas": {
+  "sa": 1.8,
+  "f": "a",
+  "ok": 0
+ },
+ "Camino Soria|Gabinete Caligari": {
+  "sd": 10.7,
+  "f": "d",
+  "ok": 0
+ },
+ "La culpa fue del cha-cha-chá|Gabinete Caligari": {
+  "sa": 1.6,
+  "sd": 3.2,
+  "f": "d",
+  "ok": 0
+ },
+ "Déjame|Los Secretos": {
+  "sa": 9.5,
+  "sd": 4.5,
+  "f": "d",
+  "ok": 3
+ },
+ "No mires a los ojos de la gente|Golpes Bajos": {
+  "sd": 7.6,
+  "f": "d",
+  "ok": 0.7
+ },
+ "Sabor de amor|Danza Invisible": {
+  "sa": 9.8,
+  "sd": 8.4,
+  "f": "a",
+  "ok": 3
+ },
+ "Insurrección|El Último de la Fila": {
+  "sa": 3.4,
+  "sd": 7.1,
+  "f": "d",
+  "ok": 0.33
+ },
+ "No me importa nada|Luz Casal": {
+  "sd": 16.7,
+  "f": "a",
+  "ok": 2.75
+ },
+ "Bienvenidos|Miguel Ríos": {
+  "sa": 3.1,
+  "f": "a",
+  "ok": 0.75
+ },
+ "Santa Lucía|Miguel Ríos": {
+  "sa": 1.5,
+  "sd": 1.7,
+  "f": "d",
+  "ok": 0
+ },
+ "Eloise|Tino Casal": {
+  "sd": 2.3,
+  "f": "a",
+  "ok": 3
+ },
+ "Embrujada|Tino Casal": {
+  "sa": 7.5,
+  "sd": 5.4,
+  "f": "a",
+  "ok": 0.67
+ },
+ "Lobo-hombre en París|La Unión": {
+  "sa": 13.2,
+  "sd": 14.7,
+  "f": "d",
+  "ok": 0.5
+ },
+ "Mi agüita amarilla|Los Toreros Muertos": {
+  "sa": 3.3,
+  "sd": 1.5,
+  "f": "a",
+  "ok": 0.08
+ },
+ "Como una ola|Rocío Jurado": {
+  "sa": 13.8,
+  "sd": 12.7,
+  "f": "a",
+  "ok": 3
+ },
+ "Se nos rompió el amor|Rocío Jurado": {
+  "sa": 9.1,
+  "sd": 3,
+  "f": "d",
+  "ok": 2.9
+ },
+ "Marinero de luces|Isabel Pantoja": {
+  "sa": 3.3,
+  "sd": 2,
+  "f": "d",
+  "ok": 1
+ },
+ "¿Y cómo es él?|José Luis Perales": {
+  "sa": 6.2,
+  "sd": 2.6,
+  "f": "a",
+  "ok": 3
+ },
+ "La Puerta de Alcalá|Ana Belén & Víctor Manuel": {
+  "sa": 2.8,
+  "sd": 9.4,
+  "f": "d",
+  "ok": 2.33
+ },
+ "Pongamos que hablo de Madrid|Joaquín Sabina": {
+  "sa": 4.4,
+  "sd": 13.6,
+  "f": "d",
+  "ok": 2.6
+ },
+ "Princesa|Joaquín Sabina": {
+  "sd": 9.2,
+  "f": "a",
+  "ok": 3
+ },
+ "Resistiré|Dúo Dinámico": {
+  "sa": 6.4,
+  "sd": 11.2,
+  "f": "d",
+  "ok": 2.75
+ },
+ "Amante bandido|Miguel Bosé": {
+  "sd": 13.5,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/d8/51/f4d851a9-4fd8-230d-b05c-1d5a3cfc4173/mzaf_6403584715593956546.plus.aac.p.m4a",
+  "i": 1445782855,
+  "sa": 19.2,
+  "ok": 2
+ },
+ "Don Diablo|Miguel Bosé": {
+  "f": "d",
+  "ok": 2.29
+ },
+ "El chiringuito|Georgie Dann": {
+  "f": "d",
+  "ok": 2.83
+ },
+ "El baile de los pajaritos|María Jesús y su Acordeón": {
+  "sa": 15.4,
+  "f": "a",
+  "ok": 1
+ },
+ "Vamos a la playa|Righeira": {
+  "sa": 3.8,
+  "sd": 11.5,
+  "f": "a",
+  "ok": 3
+ },
+ "La incondicional|Luis Miguel": {
+  "sa": 2.4,
+  "sd": 13.4,
+  "f": "d",
+  "ok": 0
+ },
+ "No controles|Olé Olé": {
+  "sa": 2.5,
+  "sd": 1.5,
+  "f": "a",
+  "ok": 2.83
+ },
+ "Billie Jean|Michael Jackson": {
+  "sa": 2.3,
+  "sd": 5.4,
+  "f": "d",
+  "ok": 2.03
+ },
+ "Thriller|Michael Jackson": {
+  "sd": 10.2,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ab/72/5eab7208-bd9f-cc3f-cd0d-ced53defda7c/mzaf_2293395894025659097.plus.aac.p.m4a",
+  "i": 477803500,
+  "ok": 1
+ },
+ "Beat It|Michael Jackson": {
+  "sd": 13,
+  "f": "a",
+  "ok": 3
+ },
+ "Like a Virgin|Madonna": {
+  "sa": 14.8,
+  "sd": 2.6,
+  "f": "d",
+  "ok": 2.33
+ },
+ "La isla bonita|Madonna": {
+  "sa": 4.6,
+  "f": "d",
+  "ok": 2.88
+ },
+ "Like a Prayer|Madonna": {
+  "sa": 3.2,
+  "sd": 2,
+  "f": "d",
+  "ok": 2.27
+ },
+ "Another One Bites the Dust|Queen": {
+  "f": "a",
+  "ok": 3
+ },
+ "I Want to Break Free|Queen": {
+  "sd": 2.5,
+  "f": "a",
+  "ok": 2.42
+ },
+ "Radio Ga Ga|Queen": {
+  "sa": 6.2,
+  "sd": 6.3,
+  "f": "d",
+  "ok": 0
+ },
+ "Girls Just Want to Have Fun|Cyndi Lauper": {
+  "sa": 5.4,
+  "sd": 9.1,
+  "f": "a",
+  "ok": 2.5
+ },
+ "Take On Me|a-ha": {
+  "sa": 5,
+  "sd": 5.2,
+  "f": "a",
+  "ok": 3
+ },
+ "Sweet Dreams (Are Made of This)|Eurythmics": {
+  "sd": 1.7,
+  "f": "d",
+  "ok": 2.75
+ },
+ "Every Breath You Take|The Police": {
+  "sa": 13.4,
+  "sd": 16,
+  "f": "a",
+  "ok": 0.83
+ },
+ "Africa|TOTO": {
+  "sa": 6.8,
+  "sd": 17.1,
+  "f": "d",
+  "ok": 0.06,
+  "famosa": 1
+ },
+ "Eye of the Tiger|Survivor": {
+  "sa": 1.4,
+  "sd": 12.7,
+  "f": "a",
+  "ok": 0.08
+ },
+ "The Final Countdown|Europe": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/ff/b5/ebffb539-4355-5f72-6bd3-7de861aad1ce/mzaf_14426435652239719634.plus.aac.p.m4a",
+  "i": 355893426,
+  "sa": 14.2,
+  "ok": 2
+ },
+ "Livin' on a Prayer|Bon Jovi": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/db/8e/e2db8e60-5efa-1a63-21b5-31727eacaf76/mzaf_16563835637076644324.plus.aac.p.m4a",
+  "i": 1440815596,
+  "sa": 14.3,
+  "ok": 1
+ },
+ "Sweet Child o' Mine|Guns N' Roses": {
+  "sa": 1,
+  "sd": 12,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "I Wanna Dance with Somebody|Whitney Houston": {
+  "sa": 15.1,
+  "sd": 14.1,
+  "f": "a",
+  "ok": 3
+ },
+ "Wake Me Up Before You Go-Go|Wham!": {
+  "f": "a",
+  "ok": 3
+ },
+ "Careless Whisper|George Michael": {
+  "sa": 9.5,
+  "sd": 9.5,
+  "f": "d",
+  "ok": 1
+ },
+ "Never Gonna Give You Up|Rick Astley": {
+  "sa": 3.5,
+  "f": "a",
+  "ok": 1
+ },
+ "Footloose|Kenny Loggins": {
+  "sd": 15.6,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Ghostbusters|Ray Parker Jr.": {
+  "sd": 3.4,
+  "f": "a",
+  "ok": 1
+ },
+ "Flashdance... What a Feeling|Irene Cara": {
+  "sa": 15.4,
+  "sd": 9.8,
+  "f": "d",
+  "ok": 0.57
+ },
+ "(I've Had) The Time of My Life|Bill Medley & Jennifer Warnes": {
+  "sa": 1.8,
+  "sd": 12.7,
+  "f": "d",
+  "ok": 0
+ },
+ "I Just Called to Say I Love You|Stevie Wonder": {
+  "sa": 13.5,
+  "sd": 15.5,
+  "f": "d",
+  "ok": 2.16
+ },
+ "Just Can't Get Enough|Depeche Mode": {
+  "sa": 14.3,
+  "sd": 14.3,
+  "f": "a",
+  "ok": 3
+ },
+ "With or Without You|U2": {
+  "sa": 10.9,
+  "sd": 11.9,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Money for Nothing|Dire Straits": {
+  "sa": 22.6,
+  "f": "a",
+  "ok": 2
+ },
+ "The Best|Tina Turner": {
+  "sa": 10.9,
+  "sd": 17,
+  "f": "a",
+  "ok": 2.83
+ },
+ "What's Love Got to Do with It|Tina Turner": {
+  "sa": 4.9,
+  "sd": 2.9,
+  "f": "a",
+  "ok": 2.92
+ },
+ "Total Eclipse of the Heart|Bonnie Tyler": {
+  "sa": 4.3,
+  "f": "a",
+  "ok": 1
+ },
+ "Don't Stop Believin'|Journey": {
+  "sd": 17,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Back in Black|AC/DC": {
+  "sd": 3,
+  "f": "d",
+  "ok": 2.92
+ },
+ "Summer of '69|Bryan Adams": {
+  "sa": 5.3,
+  "sd": 14.7,
+  "f": "a",
+  "ok": 2.17
+ },
+ "Tarzan Boy|Baltimora": {
+  "sd": 14.8,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/08/6e/2b086ede-dacb-7640-f23c-24406003df83/mzaf_4638534061481111525.plus.aac.p.m4a",
+  "i": 1623618054,
+  "sa": 15,
+  "ok": 1
+ },
+ "Live Is Life|Opus": {
+  "f": "d",
+  "ok": 3
+ },
+ "Lambada|Kaoma": {
+  "sa": 16,
+  "f": "d",
+  "ok": 0.88
+ },
+ "You're My Heart, You're My Soul|Modern Talking": {
+  "sa": 14.8,
+  "f": "a",
+  "ok": 2.67
+ },
+ "Don't You (Forget About Me)|Simple Minds": {
+  "sa": 8.7,
+  "sd": 4,
+  "f": "d",
+  "ok": 2.93
+ },
+ "Forever Young|Alphaville": {
+  "sa": 14.2,
+  "sd": 8.7,
+  "f": "d",
+  "ok": 2.8
+ },
+ "It's a Sin|Pet Shop Boys": {
+  "sa": 12.3,
+  "sd": 16.6,
+  "f": "d",
+  "ok": 2.54
+ },
+ "Don't Worry, Be Happy|Bobby McFerrin": {
+  "sd": 12.4,
+  "f": "a",
+  "ok": 3
+ },
+ "Purple Rain|Prince": {
+  "sa": 2.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Born in the U.S.A.|Bruce Springsteen": {
+  "sa": 11.8,
+  "sd": 15.8,
+  "f": "a",
+  "ok": 3
+ },
+ "Macarena|Los del Río": {
+  "sd": 6.7,
+  "f": "d",
+  "ok": 2.58
+ },
+ "20 de abril|Celtas Cortos": {
+  "sa": 1.4,
+  "f": "d",
+  "ok": 0.88
+ },
+ "Entre dos tierras|Héroes del Silencio": {
+  "sd": 15.2,
+  "f": "d",
+  "ok": 0
+ },
+ "Maldito duende|Héroes del Silencio": {
+  "sa": 1.1,
+  "f": "d",
+  "ok": 1
+ },
+ "Chiquilla|Seguridad Social": {
+  "sa": 16.4,
+  "sd": 16.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Cómo hemos cambiado|Presuntos Implicados": {
+  "sa": 15.2,
+  "sd": 9.1,
+  "f": "a",
+  "ok": 0.17
+ },
+ "Bailar pegados|Sergio Dalma": {
+  "sa": 2.4,
+  "sd": 12.8,
+  "f": "a",
+  "ok": 2.5
+ },
+ "Historias de amor|OBK": {
+  "sa": 4.7,
+  "sd": 7.6,
+  "f": "d",
+  "ok": 3
+ },
+ "El 7 de septiembre|Mecano": {
+  "sd": 3.6,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/7f/8b/197f8b63-e9db-2307-9e8d-e57a344c490d/mzaf_4896261238241897968.plus.aac.p.m4a",
+  "i": 1559888548,
+  "sa": 17.1,
+  "ok": 2
+ },
+ "Una rosa es una rosa|Mecano": {
+  "sa": 2.2,
+  "sd": 2.4,
+  "f": "d",
+  "ok": 3
+ },
+ "Sin documentos|Los Rodríguez": {
+  "sa": 3.7,
+  "sd": 2.5,
+  "f": "d",
+  "ok": 0.64
+ },
+ "Corazón partío|Alejandro Sanz": {
+  "sa": 1.7,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Pisando fuerte|Alejandro Sanz": {
+  "sd": 1.6,
+  "f": "d",
+  "ok": 0
+ },
+ "Lo echamos a suertes|Ella Baila Sola": {
+  "sa": 3.7,
+  "sd": 1.8,
+  "f": "a",
+  "ok": 3
+ },
+ "La raja de tu falda|Estopa": {
+  "sa": 4.7,
+  "sd": 3.8,
+  "f": "d",
+  "ok": 3
+ },
+ "Tu calorro|Estopa": {
+  "sa": 1.6,
+  "sd": 1,
+  "f": "d",
+  "ok": 1
+ },
+ "Como Camarón|Estopa": {
+  "f": "a",
+  "ok": 1
+ },
+ "So payaso|Extremoduro": {
+  "f": "a",
+  "ok": 1
+ },
+ "19 días y 500 noches|Joaquín Sabina": {
+  "sd": 1.3,
+  "f": "d",
+  "ok": 0
+ },
+ "Y nos dieron las diez|Joaquín Sabina": {
+  "sa": 4.3,
+  "sd": 3.5,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Piensa en mí|Luz Casal": {
+  "sd": 11.6,
+  "f": "d",
+  "ok": 2.38
+ },
+ "Cuéntame al oído|La Oreja de Van Gogh": {
+  "sa": 9.6,
+  "sd": 8.8,
+  "f": "d",
+  "ok": 3
+ },
+ "La flaca|Jarabe de Palo": {
+  "sa": 5.2,
+  "sd": 15.6,
+  "f": "d",
+  "ok": 2.42
+ },
+ "Depende|Jarabe de Palo": {
+  "sd": 1.5,
+  "f": "a",
+  "ok": 3
+ },
+ "Estoy aquí|Shakira": {
+  "sa": 11.9,
+  "sd": 15.5,
+  "f": "a",
+  "ok": 3
+ },
+ "Ciega, sordomuda|Shakira": {
+  "sa": 13.4,
+  "sd": 12.4,
+  "f": "d",
+  "ok": 2.53
+ },
+ "Bailamos|Enrique Iglesias": {
+  "sd": 1.7,
+  "f": "d",
+  "ok": 2.91
+ },
+ "María|Ricky Martin": {
+  "sa": 1.8,
+  "sd": 13.1,
+  "f": "a",
+  "ok": 3
+ },
+ "La copa de la vida|Ricky Martin": {
+  "sa": 16.4,
+  "sd": 12.1,
+  "f": "a",
+  "ok": 1
+ },
+ "Livin' la vida loca|Ricky Martin": {
+  "sd": 10.3,
+  "f": "d",
+  "ok": 2.95
+ },
+ "Salomé|Chayanne": {
+  "sa": 13.1,
+  "sd": 11.8,
+  "f": "d",
+  "ok": 2.93
+ },
+ "La gota fría|Carlos Vives": {
+  "sa": 14.3,
+  "sd": 1.7,
+  "f": "d",
+  "ok": 1
+ },
+ "La bilirrubina|Juan Luis Guerra 4.40": {
+  "sa": 14.7,
+  "sd": 14.7,
+  "f": "d",
+  "ok": 2.53
+ },
+ "Burbujas de amor|Juan Luis Guerra 4.40": {
+  "sa": 7.8,
+  "f": "a",
+  "ok": 1
+ },
+ "Mi tierra|Gloria Estefan": {
+  "f": "d",
+  "ok": 1
+ },
+ "Oye mi amor|Maná": {
+  "sd": 12.4,
+  "f": "d",
+  "ok": 0
+ },
+ "En el muelle de San Blas|Maná": {
+  "sa": 3.6,
+  "sd": 5.8,
+  "f": "a",
+  "ok": 1
+ },
+ "Suavemente|Elvis Crespo": {
+  "sa": 14,
+  "sd": 12.8,
+  "f": "d",
+  "ok": 3
+ },
+ "Lágrimas de amor|Camela": {
+  "sa": 10.9,
+  "sd": 9.5,
+  "f": "d",
+  "ok": 2.85
+ },
+ "Matador|Los Fabulosos Cadillacs": {
+  "f": "d",
+  "ok": 2.2
+ },
+ "Desátame|Mónica Naranjo": {
+  "sd": 16,
+  "f": "d",
+  "ok": 2.11
+ },
+ "Desesperada|Marta Sánchez": {
+  "f": "d",
+  "ok": 2.96
+ },
+ "A fuego lento|Rosana": {
+  "f": "d",
+  "ok": 2.86
+ },
+ "Pájaros de barro|Manolo García": {
+  "f": "d",
+  "ok": 2.33
+ },
+ "La soledad|Laura Pausini": {
+  "sa": 1.5,
+  "sd": 10.4,
+  "f": "d",
+  "ok": 2.13
+ },
+ "La cosa más bella|Eros Ramazzotti": {
+  "sd": 9.1,
+  "f": "a",
+  "ok": 2.83
+ },
+ "Así me gusta a mí|Chimo Bayo": {
+  "sd": 5.3,
+  "f": "d",
+  "ok": 0.1
+ },
+ "Escándalo|Raphael": {
+  "sa": 2.4,
+  "f": "d",
+  "ok": 0
+ },
+ "Noches de bohemia|Navajita Plateá": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/ec/e1/8eece167-afdf-97da-6926-e59fc07245d3/mzaf_8926892199161587174.plus.aac.p.m4a",
+  "i": 1572426710,
+  "ok": 1
+ },
+ "Amigos para siempre|Los Manolos": {
+  "f": "a",
+  "ok": 3
+ },
+ "Bandido|Azúcar Moreno": {
+  "sa": 13.4,
+  "sd": 11.9,
+  "f": "d",
+  "ok": 2.74
+ },
+ "Smells Like Teen Spirit|Nirvana": {
+  "sd": 2.1,
+  "f": "d",
+  "ok": 1
+ },
+ "I Will Always Love You|Whitney Houston": {
+  "sd": 6,
+  "f": "a",
+  "ok": 2.67
+ },
+ "Wannabe|Spice Girls": {
+  "f": "a",
+  "ok": 3
+ },
+ "Everybody (Backstreet's Back)|Backstreet Boys": {
+  "sa": 12,
+  "sd": 7.6,
+  "f": "d",
+  "ok": 3
+ },
+ "I Want It That Way|Backstreet Boys": {
+  "sa": 1.3,
+  "f": "d",
+  "ok": 3
+ },
+ "...Baby One More Time|Britney Spears": {
+  "f": "a",
+  "ok": 2.83
+ },
+ "My Heart Will Go On|Céline Dion": {
+  "sa": 10.6,
+  "sd": 9.4,
+  "f": "d",
+  "ok": 0.33,
+  "famosa": 1
+ },
+ "Wonderwall|Oasis": {
+  "sd": 2,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/ee/41/a5/ee41a591-a5a7-bff0-9843-e476d97651dd/mzaf_8344593235982422017.plus.aac.p.m4a",
+  "i": 795414083,
+  "sa": 21.3,
+  "ok": 2
+ },
+ "Song 2|Blur": {
+  "f": "a",
+  "ok": 1
+ },
+ "Creep|Radiohead": {
+  "sa": 12.1,
+  "sd": 11.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Zombie|The Cranberries": {
+  "sa": 11.5,
+  "f": "d",
+  "ok": 0
+ },
+ "Losing My Religion|R.E.M.": {
+  "sa": 4,
+  "sd": 5,
+  "f": "d",
+  "ok": 3
+ },
+ "Enjoy the Silence|Depeche Mode": {
+  "f": "d",
+  "ok": 0.75
+ },
+ "Barbie Girl|Aqua": {
+  "sd": 8.3,
+  "f": "a",
+  "ok": 3
+ },
+ "Blue (Da Ba Dee)|Eiffel 65": {
+  "sa": 2.5,
+  "f": "a",
+  "ok": 3
+ },
+ "Believe|Cher": {
+  "sa": 1.6,
+  "sd": 10,
+  "f": "a",
+  "ok": 3
+ },
+ "U Can't Touch This|MC Hammer": {
+  "sd": 16.5,
+  "f": "d",
+  "ok": 2.67
+ },
+ "Ice Ice Baby|Vanilla Ice": {
+  "sa": 11,
+  "f": "d",
+  "ok": 2.93
+ },
+ "What Is Love|Haddaway": {
+  "sd": 4.9,
+  "f": "d",
+  "ok": 2.88
+ },
+ "Rhythm Is a Dancer|Snap!": {
+  "sa": 2,
+  "f": "a",
+  "ok": 1
+ },
+ "The Rhythm of the Night|Corona": {
+  "sd": 14.8,
+  "f": "d",
+  "ok": 2.86
+ },
+ "No Limit|2 Unlimited": {
+  "sd": 7.7,
+  "f": "d",
+  "ok": 2.77
+ },
+ "Boom, Boom, Boom, Boom!!|Vengaboys": {
+  "sd": 2.7,
+  "f": "a",
+  "ok": 3
+ },
+ "Freed from Desire|Gala": {
+  "f": "d",
+  "ok": 2.79
+ },
+ "All That She Wants|Ace of Base": {
+  "sd": 2.5,
+  "f": "d",
+  "ok": 3
+ },
+ "What's Up?|4 Non Blondes": {
+  "sa": 14.4,
+  "sd": 8.5,
+  "f": "a",
+  "ok": 1
+ },
+ "Ironic|Alanis Morissette": {
+  "sd": 1.1,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/03/14/e2031442-228c-aba4-fb78-d4294d354dad/mzaf_4468325800931410042.plus.aac.p.m4a",
+  "i": 1051419000,
+  "ok": 1
+ },
+ "Torn|Natalie Imbruglia": {
+  "sd": 10.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Bitter Sweet Symphony|The Verve": {
+  "sa": 7.3,
+  "sd": 17.4,
+  "f": "d",
+  "ok": 2.17
+ },
+ "Under the Bridge|Red Hot Chili Peppers": {
+  "sa": 12.8,
+  "sd": 8.6,
+  "f": "a",
+  "ok": 0.5
+ },
+ "Californication|Red Hot Chili Peppers": {
+  "sd": 6.7,
+  "f": "d",
+  "ok": 2.08
+ },
+ "Nothing Else Matters|Metallica": {
+  "sa": 11.9,
+  "sd": 11.3,
+  "f": "d",
+  "ok": 3
+ },
+ "I Don't Want to Miss a Thing|Aerosmith": {
+  "sa": 2,
+  "sd": 13.5,
+  "f": "d",
+  "ok": 0.17
+ },
+ "Black or White|Michael Jackson": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/71/76/ef717670-6537-8aba-3189-a19aebe97b9f/mzaf_7635423875196733249.plus.aac.p.m4a",
+  "i": 273598926,
+  "sa": 16.8,
+  "ok": 2
+ },
+ "Don't Speak|No Doubt": {
+  "f": "d",
+  "ok": 2.8
+ },
+ "Gangsta's Paradise|Coolio": {
+  "f": "d",
+  "ok": 3
+ },
+ "Men in Black|Will Smith": {
+  "sa": 4.3,
+  "sd": 11.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Mambo No. 5|Lou Bega": {
+  "f": "d",
+  "ok": 0.86
+ },
+ "Joyride|Roxette": {
+  "f": "d",
+  "ok": 0
+ },
+ "Wind of Change|Scorpions": {
+  "sa": 8.8,
+  "f": "a",
+  "ok": 2.17
+ },
+ "Nothing Compares 2 U|Sinéad O'Connor": {
+  "sd": 14.8,
+  "f": "a",
+  "ok": 2
+ },
+ "Smooth|Santana & Rob Thomas": {
+  "sd": 9.9,
+  "f": "d",
+  "ok": 2.24
+ },
+ "Basket Case|Green Day": {
+  "sd": 15,
+  "f": "a",
+  "ok": 0.58
+ },
+ "Around the World|Daft Punk": {
+  "sd": 16,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Tubthumping|Chumbawamba": {
+  "sd": 5.8,
+  "f": "d",
+  "ok": 0.92
+ },
+ "I Like to Move It|Reel 2 Real": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/c7/0f/72c70fb0-a500-34eb-5e70-3e1b3d48a164/mzaf_556012272867278345.plus.aac.p.m4a",
+  "i": 521415822,
+  "ok": 1
+ },
+ "Devil Came to Me|Dover": {
+  "sd": 3.3,
+  "f": "d",
+  "ok": 2.93
+ },
+ "Aserejé|Las Ketchup": {
+  "f": "d",
+  "ok": 2.62
+ },
+ "La playa|La Oreja de Van Gogh": {
+  "sd": 10.5,
+  "f": "d",
+  "ok": 0.75
+ },
+ "Rosas|La Oreja de Van Gogh": {
+  "sd": 5.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Puedes contar conmigo|La Oreja de Van Gogh": {
+  "sd": 11.8,
+  "f": "d",
+  "ok": 1
+ },
+ "Muñeca de trapo|La Oreja de Van Gogh": {
+  "sd": 4,
+  "f": "d",
+  "ok": 0.8
+ },
+ "Sin ti no soy nada|Amaral": {
+  "sd": 17.2,
+  "f": "d",
+  "ok": 2.45
+ },
+ "El universo sobre mí|Amaral": {
+  "f": "d",
+  "ok": 2.64
+ },
+ "Días de verano|Amaral": {
+  "sd": 3.1,
+  "f": "d",
+  "ok": 2.33
+ },
+ "Vino tinto|Estopa": {
+  "f": "d",
+  "ok": 0
+ },
+ "Zapatillas|El Canto del Loco": {
+  "sa": 1.1,
+  "f": "a",
+  "ok": 0.67
+ },
+ "La madre de José|El Canto del Loco": {
+  "sd": 2.8,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/75/eb/9f75eb69-f8f2-9a7a-5098-d1b7399f14e5/mzaf_5213886294270760310.plus.aac.p.m4a",
+  "i": 341772214,
+  "sa": 1.6,
+  "ok": 1
+ },
+ "Ave María|David Bisbal": {
+  "sd": 10,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Bulería|David Bisbal": {
+  "sd": 11.1,
+  "f": "d",
+  "ok": 2.2
+ },
+ "Cuando tú vas|Chenoa": {
+  "sd": 10.6,
+  "f": "d",
+  "ok": 3
+ },
+ "Europe's Living a Celebration|Rosa": {
+  "f": "d",
+  "ok": 2.68
+ },
+ "Malo|Bebe": {
+  "sd": 11.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Caminando por la vida|Melendi": {
+  "f": "a",
+  "ok": 3
+ },
+ "Soldadito marinero|Fito & Fitipaldis": {
+  "sd": 11.2,
+  "f": "d",
+  "ok": 2.5
+ },
+ "La casa por el tejado|Fito & Fitipaldis": {
+  "sd": 6.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Por la boca vive el pez|Fito & Fitipaldis": {
+  "sd": 2.9,
+  "f": "a",
+  "ok": 0.25
+ },
+ "A Dios le pido|Juanes": {
+  "f": "d",
+  "ok": 2.81
+ },
+ "La camisa negra|Juanes": {
+  "sd": 1.4,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/81/13/dd811323-10d9-07df-9918-5be5c6427696/mzaf_2393206015402810851.plus.aac.p.m4a",
+  "i": 1847708953,
+  "sa": 20.4,
+  "ok": 2
+ },
+ "Suerte|Shakira": {
+  "f": "d",
+  "ok": 2.63
+ },
+ "La tortura|Shakira & Alejandro Sanz": {
+  "sd": 3.6,
+  "f": "d",
+  "ok": 1
+ },
+ "Loba|Shakira": {
+  "sd": 13.8,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Gasolina|Daddy Yankee": {
+  "sd": 13.8,
+  "f": "d",
+  "ok": 2.55
+ },
+ "Dile que la quiero|David Civera": {
+  "f": "d",
+  "ok": 0.7
+ },
+ "Yo quiero bailar|Sonia & Selena": {
+  "sd": 1.4,
+  "f": "d",
+  "ok": 2.88
+ },
+ "Sueño su boca|Raúl": {
+  "sd": 9.5,
+  "f": "d",
+  "ok": 3
+ },
+ "El baile del gorila|Melody": {
+  "f": "d",
+  "ok": 0.56
+ },
+ "Princesas|Pereza": {
+  "sd": 4.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Lady Madrid|Pereza": {
+  "sd": 1.1,
+  "f": "d",
+  "ok": 2.67
+ },
+ "Moving|Macaco": {
+  "sd": 8.3,
+  "f": "d",
+  "ok": 2.58
+ },
+ "Pa' mi guerrera|Huecco": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/1e/6b/a11e6b61-48df-75c4-6c29-28820fc6eb4e/mzaf_7046490213331452285.plus.aac.p.m4a",
+  "i": 930078229,
+  "ok": 1
+ },
+ "Ahí estás tú|Chambao": {
+  "sd": 7.4,
+  "f": "d",
+  "ok": 0
+ },
+ "Tenía tanto que darte|Nena Daconte": {
+  "sd": 1,
+  "f": "d",
+  "ok": 2.63
+ },
+ "Esta soy yo|El Sueño de Morfeo": {
+  "sd": 9.7,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Son de amores|Andy & Lucas": {
+  "sd": 15,
+  "f": "d",
+  "ok": 2.85
+ },
+ "Sin miedo a nada|Álex Ubago": {
+  "sd": 3.8,
+  "f": "d",
+  "ok": 0
+ },
+ "Torero|Chayanne": {
+  "sd": 1,
+  "f": "d",
+  "ok": 3
+ },
+ "Ni una sola palabra|Paulina Rubio": {
+  "f": "d",
+  "ok": 3
+ },
+ "Colgando en tus manos|Carlos Baute & Marta Sánchez": {
+  "sd": 5.4,
+  "f": "d",
+  "ok": 2.35
+ },
+ "Obsesión|Aventura": {
+  "sd": 10.1,
+  "f": "d",
+  "ok": 2.2
+ },
+ "La bomba|King África": {
+  "sa": 1.2,
+  "sd": 1.8,
+  "f": "a",
+  "ok": 1
+ },
+ "Sobreviviré|Mónica Naranjo": {
+  "sd": 12.8,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/1f/23/931f23ad-88d8-1985-f061-23c2eb8b443a/mzaf_740895390265513641.plus.aac.p.m4a",
+  "i": 1483477845,
+  "sa": 2.1,
+  "ok": 2
+ },
+ "Nada que perder|Pignoise": {
+  "f": "d",
+  "ok": 2.68
+ },
+ "Me voy|Julieta Venegas": {
+  "f": "d",
+  "ok": 2.69
+ },
+ "Me gustas tú|Manu Chao": {
+  "f": "d",
+  "ok": 2.67
+ },
+ "Quiero ser|Amaia Montero": {
+  "sd": 5.4,
+  "f": "d",
+  "ok": 1
+ },
+ "Bonito|Jarabe de Palo": {
+  "sd": 3.1,
+  "f": "d",
+  "ok": 2.35
+ },
+ "El secreto de las tortugas|Maldita Nerea": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/65/26/666526cf-f9fb-4314-ba94-e89bf16dec2d/mzaf_14043344407359943198.plus.aac.p.m4a",
+  "i": 1848114664,
+  "sa": 14.7,
+  "ok": 1
+ },
+ "Hips Don't Lie|Shakira & Wyclef Jean": {
+  "sd": 13.5,
+  "f": "d",
+  "ok": 1
+ },
+ "Crazy in Love|Beyoncé & JAY-Z": {
+  "sd": 14.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Single Ladies (Put a Ring on It)|Beyoncé": {
+  "sd": 2,
+  "f": "d",
+  "ok": 0.5
+ },
+ "Lose Yourself|Eminem": {
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Umbrella|Rihanna & JAY-Z": {
+  "sd": 10.9,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Don't Stop the Music|Rihanna": {
+  "sd": 14.8,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/a9/df/faa9df59-709e-e83e-d481-bca134f54fc9/mzaf_16290688967544187860.plus.aac.p.m4a",
+  "i": 1444319368,
+  "sa": 15.2,
+  "ok": 1
+ },
+ "Poker Face|Lady Gaga": {
+  "sd": 3.7,
+  "f": "d",
+  "ok": 2.96
+ },
+ "Bad Romance|Lady Gaga": {
+  "sd": 13.9,
+  "f": "d",
+  "ok": 2.39
+ },
+ "I Gotta Feeling|Black Eyed Peas": {
+  "f": "d",
+  "ok": 1
+ },
+ "Where Is the Love?|Black Eyed Peas": {
+  "sa": 13.9,
+  "sd": 13,
+  "f": "a",
+  "ok": 3
+ },
+ "Yellow|Coldplay": {
+  "sd": 1.2,
+  "f": "d",
+  "ok": 2.11
+ },
+ "Viva la Vida|Coldplay": {
+  "sa": 11.3,
+  "sd": 12.3,
+  "f": "d",
+  "ok": 0.44
+ },
+ "Rehab|Amy Winehouse": {
+  "sd": 16,
+  "f": "d",
+  "ok": 2.88
+ },
+ "Back to Black|Amy Winehouse": {
+  "sd": 7.3,
+  "f": "d",
+  "ok": 2.05
+ },
+ "Toxic|Britney Spears": {
+  "sd": 11.9,
+  "f": "d",
+  "ok": 2.92
+ },
+ "Oops!... I Did It Again|Britney Spears": {
+  "f": "d",
+  "ok": 3
+ },
+ "Can't Get You Out of My Head|Kylie Minogue": {
+  "f": "d",
+  "ok": 2.63
+ },
+ "Murder on the Dancefloor|Sophie Ellis-Bextor": {
+  "sd": 5.1,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/6f/00/556f00ab-095f-090e-9faa-4c60dfa94e9e/mzaf_12915747496587085095.plus.aac.p.m4a",
+  "i": 1728720991,
+  "sa": 11.4,
+  "ok": 2
+ },
+ "Bring Me to Life|Evanescence": {
+  "sa": 2.7,
+  "sd": 3.2,
+  "f": "a",
+  "ok": 1
+ },
+ "In the End|Linkin Park": {
+  "sd": 4.2,
+  "f": "d",
+  "ok": 3
+ },
+ "Seven Nation Army|The White Stripes": {
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "Mr. Brightside|The Killers": {
+  "sd": 14.1,
+  "f": "d",
+  "ok": 2.56
+ },
+ "Crazy|Gnarls Barkley": {
+  "sa": 2,
+  "f": "a",
+  "ok": 2.33
+ },
+ "Hey Ya!|Outkast": {
+  "f": "d",
+  "ok": 2.8
+ },
+ "Dragostea Din Tei|O-Zone": {
+  "sd": 12.8,
+  "f": "d",
+  "ok": 2.89
+ },
+ "One More Time|Daft Punk": {
+  "sd": 14.4,
+  "f": "d",
+  "ok": 2.81
+ },
+ "It's My Life|Bon Jovi": {
+  "f": "d",
+  "ok": 3
+ },
+ "Complicated|Avril Lavigne": {
+  "sd": 4.5,
+  "f": "d",
+  "ok": 2.9
+ },
+ "You're Beautiful|James Blunt": {
+  "sd": 10,
+  "f": "d",
+  "ok": 3
+ },
+ "I Kissed a Girl|Katy Perry": {
+  "sd": 2.4,
+  "f": "d",
+  "ok": 2.63
+ },
+ "Feel Good Inc.|Gorillaz": {
+  "sa": 14.6,
+  "sd": 16.7,
+  "f": "a",
+  "ok": 0.42
+ },
+ "Sex on Fire|Kings of Leon": {
+  "sd": 1.5,
+  "f": "d",
+  "ok": 0.63
+ },
+ "Boulevard of Broken Dreams|Green Day": {
+  "f": "d",
+  "ok": 0.88
+ },
+ "I'm Yours|Jason Mraz": {
+  "sa": 2.2,
+  "sd": 15.9,
+  "f": "a",
+  "ok": 2.33
+ },
+ "In da Club|50 Cent": {
+  "sd": 1,
+  "f": "d",
+  "ok": 0,
+  "famosa": 1
+ },
+ "All the Things She Said|t.A.T.u.": {
+  "sd": 5.3,
+  "f": "d",
+  "ok": 2.71
+ },
+ "Love Story|Taylor Swift": {
+  "sd": 14,
+  "f": "d",
+  "ok": 3
+ },
+ "When Love Takes Over|David Guetta & Kelly Rowland": {
+  "sd": 2,
+  "f": "a",
+  "ok": 0.67
+ },
+ "A Thousand Miles|Vanessa Carlton": {
+  "sd": 1.9,
+  "f": "d",
+  "ok": 2.45
+ },
+ "Party in the U.S.A.|Miley Cyrus": {
+  "sd": 1,
+  "f": "d",
+  "ok": 3
+ },
+ "Despacito|Luis Fonsi & Daddy Yankee": {
+  "sd": 13.2,
+  "f": "d",
+  "ok": 2.77
+ },
+ "Bailando|Enrique Iglesias & Gente de Zona": {
+  "f": "d",
+  "ok": 2.81
+ },
+ "Duele el corazón|Enrique Iglesias & Wisin": {
+  "sd": 1.3,
+  "f": "d",
+  "ok": 3
+ },
+ "Solamente tú|Pablo Alborán": {
+  "sd": 2.2,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Saturno|Pablo Alborán": {
+  "sd": 13.4,
+  "f": "d",
+  "ok": 2.6
+ },
+ "Malamente|ROSALÍA": {
+  "sd": 13.4,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Con altura|ROSALÍA & J Balvin": {
+  "sd": 8.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Mala mujer|C. Tangana": {
+  "sd": 12,
+  "f": "d",
+  "ok": 2.85
+ },
+ "Lo malo|Aitana & Ana Guerra": {
+  "f": "a",
+  "ok": 3
+ },
+ "Vas a quedarte|Aitana": {
+  "sd": 14,
+  "f": "d",
+  "ok": 2.79
+ },
+ "Teléfono|Aitana": {
+  "sd": 10,
+  "f": "d",
+  "ok": 2.62
+ },
+ "Besos en guerra|Morat & Juanes": {
+  "sd": 13.1,
+  "f": "d",
+  "ok": 0.72
+ },
+ "Cómo te atreves|Morat": {
+  "sd": 9.9,
+  "f": "d",
+  "ok": 2.72
+ },
+ "El mismo sol|Álvaro Soler": {
+  "sd": 2.6,
+  "f": "d",
+  "ok": 2.36
+ },
+ "Sofia|Álvaro Soler": {
+  "sd": 1.8,
+  "f": "d",
+  "ok": 2.93
+ },
+ "La cintura|Álvaro Soler": {
+  "sd": 8.4,
+  "f": "d",
+  "ok": 0.9
+ },
+ "Vivir mi vida|Marc Anthony": {
+  "sd": 9.7,
+  "f": "a",
+  "ok": 1
+ },
+ "Bailando por ahí|Juan Magán": {
+  "f": "d",
+  "ok": 0
+ },
+ "Pan y mantequilla|Efecto Pasillo": {
+  "sd": 11.9,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/23/c3/4a23c371-be13-bc64-85c7-fba55855d6f2/mzaf_10874896093256328975.plus.aac.p.m4a",
+  "i": 1574177266,
+  "ok": 1
+ },
+ "Cero|Dani Martín": {
+  "sd": 10.8,
+  "f": "d",
+  "ok": 2.71
+ },
+ "Terriblemente cruel|Leiva": {
+  "sd": 6.8,
+  "f": "d",
+  "ok": 3
+ },
+ "La mujer de verde|IZAL": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/10/63/8d/10638d82-9084-b890-6378-750de1ac434a/mzaf_5486326872466698226.plus.aac.p.m4a",
+  "i": 1511138114,
+  "sa": 21.1,
+  "ok": 2
+ },
+ "Qué bonito es querer|Manuel Carrasco": {
+  "sd": 12.2,
+  "f": "d",
+  "ok": 3
+ },
+ "Blanco y negro|Malú": {
+  "sd": 5.6,
+  "f": "d",
+  "ok": 1
+ },
+ "Mi héroe|Antonio Orozco": {
+  "sd": 16,
+  "f": "d",
+  "ok": 0.33
+ },
+ "Destino o casualidad|Melendi & Ha*Ash": {
+  "sd": 1,
+  "f": "d",
+  "ok": 0
+ },
+ "Tu jardín con enanitos|Melendi": {
+  "sd": 16.2,
+  "f": "d",
+  "ok": 2.86
+ },
+ "Felices los 4|Maluma": {
+  "f": "d",
+  "ok": 3
+ },
+ "Mi gente|J Balvin & Willy William": {
+  "f": "d",
+  "ok": 2.83
+ },
+ "Ginza|J Balvin": {
+  "sd": 10.3,
+  "f": "d",
+  "ok": 1
+ },
+ "El perdón|Nicky Jam & Enrique Iglesias": {
+  "sd": 5.9,
+  "f": "d",
+  "ok": 1
+ },
+ "El amante|Nicky Jam": {
+  "sd": 2.5,
+  "f": "d",
+  "ok": 0.92
+ },
+ "Limbo|Daddy Yankee": {
+  "sd": 1,
+  "f": "d",
+  "ok": 0.28
+ },
+ "Dura|Daddy Yankee": {
+  "sd": 13.8,
+  "f": "d",
+  "ok": 2.52
+ },
+ "Con calma|Daddy Yankee & Snow": {
+  "sd": 9.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Reggaetón lento|CNCO": {
+  "sd": 11.7,
+  "f": "d",
+  "ok": 2.41
+ },
+ "La bicicleta|Carlos Vives & Shakira": {
+  "f": "d",
+  "ok": 0.85
+ },
+ "Waka Waka (Esto es África)|Shakira": {
+  "f": "d",
+  "ok": 2.67
+ },
+ "Loca|Shakira": {
+  "sd": 11.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Chantaje|Shakira & Maluma": {
+  "f": "d",
+  "ok": 2.97
+ },
+ "Danza Kuduro|Don Omar & Lucenzo": {
+  "sd": 12.7,
+  "f": "d",
+  "ok": 0.45
+ },
+ "La gozadera|Gente de Zona & Marc Anthony": {
+  "sd": 9.8,
+  "f": "d",
+  "ok": 2.4
+ },
+ "Sin pijama|Becky G & Natti Natasha": {
+  "sd": 14.4,
+  "f": "d",
+  "ok": 2.25
+ },
+ "Me rehúso|Danny Ocean": {
+  "sd": 5.8,
+  "f": "d",
+  "ok": 2.94
+ },
+ "¡Corre!|Jesse & Joy": {
+  "sd": 1.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Ya no quiero ná|Lola Indigo": {
+  "sd": 1.8,
+  "f": "d",
+  "ok": 3
+ },
+ "Calma (Remix)|Pedro Capó & Farruko": {
+  "f": "d",
+  "ok": 0.83
+ },
+ "Traicionera|Sebastián Yatra": {
+  "sd": 6.1,
+  "f": "d",
+  "ok": 2.88
+ },
+ "La puerta violeta|Rozalén": {
+  "sd": 10.5,
+  "f": "d",
+  "ok": 0.8
+ },
+ "Lo siento|Beret": {
+  "sd": 9.2,
+  "f": "d",
+  "ok": 3
+ },
+ "Tutu|Camilo & Pedro Capó": {
+  "f": "d",
+  "ok": 2.52
+ },
+ "Tusa|KAROL G & Nicki Minaj": {
+  "f": "d",
+  "ok": 0.5
+ },
+ "Ai se eu te pego|Michel Teló": {
+  "sd": 8.3,
+  "f": "d",
+  "ok": 2.76
+ },
+ "Rolling in the Deep|Adele": {
+  "sd": 13.3,
+  "f": "d",
+  "ok": 3
+ },
+ "Someone Like You|Adele": {
+  "sd": 11.4,
+  "f": "d",
+  "ok": 2.53
+ },
+ "Hello|Adele": {
+  "sd": 4.6,
+  "f": "d",
+  "ok": 2.07
+ },
+ "Thinking Out Loud|Ed Sheeran": {
+  "sa": 2.8,
+  "f": "a",
+  "ok": 2.08
+ },
+ "Shape of You|Ed Sheeran": {
+  "sd": 11.7,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Perfect|Ed Sheeran": {
+  "sd": 13.3,
+  "f": "d",
+  "ok": 0.86
+ },
+ "Uptown Funk|Mark Ronson & Bruno Mars": {
+  "sd": 1.1,
+  "f": "d",
+  "ok": 2.93
+ },
+ "Just the Way You Are|Bruno Mars": {
+  "sd": 2.4,
+  "f": "d",
+  "ok": 3
+ },
+ "Locked out of Heaven|Bruno Mars": {
+  "sd": 9.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Happy|Pharrell Williams": {
+  "sd": 11.6,
+  "f": "d",
+  "ok": 2.3
+ },
+ "Get Lucky|Daft Punk & Pharrell Williams": {
+  "sd": 11.5,
+  "f": "d",
+  "ok": 2.52
+ },
+ "Call Me Maybe|Carly Rae Jepsen": {
+  "f": "d",
+  "ok": 2.58
+ },
+ "Gangnam Style|PSY": {
+  "sd": 17.3,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/ad/7e/89/ad7e89ff-6344-54bf-ac84-75108f224b80/mzaf_800880640458452201.plus.aac.p.m4a",
+  "i": 849854302,
+  "sa": 17.6,
+  "ok": 2
+ },
+ "Levels|Avicii": {
+  "sa": 3.4,
+  "f": "a",
+  "ok": 0.75
+ },
+ "Wake Me Up|Avicii": {
+  "sd": 1.5,
+  "f": "d",
+  "ok": 2.89
+ },
+ "Firework|Katy Perry": {
+  "sd": 4.4,
+  "f": "d",
+  "ok": 3
+ },
+ "Roar|Katy Perry": {
+  "sd": 10.9,
+  "f": "d",
+  "ok": 2.54
+ },
+ "Moves Like Jagger|Maroon 5 & Christina Aguilera": {
+  "sd": 5.2,
+  "f": "d",
+  "ok": 3
+ },
+ "Sugar|Maroon 5": {
+  "sd": 2.8,
+  "f": "d",
+  "ok": 3
+ },
+ "Party Rock Anthem|LMFAO": {
+  "sa": 6.3,
+  "f": "d",
+  "ok": 0.21
+ },
+ "Somebody That I Used to Know|Gotye & Kimbra": {
+  "sa": 15.7,
+  "sd": 14,
+  "f": "a",
+  "ok": 2.5
+ },
+ "Believer|Imagine Dragons": {
+  "sd": 5.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Counting Stars|OneRepublic": {
+  "sa": 14.6,
+  "f": "a",
+  "ok": 1
+ },
+ "What Makes You Beautiful|One Direction": {
+  "f": "d",
+  "ok": 2.75
+ },
+ "Shake It Off|Taylor Swift": {
+  "f": "d",
+  "ok": 2.67
+ },
+ "Wrecking Ball|Miley Cyrus": {
+  "f": "a",
+  "ok": 0.75
+ },
+ "All of Me|John Legend": {
+  "sd": 4.4,
+  "f": "d",
+  "ok": 3
+ },
+ "Take Me to Church|Hozier": {
+  "sd": 7.9,
+  "f": "d",
+  "ok": 3
+ },
+ "Chandelier|Sia": {
+  "sd": 14.9,
+  "f": "d",
+  "ok": 2.6
+ },
+ "Baby|Justin Bieber": {
+  "f": "d",
+  "ok": 3
+ },
+ "Sorry|Justin Bieber": {
+  "f": "d",
+  "ok": 2.76
+ },
+ "Lean On|Major Lazer & DJ Snake": {
+  "sa": 7.1,
+  "f": "a",
+  "ok": 3
+ },
+ "New Rules|Dua Lipa": {
+  "sd": 6.3,
+  "f": "d",
+  "ok": 2.92
+ },
+ "Don't Start Now|Dua Lipa": {
+  "sd": 2.2,
+  "f": "d",
+  "ok": 0.63
+ },
+ "bad guy|Billie Eilish": {
+  "sd": 3.3,
+  "f": "d",
+  "ok": 3
+ },
+ "Shallow|Lady Gaga & Bradley Cooper": {
+  "sa": 2.8,
+  "sd": 1.3,
+  "f": "a",
+  "ok": 0.17
+ },
+ "Señorita|Shawn Mendes & Camila Cabello": {
+  "sd": 15.6,
+  "f": "d",
+  "ok": 2.67
+ },
+ "Havana|Camila Cabello": {
+  "sd": 12.6,
+  "f": "d",
+  "ok": 2.42
+ },
+ "Blinding Lights|The Weeknd": {
+  "sd": 4.5,
+  "f": "d",
+  "ok": 1
+ },
+ "Dance Monkey|Tones And I": {
+  "f": "d",
+  "ok": 0.82
+ },
+ "Someone You Loved|Lewis Capaldi": {
+  "sd": 1.4,
+  "f": "d",
+  "ok": 2.5
+ },
+ "We Found Love|Rihanna & Calvin Harris": {
+  "f": "d",
+  "ok": 2.24
+ },
+ "Diamonds|Rihanna": {
+  "sd": 10.5,
+  "f": "d",
+  "ok": 2.6
+ },
+ "Let Her Go|Passenger": {
+  "sd": 3.2,
+  "f": "d",
+  "ok": 2.21
+ },
+ "Let It Go|Idina Menzel": {
+  "sd": 10.1,
+  "f": "d",
+  "ok": 3
+ },
+ "Give Me Everything|Pitbull & Ne-Yo": {
+  "f": "d",
+  "ok": 2.56
+ },
+ "One Dance|Drake": {
+  "sd": 12.6,
+  "f": "d",
+  "ok": 2.14
+ },
+ "Tú me dejaste de querer|C. Tangana": {
+  "f": "a",
+  "ok": 2.42
+ },
+ "Demasiadas mujeres|C. Tangana": {
+  "sa": 15.4,
+  "sd": 14.6,
+  "f": "a",
+  "ok": 1
+ },
+ "DÁKITI|Bad Bunny & JHAYCO": {
+  "f": "d",
+  "ok": 0.8
+ },
+ "Vida de rico|Camilo": {
+  "sa": 1.5,
+  "f": "d",
+  "ok": 0.4
+ },
+ "Hawái|Maluma": {
+  "sd": 2.5,
+  "f": "d",
+  "ok": 3
+ },
+ "BICHOTA|KAROL G": {
+  "sd": 13.2,
+  "f": "d",
+  "ok": 0.17
+ },
+ "Todo de ti|Rauw Alejandro": {
+  "sd": 5.4,
+  "f": "d",
+  "ok": 2.71
+ },
+ "Tacones rojos|Sebastián Yatra": {
+  "sa": 4.4,
+  "f": "a",
+  "ok": 1
+ },
+ "Ay mamá|Rigoberta Bandini": {
+  "sd": 1.7,
+  "f": "d",
+  "ok": 0.9
+ },
+ "SloMo|Chanel": {
+  "sd": 4.1,
+  "f": "a",
+  "ok": 3
+ },
+ "Música ligera|Ana Mena": {
+  "sd": 3.2,
+  "f": "d",
+  "ok": 3
+ },
+ "La niña de la escuela|Lola Indigo, TINI & Belinda": {
+  "sd": 7.1,
+  "f": "d",
+  "ok": 2.86
+ },
+ "El fin del mundo|La La Love You & Axolotes Mexicanos": {
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/4f/9f/3c4f9fda-b9a1-ce28-6efb-bb87db8f63b3/mzaf_10032114100704637270.plus.aac.p.m4a",
+  "i": 1496096634,
+  "sa": 6.7,
+  "ok": 1
+ },
+ "Quédate (BZRP Session 52)|Bizarrap & Quevedo": {
+  "sa": 7.5,
+  "sd": 10.9,
+  "f": "a",
+  "ok": 0.67
+ },
+ "DESPECHÁ|ROSALÍA": {
+  "sd": 17.3,
+  "f": "d",
+  "ok": 0.74
+ },
+ "SAOKO|ROSALÍA": {
+  "f": "d",
+  "ok": 0
+ },
+ "Tití me preguntó|Bad Bunny": {
+  "f": "d",
+  "ok": 0
+ },
+ "Ojitos lindos|Bad Bunny & Bomba Estéreo": {
+  "sd": 3,
+  "f": "d",
+  "ok": 0.4
+ },
+ "PROVENZA|KAROL G": {
+  "sa": 1.1,
+  "sd": 3.1,
+  "f": "a",
+  "ok": 0.58
+ },
+ "La bachata|Manuel Turizo": {
+  "sd": 1,
+  "f": "d",
+  "ok": 1
+ },
+ "Formentera|Aitana & Nicki Nicole": {
+  "sa": 4.3,
+  "f": "a",
+  "ok": 1
+ },
+ "Las 12|Ana Mena & Belinda": {
+  "sd": 7.1,
+  "f": "d",
+  "ok": 2.59
+ },
+ "Te felicito|Shakira & Rauw Alejandro": {
+  "f": "d",
+  "ok": 2.44
+ },
+ "Si no estás|Íñigo Quintero": {
+  "sa": 13.3,
+  "sd": 12.5,
+  "f": "a",
+  "ok": 2.5
+ },
+ "Shakira (BZRP Session 53)|Bizarrap & Shakira": {
+  "f": "d",
+  "ok": 0.73
+ },
+ "TQG|KAROL G & Shakira": {
+  "sd": 3.2,
+  "f": "d",
+  "ok": 0
+ },
+ "LALA|Myke Towers": {
+  "sa": 2.3,
+  "sd": 2.1,
+  "f": "d",
+  "ok": 0
+ },
+ "Columbia|Quevedo": {
+  "f": "d",
+  "ok": 1
+ },
+ "Ella baila sola|Eslabon Armado & Peso Pluma": {
+  "sd": 4.3,
+  "f": "d",
+  "ok": 0
+ },
+ "Los ángeles|Aitana": {
+  "sd": 4.5,
+  "f": "d",
+  "ok": 2.33
+ },
+ "LAS BABYS|Aitana": {
+  "sd": 8.8,
+  "f": "d",
+  "ok": 2.45
+ },
+ "El tonto|Lola Indigo & Quevedo": {
+  "sd": 1.7,
+  "f": "a",
+  "ok": 2.58
+ },
+ "Madrid City|Ana Mena": {
+  "f": "d",
+  "ok": 1
+ },
+ "ZORRA|Nebulossa": {
+  "sd": 1.2,
+  "f": "d",
+  "ok": 2.73
+ },
+ "LUNA|Feid & ATL Jacob": {
+  "sd": 5.2,
+  "f": "d",
+  "ok": 1
+ },
+ "Si antes te hubiera conocido|KAROL G": {
+  "sd": 9.1,
+  "f": "d",
+  "ok": 2.9
+ },
+ "GRAN VÍA|Quevedo & Aitana": {
+  "f": "d",
+  "ok": 2.7
+ },
+ "LA REINA|Lola Indigo": {
+  "sd": 1,
+  "f": "d",
+  "ok": 2.05
+ },
+ "ESA DIVA|Melody": {
+  "f": "d",
+  "ok": 1
+ },
+ "DtMF|Bad Bunny": {
+  "f": "d",
+  "ok": 0
+ },
+ "BAILE INoLVIDABLE|Bad Bunny": {
+  "f": "d",
+  "ok": 0
+ },
+ "NUEVAYoL|Bad Bunny": {
+  "f": "a",
+  "ok": 2
+ },
+ "La Plena (W Sound 05)|W Sound, Beéle & Ovy On The Drums": {
+  "f": "d",
+  "ok": 2.7
+ },
+ "SUPERESTRELLA|Aitana": {
+  "sd": 3.3,
+  "f": "d",
+  "ok": 2.6
+ },
+ "6 de febrero|Aitana": {
+  "f": "d",
+  "ok": 2.75
+ },
+ "Me has invitado a bailar|Dani Fernández": {
+  "sa": 13.1,
+  "f": "a",
+  "ok": 1
+ },
+ "La Perla|ROSALÍA & Yahritza y su Esencia": {
+  "f": "d",
+  "ok": 0.82
+ },
+ "Berghain|ROSALÍA, Björk & Yves Tumor": {
+  "f": "d",
+  "ok": 0.06
+ },
+ "Dardos|Romeo Santos & Prince Royce": {
+  "sa": 12.3,
+  "sd": 11.5,
+  "f": "a",
+  "ok": 0.92
+ },
+ "LA GRACIOSA|Quevedo & Elvis Crespo": {
+  "f": "d",
+  "ok": 3
+ },
+ "AL GOLPITO|Quevedo & Nueva Línea": {
+  "f": "a",
+  "ok": 2
+ },
+ "KOKO|Omar Courtz": {
+  "f": "d",
+  "ok": 0.13
+ },
+ "BbY WOW|KAROL G, Judeline & rusowsky": {
+  "sd": 3.6,
+  "f": "d",
+  "ok": 0.72
+ },
+ "pa ti toa <3|Ana Mena & Lola Indigo": {
+  "f": "d",
+  "ok": 1
+ },
+ "RETRICA|Lucho RK": {
+  "sd": 2.7,
+  "f": "d",
+  "ok": 3
+ },
+ "Dai Dai|Shakira": {
+  "sd": 9.8,
+  "f": "d",
+  "ok": 0.33
+ },
+ "Dynamite|BTS": {
+  "sd": 2.6,
+  "f": "d",
+  "ok": 2.3
+ },
+ "Levitating|Dua Lipa": {
+  "sd": 2.1,
+  "f": "d",
+  "ok": 2.28
+ },
+ "Save Your Tears|The Weeknd": {
+  "sa": 5.6,
+  "sd": 9.2,
+  "f": "d",
+  "ok": 0.27
+ },
+ "Heat Waves|Glass Animals": {
+  "f": "d",
+  "ok": 3
+ },
+ "Watermelon Sugar|Harry Styles": {
+  "f": "d",
+  "ok": 2.24
+ },
+ "Head & Heart|Joel Corry & MNEK": {
+  "sa": 15.4,
+  "sd": 1.9,
+  "f": "a",
+  "ok": 1
+ },
+ "good 4 u|Olivia Rodrigo": {
+  "f": "a",
+  "ok": 0.83
+ },
+ "drivers license|Olivia Rodrigo": {
+  "sd": 5.6,
+  "f": "d",
+  "ok": 1
+ },
+ "ZITTI E BUONI|Måneskin": {
+  "f": "d",
+  "ok": 0.36
+ },
+ "I WANNA BE YOUR SLAVE|Måneskin": {
+  "sd": 12.1,
+  "f": "d",
+  "ok": 0.5
+ },
+ "Cold Heart (PNAU Remix)|Elton John & Dua Lipa": {
+  "f": "d",
+  "ok": 1
+ },
+ "Bad Habits|Ed Sheeran": {
+  "sd": 13.1,
+  "f": "d",
+  "ok": 2.8
+ },
+ "Shivers|Ed Sheeran": {
+  "sd": 3.3,
+  "f": "d",
+  "ok": 2.92
+ },
+ "As It Was|Harry Styles": {
+  "f": "d",
+  "ok": 3
+ },
+ "Anti-Hero|Taylor Swift": {
+  "f": "d",
+  "ok": 2.32
+ },
+ "Unholy|Sam Smith & Kim Petras": {
+  "sd": 2.4,
+  "f": "d",
+  "ok": 2.64
+ },
+ "Calm Down|Rema & Selena Gomez": {
+  "f": "a",
+  "ok": 3
+ },
+ "I'm Good (Blue)|David Guetta & Bebe Rexha": {
+  "sd": 6.5,
+  "f": "d",
+  "ok": 2.15
+ },
+ "End of Beginning|Djo": {
+  "f": "d",
+  "ok": 2.43
+ },
+ "Flowers|Miley Cyrus": {
+  "sa": 8.2,
+  "sd": 7.4,
+  "f": "a",
+  "ok": 1
+ },
+ "Houdini|Dua Lipa": {
+  "sd": 1.8,
+  "f": "d",
+  "ok": 2.93
+ },
+ "Lose Control|Teddy Swims": {
+  "sd": 10.5,
+  "f": "d",
+  "ok": 3
+ },
+ "Beautiful Things|Benson Boone": {
+  "sd": 10.3,
+  "f": "a",
+  "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/69/fb/9169fb6a-7fca-d96a-c70e-369860b53e39/mzaf_6930387864864927883.plus.aac.p.m4a",
+  "i": 1732345821,
+  "sa": 1,
+  "ok": 2
+ },
+ "Espresso|Sabrina Carpenter": {
+  "sd": 8.8,
+  "f": "d",
+  "ok": 2.74
+ },
+ "BIRDS OF A FEATHER|Billie Eilish": {
+  "sd": 5.8,
+  "f": "d",
+  "ok": 1
+ },
+ "Good Luck, Babe!|Chappell Roan": {
+  "sd": 4.3,
+  "f": "d",
+  "ok": 3
+ },
+ "TEXAS HOLD 'EM|Beyoncé": {
+  "sd": 9.8,
+  "f": "d",
+  "ok": 0.12
+ },
+ "Not Like Us|Kendrick Lamar": {
+  "sd": 10.1,
+  "f": "d",
+  "ok": 2.19
+ },
+ "Die With A Smile|Lady Gaga & Bruno Mars": {
+  "sd": 14.1,
+  "f": "d",
+  "ok": 2.83
+ },
+ "APT.|ROSÉ & Bruno Mars": {
+  "sd": 1,
+  "f": "d",
+  "ok": 0.8
+ },
+ "Messy|Lola Young": {
+  "sd": 9.7,
+  "f": "d",
+  "ok": 2.5
+ },
+ "Abracadabra|Lady Gaga": {
+  "sd": 8.1,
+  "f": "d",
+  "ok": 2.83
+ },
+ "Ordinary|Alex Warren": {
+  "sd": 2.2,
+  "f": "d",
+  "ok": 2.64
+ },
+ "Golden|HUNTR/X": {
+  "sd": 12.7,
+  "f": "d",
+  "ok": 3
+ },
+ "The Fate of Ophelia|Taylor Swift": {
+  "sd": 10.5,
+  "f": "d",
+  "ok": 0.8
+ },
+ "Opalite|Taylor Swift": {
+  "sd": 5.2,
+  "f": "d",
+  "ok": 2.87
+ },
+ "Man I Need|Olivia Dean": {
+  "sd": 10,
+  "f": "d",
+  "ok": 2.54
+ },
+ "So Easy (To Fall in Love)|Olivia Dean": {
+  "f": "d",
+  "ok": 2.38
+ },
+ "Dracula|Tame Impala": {
+  "sa": 2.9,
+  "sd": 1.2,
+  "f": "a",
+  "ok": 0.17
+ },
+ "I Just Might|Bruno Mars": {
+  "sd": 10.2,
+  "f": "d",
+  "ok": 3
+ },
+ "drop dead|Olivia Rodrigo": {
+  "f": "d",
+  "ok": 2.91
+ }
+}
