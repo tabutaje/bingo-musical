@@ -179,18 +179,17 @@ dialog h2 { margin-bottom: 18px; padding-top: 6px; }
 
 #impresion { display: none; }
 @media print {
-  @page { size: A4 portrait; margin: 10mm; }
+  @page { size: A5 landscape; margin: 8mm; } /* cuartilla: un cartón por hoja */
   body { background: #fff; }
   body > *:not(#impresion) { display: none !important; }
   #impresion { display: block; }
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  .hoja { height: 136mm; break-inside: avoid; display: flex; flex-direction: column; gap: 3mm; }
-  .hoja:nth-child(even) { break-after: page; border-top: 1px dashed #999; padding-top: 5mm; }
+  .hoja { height: 131mm; padding: 0 .5mm; break-inside: avoid; break-after: page; display: flex; flex-direction: column; gap: 3mm; }
   .hoja:last-child { break-after: auto; }
   .hoja header { display: flex; justify-content: space-between; align-items: baseline; font: 600 11pt var(--texto); }
   .hoja header b { font: 400 17pt var(--rotulo); }
-  .carton { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(3, 1fr); grid-auto-flow: row; gap: 2.6mm 1.4mm; margin-bottom: 5mm; flex: 1; }
+  .carton { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(3, 1fr); grid-auto-flow: row; gap: 2.6mm 1.4mm; flex: 1; }
   .rotulos { display: none; }
   .tira { min-height: 0; border-width: 1px; }
-  .tira .t { font-size: 12.5pt; } .tira .a { font-size: 9.5pt; } .tira .y { font-size: 10pt; }
+  .tira .t { font-size: 14pt; } .tira .a { font-size: 10.5pt; } .tira .y { font-size: 11pt; }
 }
