@@ -288,7 +288,9 @@ $('b-copiar').onclick = async () => {
 };
 $('b-imprimir').onclick = () => {
   const n = Math.max(1, Math.min(200, Math.floor(+$('i-cuantos').value) || 10)), p = B.descifra(P.codigo); $('i-cuantos').value = n;
-  $('impresion').innerHTML = Array.from({ length: n }, (_, k) => `<section class="hoja"><header><b>Bingo Musical</b><span>Partida ${bonito(P.codigo)}</span><b>Cartón ${k + 1}</b></header>${htmlCarton(B.carton(CAT, p, k + 1), 'papel')}</section>`).join('');
+  const hojas = Array.from({ length: n }, (_, k) => `<section class="hoja"><header><b>Bingo Musical</b><span>Partida ${bonito(P.codigo)}</span><b>Cartón ${k + 1}</b></header>${htmlCarton(B.carton(CAT, p, k + 1), 'papel')}</section>`);
+  let folios = ''; for (let k = 0; k < n; k += 4) folios += `<div class="pliego">${hojas.slice(k, k + 4).join('')}</div>`;
+  $('impresion').innerHTML = folios;
   (document.fonts?.ready ?? Promise.resolve()).then(() => print());
 };
 $('b-comprobar').onclick = () => { $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (fase === 'espera' || fase === 'sonando') pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };

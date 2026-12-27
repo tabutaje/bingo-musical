@@ -179,17 +179,20 @@ dialog h2 { margin-bottom: 18px; padding-top: 6px; }
 
 #impresion { display: none; }
 @media print {
-  @page { size: A5 landscape; margin: 8mm; } /* cuartilla: un cartón por hoja */
+  @page { size: A4 landscape; margin: 0; } /* 4 cartones A6 por folio; el margen va dentro de cada uno */
   body { background: #fff; }
   body > *:not(#impresion) { display: none !important; }
   #impresion { display: block; }
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  .hoja { height: 131mm; padding: 0 .5mm; break-inside: avoid; break-after: page; display: flex; flex-direction: column; gap: 3mm; }
-  .hoja:last-child { break-after: auto; }
-  .hoja header { display: flex; justify-content: space-between; align-items: baseline; font: 600 11pt var(--texto); }
-  .hoja header b { font: 400 17pt var(--rotulo); }
-  .carton { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(3, 1fr); grid-auto-flow: row; gap: 2.6mm 1.4mm; flex: 1; }
+  .pliego { width: 297mm; height: 209.5mm; display: grid; grid-template-columns: 148.5mm 148.5mm; grid-template-rows: 104.75mm 104.75mm; break-after: page; overflow: hidden; }
+  .pliego:last-child { break-after: auto; }
+  .hoja { padding: 6mm; display: flex; flex-direction: column; gap: 1.5mm; }
+  .hoja:nth-child(odd) { border-right: 1px dashed #999; }
+  .hoja:nth-child(-n+2) { border-bottom: 1px dashed #999; }
+  .hoja header { display: flex; justify-content: space-between; align-items: baseline; font: 600 8pt var(--texto); }
+  .hoja header b { font: 400 12pt var(--rotulo); }
+  .carton { grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(3, 1fr); grid-auto-flow: row; gap: 1.8mm 1mm; flex: 1; }
   .rotulos { display: none; }
-  .tira { min-height: 0; border-width: 1px; }
-  .tira .t { font-size: 14pt; } .tira .a { font-size: 10.5pt; } .tira .y { font-size: 11pt; }
+  .tira { min-height: 0; border-width: 1px; border-radius: 4px; }
+  .tira .t { font-size: 10.5pt; padding: 2px 3px; } .tira .a { font-size: 8pt; padding: 1.5px 2px; } .tira .y { font-size: 8.5pt; padding: 1px; }
 }
