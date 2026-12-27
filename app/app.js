@@ -1,7 +1,7 @@
 'use strict';
 {
 const $ = id => document.getElementById(id);
-const B = window.Bingo, CAT = window.CATALOGO, VERSION = window.VERSION;
+const B = window.Bingo, CAT = window.CATALOGO, VERSION = window.VERSION, EDICION = window.EDICION ?? 0;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const guarda = (k, v) => { try { localStorage.setItem('bm.' + k, JSON.stringify(v)); } catch { /* sin almacenamiento */ } };
 const lee = (k, def) => { try { return JSON.parse(localStorage.getItem('bm.' + k)) ?? def; } catch { return def; } };
@@ -43,12 +43,22 @@ $('o-decadas').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   O.decadas ^= 1 << b.dataset.i; guarda('ajustes', O); pintaDecadas(); $('o-decadas').children[b.dataset.i].focus(); resumen();
 };
+let modo = 'jugar';      // jugar | imprimir
+let impresos = null;     // partida de unos cartones ya impresos, si se ha escrito su código
+const descripcion = p => {
+  const d = B.DECADAS.filter((_, i) => p.decadas >> i & 1);
+  return `${B.bombo(CAT, p).length} canciones ${['', 'en español ', 'internacionales '][p.idioma]}de ${d.length === 7 ? 'todas las décadas' : d.map(x => nombreDecada(x).replace('Los', 'los')).join(', ').replace(/, ([^,]*)$/, ' y $1')}`;
+};
 function resumen() {
-  const hay = B.candidatas(CAT, O.decadas, O.idioma).length, n = Math.min(hay, B.TAMANOS[O.tamano]), vale = hay >= B.MINIMO;
+  const q = impresos || { ...O, edicion: EDICION };
+  const hay = B.candidatas(CAT, q.decadas, q.idioma, q.edicion).length, n = Math.min(hay, B.TAMANOS[q.tamano]), vale = hay >= B.MINIMO;
   const seg = O.segundos + (O.ritmo || 10) + 2, min = Math.round(B.estimadas(n) * seg / 60);
   $('b-crear').disabled = !vale;
   $('t-tamano').textContent = `Con 10 cartones, el bingo suele llegar tras unas ${B.estimadas(n)} canciones.`;
-  $('t-resumen').textContent = vale
+  $('b-crear').textContent = modo === 'imprimir' ? 'Imprimir' : impresos ? 'Empezar con estos cartones' : 'Crear partida';
+  $('t-resumen').textContent = vale && modo === 'imprimir' ? `Cada cartón lleva 15 de ${n} canciones, elegidas al azar entre ${hay}.`
+    : impresos ? `Partida ${bonito(impresos.codigo)}: ${descripcion(impresos)}. Unos ${min} minutos de juego.`
+    : vale
     ? `${n} canciones al azar de ${hay} posibles. Unos ${min} minutos de juego.`
     : `Solo hay ${hay} canciones con estos filtros y hacen falta ${B.MINIMO}. Añade otra década o cambia el idioma.`;
   $('t-fuente').textContent = O.fuente === 'auto'
@@ -126,12 +136,39 @@ function abrePartida(p) {
   $('t-codigo').textContent = bonito(P.codigo);
   ver('partida'); pinta(); if (P.orden[P.pos + 1] !== undefined && O.fuente === 'auto') prepara(P.orden[P.pos + 1]);
 }
-$('b-presentar').onclick = () => { pintaDecadas(); resumen(); ver('preparar'); };
+function preparar(m) {
+  modo = m; impresos = null; $('i-impresos').value = ''; $('t-impresos').textContent = '';
+  const u = lee('impresa'), hay = u && B.descifra(u.codigo)?.edicion <= EDICION;
+  $('b-ultimos').hidden = $('b-mas').hidden = !hay;
+  if (hay) { $('b-ultimos').textContent = `Usar los últimos (${bonito(u.codigo)})`; $('b-mas').textContent = `Añadir más a los de ${bonito(u.codigo)}`; }
+  $('v-preparar').dataset.modo = m; delete $('v-preparar').dataset.impresos;
+  $('t-preparar').textContent = m === 'jugar' ? 'Prepara la partida' : 'Imprime cartones';
+  pintaDecadas(); resumen(); ver('preparar');
+}
+$('b-presentar').onclick = () => preparar('jugar');
+$('b-solo-imprimir').onclick = () => preparar('imprimir');
+$('i-impresos').oninput = () => {
+  const v = $('i-impresos').value.replace(/[^0-9a-z]/gi, ''), p = v.length === 7 ? B.descifra(v) : null;
+  impresos = p && p.edicion <= EDICION && B.bombo(CAT, p).length >= 15 ? p : null;
+  $('t-impresos').textContent = impresos ? 'Código correcto. Las canciones serán las de esos cartones.'
+    : v.length < 7 ? '' : p?.edicion > EDICION ? 'Esos cartones usan una lista de canciones más nueva. Recarga la página y vuelve a escribirlo.'
+    : 'Ese código no existe. Está en la parte de arriba de cada cartón, junto a «Partida».';
+  $('v-preparar').toggleAttribute('data-impresos', !!impresos); resumen();
+};
+$('b-ultimos').onclick = () => { $('i-impresos').value = bonito(lee('impresa').codigo); $('i-impresos').oninput(); };
+const codigoNuevo = () => B.codifica({ semilla: Math.floor(B.azarReal() * 2 ** 20), decadas: O.decadas, idioma: O.idioma, tamano: O.tamano, edicion: EDICION });
+function imprimeSolo(codigo, desde) {
+  const n = imprime(codigo, desde, $('i-cuantos-solo'));
+  preparar('imprimir');
+  $('t-resumen').textContent = `Listo: cartones ${desde} a ${desde + n - 1} con el código ${bonito(codigo)}. Para jugar con ellos, pulsa «Presentar una partida» y escríbelo.`;
+}
+$('b-mas').onclick = () => { const u = lee('impresa'); imprimeSolo(u.codigo, u.n + 1); };
 $('b-crear').onclick = async () => {
-  if (anterior()?.pos >= 0 && !await confirmar('Hay una partida empezada. Si creas otra, se pierde y sus cartones dejan de valer.', 'Crear otra')) return;
-  const codigo = B.codifica({ semilla: Math.floor(B.azarReal() * 2 ** 20), decadas: O.decadas, idioma: O.idioma, tamano: O.tamano });
+  if (modo === 'imprimir') return imprimeSolo(codigoNuevo(), 1);
+  if (anterior()?.pos >= 0 && !await confirmar('Hay una partida empezada. Si empiezas otra, se pierde lo que lleva jugado.', 'Empezar otra')) return;
+  const codigo = impresos?.codigo ?? codigoNuevo(), repartidos = !!impresos;
   abrePartida({ codigo, orden: B.baraja(B.bombo(CAT, B.descifra(codigo))), pos: -1, visto: false, cat: VERSION });
-  abreCartones();
+  if (!repartidos) abreCartones();
 };
 $('b-reanudar').onclick = () => abrePartida(anterior());
 $('b-salir').onclick = async () => { pausa(); if (P.pos < 0 || await confirmar('La partida queda guardada: podrás seguirla desde la portada.', 'Salir')) { calla(); ver('inicio'); } };
@@ -277,7 +314,7 @@ async function abreCartones() {
   $('d-cartones').showModal();
   const b = await base(); $('b-copiar').hidden = !b; $('b-copiar').textContent = navigator.share ? 'Enviar enlace' : 'Copiar enlace';
   if (!b) { $('qr').innerHTML = ''; $('t-qr').textContent = 'Para repartir cartones por QR, abre el juego con «Iniciar Bingo» y conéctate a la wifi.'; return; }
-  enlace = `${b}#j=${P.codigo}&v=${VERSION}`;
+  enlace = `${b}#j=${P.codigo}`;
   const q = qrcode(0, 'M'); q.addData(enlace); q.make(); $('qr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 24, scalable: true });
   $('t-qr').textContent = `Escanead el código con la cámara${local ? ', conectados a esta misma wifi' : ''}. Cada móvil recibe un cartón distinto. También vale entrar en ${b} y escribir ${bonito(P.codigo)}.`;
 }
@@ -286,13 +323,17 @@ $('b-copiar').onclick = async () => {
   if (navigator.share) return navigator.share({ title: 'Bingo Musical', text: 'Tu cartón para el Bingo Musical', url: enlace }).catch(() => {});
   try { await navigator.clipboard.writeText(enlace); $('b-copiar').textContent = 'Enlace copiado'; } catch { $('t-qr').textContent = enlace; }
 };
-$('b-imprimir').onclick = () => {
-  const n = Math.max(1, Math.min(200, Math.floor(+$('i-cuantos').value) || 10)), p = B.descifra(P.codigo); $('i-cuantos').value = n;
-  const hojas = Array.from({ length: n }, (_, k) => `<section class="hoja"><header><b>Bingo Musical</b><span>Partida ${bonito(P.codigo)}</span><b>Cartón ${k + 1}</b></header>${htmlCarton(B.carton(CAT, p, k + 1), 'papel')}</section>`);
+// Imprime n cartones de una partida a partir del número dado y recuerda hasta cuál se ha llegado.
+function imprime(codigo, desde, campo) {
+  const n = Math.max(1, Math.min(200, Math.floor(+campo.value) || 10)), p = B.descifra(codigo), u = lee('impresa'); campo.value = n;
+  guarda('impresa', { codigo, n: Math.max(desde + n - 1, u?.codigo === codigo ? u.n : 0) });
+  const hojas = Array.from({ length: n }, (_, k) => `<section class="hoja"><header><b>Bingo Musical</b><span>Partida ${bonito(codigo)}</span><b>Cartón ${desde + k}</b></header>${htmlCarton(B.carton(CAT, p, desde + k), 'papel')}</section>`);
   let folios = ''; for (let k = 0; k < n; k += 4) folios += `<div class="pliego">${hojas.slice(k, k + 4).join('')}</div>`;
   $('impresion').innerHTML = folios;
   (document.fonts?.ready ?? Promise.resolve()).then(() => print());
-};
+  return n;
+}
+$('b-imprimir').onclick = () => imprime(P.codigo, 1, $('i-cuantos'));
 $('b-comprobar').onclick = () => { $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (fase === 'espera' || fase === 'sonando') pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
 $('f-comprobar').onsubmit = e => {
   e.preventDefault(); const n = Math.floor(+$('i-num').value); if (!(n > 0)) return;
@@ -313,7 +354,7 @@ async function repartir(codigo) {
 function juega(p, num) {
   J = { p, num, lineas: B.carton(CAT, p, num), marcas: new Set(lee(`c.${p.codigo}.${num}`, [])) };
   guarda('mio', { codigo: p.codigo, num });
-  history.replaceState(null, '', `#j=${p.codigo}&v=${VERSION}`); // sin el número: reenviar el enlace da otro cartón
+  history.replaceState(null, '', `#j=${p.codigo}`); // sin el número: reenviar el enlace da otro cartón
   $('c-num').textContent = num; $('c-codigo').textContent = bonito(p.codigo);
   ver('carton'); pintaCarton(); despierto();
 }
@@ -339,21 +380,22 @@ async function unirse(codigo) {
   const m = lee('mio');
   juega(p, m?.codigo === p.codigo ? m.num : await repartir(p.codigo));
 }
-$('f-unirse').onsubmit = e => { e.preventDefault(); $('e-codigo').textContent = ''; unirse($('i-codigo').value); };
+$('f-unirse').onsubmit = e => { e.preventDefault(); $('e-codigo').textContent = ''; entra($('i-codigo').value); };
 
-// Si el presentador usa otra lista de canciones, los cartones no coincidirían: se descarga la nueva.
-async function alDia(v) {
-  if (!v || v === VERSION) return true;
-  let visto; try { visto = sessionStorage.getItem('bm.v'); sessionStorage.setItem('bm.v', v); } catch { visto = v; }
-  if (visto !== v) {
+// Un código de una lista de canciones más nueva que la que tiene este móvil: se descarga y se recarga.
+async function entra(codigo) {
+  const p = B.descifra(codigo);
+  if (!p || p.edicion <= EDICION) return unirse(codigo);
+  let visto; try { visto = sessionStorage.getItem('bm.ed'); sessionStorage.setItem('bm.ed', p.codigo); } catch { visto = p.codigo; }
+  if (visto !== p.codigo) {
     await Promise.all(['./', 'catalogo.js', 'nucleo.js', 'app.js', 'estilo.css'].map(f => fetch(f, { cache: 'reload' }))).catch(() => {});
-    location.reload(); return false;
+    history.replaceState(null, '', '#j=' + p.codigo); return location.reload();
   }
-  ver('inicio'); $('e-codigo').textContent = 'Esta partida se creó con otra lista de canciones. Pide un enlace nuevo a quien presenta.'; return false;
+  ver('inicio'); $('e-codigo').textContent = 'Ese código no existe, o la lista de canciones de este móvil es antigua. Espera unos minutos y vuelve a intentarlo.';
 }
-async function arranca() {
-  const h = new URLSearchParams(location.hash.slice(1));
-  if (!h.get('j')) ver('inicio'); else if (await alDia(h.get('v'))) unirse(h.get('j'));
+function arranca() {
+  const j = new URLSearchParams(location.hash.slice(1)).get('j');
+  if (j) entra(j); else ver('inicio');
 }
 addEventListener('hashchange', arranca);
 arranca();

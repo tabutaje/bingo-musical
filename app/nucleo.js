@@ -9,9 +9,11 @@
 
   const decada = y => Math.floor(y / 10) * 10;
 
-  // Código = semilla (20 bits) + décadas (7) + idioma (2) + tamaño (2)
-  function codifica({ semilla, decadas, idioma, tamano }) {
-    let n = semilla * 2048 + decadas * 16 + idioma * 4 + tamano, s = '';
+  // Código = edición de la lista (4 bits) + semilla (20) + décadas (7) + idioma (2) + tamaño (2).
+  // Cada canción lleva la edición en que se añadió (n): un código antiguo ignora las posteriores
+  // y así los cartones impresos siguen valiendo cuando la lista crece.
+  function codifica({ semilla, decadas, idioma, tamano, edicion = 0 }) {
+    let n = edicion * 2 ** 31 + semilla * 2048 + decadas * 16 + idioma * 4 + tamano, s = '';
     for (let i = 0; i < 7; i++) { s = ABC[n % 32] + s; n = Math.floor(n / 32); }
     return s;
   }
@@ -20,8 +22,8 @@
     if (s.length !== 7) return null;
     let n = 0;
     for (const c of s) { const v = ABC.indexOf(c); if (v < 0) return null; n = n * 32 + v; }
-    const p = { codigo: s, tamano: n % 4, idioma: Math.floor(n / 4) % 4, decadas: Math.floor(n / 16) % 128, semilla: Math.floor(n / 2048) };
-    return p.tamano < 3 && p.idioma < 3 && p.decadas && p.semilla < 2 ** 20 ? p : null;
+    const p = { codigo: s, tamano: n % 4, idioma: Math.floor(n / 4) % 4, decadas: Math.floor(n / 16) % 128, semilla: Math.floor(n / 2048) % 2 ** 20, edicion: Math.floor(n / 2 ** 31) };
+    return p.tamano < 3 && p.idioma < 3 && p.decadas ? p : null;
   }
 
   function azar(texto) {
@@ -42,10 +44,10 @@
     return a;
   }
 
-  function candidatas(cat, decadas, idioma) {
+  function candidatas(cat, decadas, idioma, edicion = Infinity) {
     const out = [];
     cat.forEach((c, i) => {
-      if ((decadas >> DECADAS.indexOf(decada(c.y))) & 1 && (idioma === 0 || c.l === IDIOMAS[idioma])) out.push(i);
+      if ((decadas >> DECADAS.indexOf(decada(c.y))) & 1 && (idioma === 0 || c.l === IDIOMAS[idioma]) && (c.n || 0) <= edicion) out.push(i);
     });
     return out;
   }
@@ -53,7 +55,7 @@
   // Canciones de la partida: repartidas por igual entre las décadas elegidas.
   function bombo(cat, p) {
     const r = azar('bombo' + p.codigo), pilas = {};
-    for (const i of baraja(candidatas(cat, p.decadas, p.idioma), r)) (pilas[decada(cat[i].y)] ??= []).push(i);
+    for (const i of baraja(candidatas(cat, p.decadas, p.idioma, p.edicion), r)) (pilas[decada(cat[i].y)] ??= []).push(i);
     const grupos = Object.values(pilas), out = [], tope = TAMANOS[p.tamano];
     while (out.length < tope && grupos.some(x => x.length))
       for (const x of baraja(grupos, r)) if (x.length && out.length < tope) out.push(x.pop());

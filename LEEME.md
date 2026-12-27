@@ -9,6 +9,8 @@
 3. Reparte los cartones con el código QR, enviando el enlace o en papel con **Imprimir** (cuatro cartones por folio A4, para cortar). Los jugadores solo necesitan internet.
 4. Pulsa **Empezar**. Cuando alguien cante línea o bingo, pulsa **Comprobar cartón** y escribe su número.
 
+**Cartones por adelantado:** en la portada, **Imprimir cartones** los prepara sin empezar partida. El día del juego, pulsa **Presentar una partida** y escribe el código que llevan impreso.
+
 Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas.
 
 **Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
@@ -35,4 +37,4 @@ Busca solo lo nuevo. Para que llegue a la web, súbelo:
     git commit -m "Nuevas canciones"
     git push
 
-La web se actualiza sola en un par de minutos. Hazlo entre partidas: al cambiar la lista cambian los cartones de las partidas ya creadas.
+La web se actualiza sola en un par de minutos. Hazlo entre partidas: la que esté a medias no se podrá seguir. Los cartones ya impresos siguen valiendo si solo **añades** canciones; si quitas o corriges alguna que ya estaba, dejan de valer.

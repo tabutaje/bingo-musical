@@ -139,11 +139,19 @@ const letras = c => (async () => {
 
 function montar() {
   const dz = lee('deezer'), ap = lee('apple'), le = lee('letras'), fr = lee('fragmentos');
+  const ed = lee('ediciones'), nuevas = canciones.filter(c => !(c.k in ed) && (dz[c.k] || ap[c.k]));
+  const edicion = Object.keys(ed).length ? Math.max(...Object.values(ed)) + (nuevas.length ? 1 : 0) : 0;
+  if (edicion > 15) throw Error('Se han agotado las 16 ediciones de la lista: hay que ampliar el código de partida.');
+  for (const c of nuevas) ed[c.k] = edicion;
+  const quitadas = Object.keys(ed).filter(k => !canciones.some(c => c.k === k));
+  if (quitadas.length) console.log('AVISO: faltan canciones que ya estaban; los cartones impresos dejarán de valer:', quitadas.join(', '));
+  guarda('ediciones', ed);
   const out = [];
   for (const c of canciones) {
     const D = dz[c.k], A = ap[c.k], E = le[c.k], F = fr[c.k] || {};
     if (!D && !A) continue;
     const o = { t: c.t, a: c.ar, y: c.a, l: c.id };
+    if (ed[c.k]) o.n = ed[c.k];              // edición de la lista en que se añadió
     if (D) o.d = D.id;
     if (A) { o.i = F.i || A.id; o.u = (F.u || A.u).replace('https://audio-ssl.itunes.apple.com/itunes-assets/', ''); }
     if (E) o.e = Math.round(E.e);
@@ -155,7 +163,7 @@ function montar() {
   // Cambia solo si cambian las canciones o su orden, que es lo que altera los cartones.
   const version = createHash('sha1').update(JSON.stringify(out.map(o => [o.t, o.a, o.y, o.l]))).digest('hex').slice(0, 6);
   writeFileSync(join(AQUI, '..', 'app', 'catalogo.js'),
-    `// Generado por herramientas/actualizar.mjs: no editar a mano.\nwindow.VERSION = '${version}';\n` + 'window.CATALOGO = [\n' + out.map(o => JSON.stringify(o)).join(',\n') + '\n];\n');
+    `// Generado por herramientas/actualizar.mjs: no editar a mano.\nwindow.VERSION = '${version}';\nwindow.EDICION = ${edicion};\n` + 'window.CATALOGO = [\n' + out.map(o => JSON.stringify(o)).join(',\n') + '\n];\n');
   console.log(`catalogo.js: ${out.length} canciones`);
 }
 

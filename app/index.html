@@ -25,6 +25,7 @@
     <h1>Bingo Musical</h1>
     <p>En lugar de números, suenan canciones desde los 60 hasta hoy. Un aparato conectado al altavoz y un cartón para cada jugador.</p>
     <button id="b-presentar" class="boton oro grande">Presentar una partida</button>
+    <button id="b-solo-imprimir" class="boton claro grande">Imprimir cartones</button>
     <button id="b-reanudar" class="boton claro grande" hidden>Seguir la partida anterior</button>
     <form id="f-unirse">
       <label for="i-codigo">¿Te han dado un código? Coge tu cartón</label>
@@ -36,16 +37,22 @@
 
 <!-- Preparar partida -->
 <main id="v-preparar" class="vista panel" hidden>
-  <header class="cab"><button class="volver" data-ir="inicio">Volver</button><h1>Prepara la partida</h1></header>
+  <header class="cab"><button class="volver" data-ir="inicio">Volver</button><h1 id="t-preparar">Prepara la partida</h1></header>
   <div class="ajustes">
-    <fieldset><legend>Décadas</legend><div id="o-decadas" class="chips"></div></fieldset>
-    <fieldset><legend>Canciones</legend><div id="o-idioma" class="segmento"></div></fieldset>
-    <fieldset><legend>Duración</legend><div id="o-tamano" class="segmento"></div><p id="t-tamano" class="nota"></p></fieldset>
-    <fieldset><legend>Fragmento de cada canción</legend><div id="o-segundos" class="segmento"></div></fieldset>
-    <fieldset><legend>Siguiente canción</legend><div id="o-ritmo" class="segmento"></div></fieldset>
-    <fieldset><legend>Título en pantalla</legend><div id="o-revelar" class="segmento"></div></fieldset>
-    <fieldset><legend>Música</legend><div id="o-fuente" class="segmento"></div><p id="t-fuente" class="nota"></p></fieldset>
-    <fieldset><legend>Altavoz</legend><button id="b-altavoz" class="boton claro">Probar sonido</button><p class="nota">Empareja este aparato con el altavoz en los ajustes de Bluetooth y pulsa. Si oyes la melodía por el altavoz, está listo.</p></fieldset>
+    <fieldset class="ancho solo-jugar"><legend>¿Ya tienes cartones impresos?</legend>
+      <div class="fila impresos"><input id="i-impresos" aria-label="Código de los cartones impresos" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="Escribe su código"><button id="b-ultimos" class="boton claro" type="button" hidden></button></div>
+      <p id="t-impresos" class="nota" role="status"></p></fieldset>
+    <fieldset class="ancho solo-imprimir"><legend>¿Cuántos cartones?</legend>
+      <div class="fila impresos"><input id="i-cuantos-solo" aria-label="Número de cartones" type="number" min="1" max="200" value="10" inputmode="numeric"><button id="b-mas" class="boton claro" type="button" hidden></button></div>
+      <p class="nota">Salen cuatro por folio A4, para cortar por la línea de puntos. Llevan impreso un código: escríbelo al presentar la partida, el día que queráis jugar.</p></fieldset>
+    <fieldset class="ancho solo-nueva"><legend>Décadas</legend><div id="o-decadas" class="chips"></div></fieldset>
+    <fieldset class="solo-nueva"><legend>Canciones</legend><div id="o-idioma" class="segmento"></div></fieldset>
+    <fieldset class="solo-nueva"><legend>Duración</legend><div id="o-tamano" class="segmento"></div><p id="t-tamano" class="nota"></p></fieldset>
+    <fieldset class="solo-jugar"><legend>Fragmento de cada canción</legend><div id="o-segundos" class="segmento"></div></fieldset>
+    <fieldset class="solo-jugar"><legend>Siguiente canción</legend><div id="o-ritmo" class="segmento"></div></fieldset>
+    <fieldset class="solo-jugar"><legend>Título en pantalla</legend><div id="o-revelar" class="segmento"></div></fieldset>
+    <fieldset class="solo-jugar"><legend>Música</legend><div id="o-fuente" class="segmento"></div><p id="t-fuente" class="nota"></p></fieldset>
+    <fieldset class="solo-jugar"><legend>Altavoz</legend><button id="b-altavoz" class="boton claro">Probar sonido</button><p class="nota">Empareja este aparato con el altavoz en los ajustes de Bluetooth y pulsa. Si oyes la melodía por el altavoz, está listo.</p></fieldset>
   </div>
   <footer class="pie"><p id="t-resumen"></p><button id="b-crear" class="boton grande">Crear partida</button></footer>
 </main>

@@ -63,7 +63,11 @@ input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); bor
 .cab h1 { font-size: 30px; }
 .panel { max-width: 1040px; margin: auto; display: grid; grid-template-rows: auto 1fr auto; gap: 18px; }
 .ajustes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 40px; align-content: start; }
-.ajustes fieldset:first-child { grid-column: 1 / -1; }
+.ajustes .ancho { grid-column: 1 / -1; }
+[data-modo=jugar] .solo-imprimir, [data-modo=imprimir] .solo-jugar, [data-impresos] .solo-nueva { display: none; }
+.impresos { max-width: 560px; flex-wrap: wrap; }
+.impresos input { flex: 1 1 190px; text-transform: uppercase; }
+.impresos input::placeholder { text-transform: none; font-weight: 500; color: #5b6478; }
 legend { font-weight: 700; font-size: 18px; padding: 0; margin-bottom: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips button { min-height: 52px; flex: 1 1 88px; border: 2px solid var(--tinta); border-radius: 10px; background: #fff0; font: 700 21px var(--tira); }
