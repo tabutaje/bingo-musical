@@ -36,7 +36,7 @@ input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); bor
 /* Disco */
 .disco { position: relative; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
   background: conic-gradient(from 20deg, #fff0 0 8%, #ffffff2e 12%, #fff0 17% 50%, #fff0 58%, #ffffff26 62%, #fff0 67%), repeating-radial-gradient(circle, #14151d 0 2px, #272935 3px 4px); }
-.etiqueta { width: 42%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, var(--agua) 0 0) center/14px 14px no-repeat var(--oro); display: grid; grid-template-rows: 1fr 1fr; justify-items: center; text-align: center; line-height: 1; box-shadow: 0 0 0 3px #14151d; }
+.etiqueta { width: 42%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle closest-side, var(--agua) 92%, #0000) center/14px 14px no-repeat var(--oro); display: grid; grid-template-rows: 1fr 1fr; justify-items: center; text-align: center; line-height: 1; box-shadow: 0 0 0 3px #14151d; }
 .etiqueta b { font: 400 clamp(24px, 4.4vmin, 46px)/1 var(--rotulo); align-self: end; padding-bottom: 12px; }
 .etiqueta span { padding-top: 14px; font: 600 14px/1 var(--tira); }
 .gira { animation: gira 3.2s linear infinite; }
@@ -46,9 +46,9 @@ input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); bor
 .portada { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 5vw; background: var(--cereza); color: #fff; overflow: hidden; }
 .portada-disco { width: min(62vw, 105vh); margin-left: -14vw; }
 .portada-disco .disco { animation: gira 14s linear infinite; }
-.portada .etiqueta { background-image: radial-gradient(circle, var(--cereza) 0 0); color: var(--tinta); }
-.portada .etiqueta b { font-size: clamp(34px, 7vw, 92px); }
-.portada .etiqueta span { font-size: clamp(15px, 2vw, 24px); }
+.portada .etiqueta { container-type: inline-size; background-image: radial-gradient(circle closest-side, var(--cereza) 92%, #0000); color: var(--tinta); }
+.portada .etiqueta b { font-size: 4vw; font-size: 15.5cqw; padding-bottom: 7cqw; }
+.portada .etiqueta span { font-size: 2.6vw; font-size: 11cqw; font-weight: 700; padding-top: 8cqw; }
 .portada-texto { max-width: 460px; display: grid; gap: 18px; justify-items: start; }
 .portada h1 { font-size: clamp(48px, 7vw, 92px); line-height: .92; }
 .portada p { font-size: 18px; }
@@ -90,7 +90,7 @@ legend { font-weight: 700; font-size: 18px; padding: 0; margin-bottom: 8px; }
 .aro { position: absolute; inset: 0; transform: rotate(-90deg); }
 .aro circle { fill: none; stroke: #0000003d; stroke-width: 5; }
 #aro { stroke: var(--oro); stroke-dasharray: 0 100; transition: stroke-dasharray .25s linear; }
-.partida .etiqueta { background-image: radial-gradient(circle, var(--cereza) 0 0); color: var(--tinta); }
+.partida .etiqueta { background-image: radial-gradient(circle closest-side, var(--cereza) 92%, #0000); color: var(--tinta); }
 .mando { display: grid; gap: 16px; }
 .cartel { min-height: 168px; display: grid; align-content: center; }
 .cartel .duda { font: 400 clamp(30px, 3.6vw, 50px)/1.05 var(--rotulo); }
