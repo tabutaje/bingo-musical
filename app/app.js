@@ -24,7 +24,7 @@ function confirmar(texto, si) {
 }
 
 /* ---------- Ajustes ---------- */
-const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 1, fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
 // Los ajustes guardados antes de que el título saliera siempre pasan al nuevo valor por defecto.
 if (O.v !== 2) { O.v = 2; O.revelar = 'ya'; }
 function segmento(id, clave, opciones, alCambiar) {
@@ -52,7 +52,7 @@ const descripcion = p => {
 function resumen() {
   const q = impresos || { ...O, edicion: EDICION };
   const hay = B.candidatas(CAT, q.decadas, q.idioma, q.edicion).length, n = Math.min(hay, B.TAMANOS[q.tamano]), vale = hay >= B.MINIMO;
-  const seg = O.segundos + (O.ritmo || 10) + 2, min = Math.round(B.estimadas(n) * seg / 60);
+  const seg = O.segundos + (O.ritmo || 10) + 2 + (conVoz() ? 7 : 0), min = Math.round(B.estimadas(n) * seg / 60);
   $('b-crear').disabled = !vale;
   const cuantas = B.DECADAS.filter((_, i) => q.decadas >> i & 1).length;
   $('t-decadas').textContent = cuantas > 4 ? 'Cada cartón lleva como mucho 3 canciones de la misma década.'
@@ -64,6 +64,9 @@ function resumen() {
     : vale
     ? `${n} canciones al azar de ${hay} posibles. Unos ${min} minutos de juego.`
     : `Solo hay ${hay} canciones con estos filtros y hacen falta ${B.MINIMO}. Añade otra década o cambia el idioma.`;
+  $('t-voz').textContent = !hayVoz ? 'Este navegador no puede leer en voz alta. Prueba con Chrome, Edge o Safari.'
+    : O.voz && O.revelar !== 'ya' ? 'No se anunciarán, para no desvelar la canción. Para oírlas, pon el título en pantalla «Desde el inicio».'
+    : O.voz ? 'Antes de sonar se dice el título, el artista y el año, como quien canta los números.' : '';
   $('t-fuente').textContent = O.fuente === 'auto'
     ? 'Fragmentos oficiales de Apple Music y Deezer. No necesitas cuenta, solo internet.'
     : 'La app elige la canción y te dice en qué minuto está el estribillo; tú la pones en Spotify, Apple Music, YouTube Music o Deezer.';
@@ -72,7 +75,8 @@ segmento('o-idioma', 'idioma', [[0, 'Todas'], [1, 'En español'], [2, 'Internaci
 segmento('o-tamano', 'tamano', [[0, 'Corta'], [1, 'Normal'], [2, 'Larga']], resumen);
 segmento('o-segundos', 'segundos', [[10, '10 s'], [15, '15 s'], [20, '20 s'], [30, '30 s']], resumen);
 segmento('o-ritmo', 'ritmo', [[5, 'Sola, 5 s'], [8, 'Sola, 8 s'], [15, 'Sola, 15 s'], [0, 'La paso yo']], resumen);
-segmento('o-revelar', 'revelar', [['ya', 'Desde el inicio'], ['fin', 'Al acabar'], ['no', 'Si lo pido']]);
+segmento('o-revelar', 'revelar', [['ya', 'Desde el inicio'], ['fin', 'Al acabar'], ['no', 'Si lo pido']], resumen);
+segmento('o-voz', 'voz', [[1, 'Sí'], [0, 'No']], resumen);
 segmento('o-fuente', 'fuente', [['auto', 'Automática'], ['app', 'Con mi app']], resumen);
 
 /* ---------- Sonido ---------- */
@@ -124,11 +128,54 @@ function prepara(i) {
   }
 }
 
+/* ---------- Voz ---------- */
+// Canta la canción con la voz del propio aparato: título, artista y año.
+const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const conVoz = () => hayVoz && !!O.voz && O.revelar === 'ya'; // si el título está oculto, no se chiva
+const LENGUAS = { es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', pt: 'pt-BR', ro: 'ro-RO' };
+// Las del catálogo internacional que no están en inglés
+const OTRAS = { 'Il mondo': 'it', 'Ti amo': 'it', 'Gloria': 'it', 'ZITTI E BUONI': 'it', 'Tous les garçons et les filles': 'fr', 'Ai se eu te pego': 'pt', 'Lambada': 'pt', 'Dragostea Din Tei': 'ro', 'La isla bonita': 'es' };
+if (hayVoz) speechSynthesis.getVoices(); // algunos navegadores tardan en cargarlas: se piden ya
+// Voces con las que intentarlo, por orden: dos de las que suenan naturales y una del propio aparato, que no falla sin internet.
+function voces(l) {
+  const todas = speechSynthesis.getVoices(), de = x => todas.filter(v => v.lang.toLowerCase().startsWith(x));
+  if (todas.length && !de(l).length) l = 'es';
+  const puntos = v => (v.lang.replace('_', '-') === LENGUAS[l]) * 2 + !/multilingual/i.test(v.name);
+  const buenas = de(l).filter(v => /natural|google|premium|enhanced|mejorada/i.test(v.name)).sort((a, b) => puntos(b) - puntos(a));
+  return [...buenas.slice(0, 2), de(l).find(v => v.localService) || de('es').find(v => v.localService)].filter(Boolean).concat(todas.length ? [] : null)
+    .map(voz => ({ voz, lang: voz?.lang || LENGUAS[l] }));
+}
+// Sin los signos y añadidos que una voz leería mal: «(Remix)», «&», «AC/DC», títulos en mayúsculas…
+function legible(s, l, titulo) {
+  s = s.replace(/(?!^)\s*\([^)]*\)/g, '').replace(/<3|[()"*]/g, '').replace(/\bPt\. /, 'Part ').replace(/\//g, ' ').replace(/&/g, { es: 'y', en: 'and' }[l] || ',').trim();
+  return titulo && s.length > 3 && !/[\p{Ll}.]/u.test(s) ? s.toLowerCase() : s;
+}
+let diciendo = null; // se guarda porque Chrome olvida avisar del final si nadie la retiene
+// Dice una frase. Devuelve '' si ha ido bien, 'muda' si la voz no responde o el error que dé.
+const di = (texto, { voz, lang }) => new Promise(ok => {
+  const u = diciendo = new SpeechSynthesisUtterance(texto); u.lang = lang; if (voz) u.voice = voz; u.rate = 0.95;
+  const fin = e => { clearTimeout(r); ok(e); }; let r = setTimeout(fin, 3000, 'muda');
+  u.onstart = () => { clearTimeout(r); r = setTimeout(fin, 10000, 'muda'); };
+  u.onend = () => fin(''); u.onerror = e => fin(e.error || 'error');
+  speechSynthesis.speak(u);
+});
+// Acaba siempre, aunque la voz falle: la música nunca se queda esperando.
+async function anuncia(c) {
+  const t = turno, l = c.l === 'e' ? 'es' : OTRAS[c.t] || 'en', la = /^Los /.test(c.a) ? 'es' : l;
+  for (const [texto, x] of [[legible(c.t, l, true), l], [legible(c.a, la), la], [String(c.y), 'es']]) for (const v of voces(x)) {
+    const e = await di(texto, v);
+    if (t !== turno) return;
+    if (e === 'muda') return speechSynthesis.cancel();
+    if (!e) break;
+  }
+}
+
 /* ---------- Presentador ---------- */
 let P = null;            // { codigo, orden, pos, visto, cat }
 // Si la lista de canciones ha cambiado, una partida guardada ya no vale.
 function anterior() { const p = lee('partida'); return p?.cat === VERSION ? p : null; }
-let fase = 'parado';     // parado | cargando | sonando | pausa | espera | fin
+let fase = 'parado';     // parado | anuncio | cargando | sonando | pausa | espera | fin
+let pendiente = false;   // en pausa antes de que llegue a sonar: al seguir se empieza esta misma canción
 let turno = 0, desde = 0, usa = 0, reloj = 0, quedan = 0;
 const actual = () => P && P.pos >= 0 ? CAT[P.orden[P.pos]] : null;
 const sonadas = () => P.orden.slice(0, P.pos + 1);
@@ -176,10 +223,12 @@ $('b-crear').onclick = async () => {
 $('b-reanudar').onclick = () => abrePartida(anterior());
 $('b-salir').onclick = async () => { pausa(); if (P.pos < 0 || await confirmar('La partida queda guardada: podrás seguirla desde la portada.', 'Salir')) { calla(); ver('inicio'); } };
 
-function calla() { turno++; clearInterval(reloj); audio.pause(); }
-async function suena(cual = 0) {
+function calla() { turno++; clearInterval(reloj); audio.pause(); if (hayVoz && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }
+// Mientras se anuncia, el fragmento se va cargando para que entre justo después.
+async function suena(cual = 0, anuncio = conVoz()) {
   calla(); const t = turno, c = actual(), F = fuentes(c);
-  usa = cual % F.length; fase = 'cargando'; aviso(''); aro(0); pinta();
+  usa = cual % F.length; pendiente = false; fase = anuncio ? 'anuncio' : 'cargando'; aviso(''); aro(0); pinta(); despierto();
+  const dicho = anuncio && anuncia(c).then(() => { if (t === turno && fase === 'anuncio') { fase = 'cargando'; botones(); } });
   for (let k = 0; k < F.length; k++) {
     const f = F[(usa + k) % F.length], clave = P.orden[P.pos] + f;
     try {
@@ -188,6 +237,7 @@ async function suena(cual = 0) {
       await carga(u, t);
       if (t !== turno) return;
       desde = entrada(c, f); if (desde) audio.currentTime = desde;
+      await dicho; if (t !== turno) return;
       audio.volume = 1; await audio.play();
       if (t !== turno) return;
       usa = (usa + k) % F.length; fase = 'sonando';
@@ -214,7 +264,7 @@ const carga = (u, t) => new Promise((ok, mal) => {
 function siguiente() {
   if (P.pos + 1 >= P.orden.length) { calla(); fase = 'fin'; return pinta(); }
   P.pos++; P.visto = O.fuente === 'app' || O.revelar === 'ya'; guarda('partida', P);
-  if (O.fuente === 'app') { calla(); fase = 'parado'; aro(0); pinta(); } else suena();
+  if (O.fuente === 'app') { calla(); fase = 'parado'; aro(0); pinta(); if (conVoz()) anuncia(actual()); } else suena();
 }
 function acaba() {
   calla(); if (O.revelar === 'fin') { P.visto = true; guarda('partida', P); }
@@ -228,12 +278,13 @@ function cuenta(s) {
 function pausa() {
   if (fase === 'sonando') { audio.pause(); fase = 'pausa'; }
   else if (fase === 'espera') { clearInterval(reloj); fase = 'parado'; }
-  else if (fase === 'cargando') { calla(); fase = 'parado'; }
+  else if (fase === 'anuncio' || fase === 'cargando') { calla(); fase = 'pausa'; pendiente = true; }
   pinta();
 }
 function pulsa() {
   autoriza();
-  if (fase === 'sonando' || fase === 'espera' || fase === 'cargando') return pausa();
+  if (['anuncio', 'cargando', 'sonando', 'espera'].includes(fase)) return pausa();
+  if (fase === 'pausa' && pendiente) return suena(usa);
   if (fase === 'pausa') return audio.play().then(() => { fase = 'sonando'; aviso(''); pinta(); }).catch(() => {});
   siguiente();
 }
@@ -250,7 +301,7 @@ const aviso = t => $('aviso').textContent = $('m-aviso').textContent = t;
 function botones() {
   const app = O.fuente === 'app', c = actual(), hay = !!c && fase !== 'fin';
   $('b-play').hidden = app && P.pos >= 0;
-  $('b-play').textContent = { sonando: 'Pausa', cargando: 'Cargando…', espera: `Pausa (${quedan} s)`, pausa: 'Reproducir', fin: 'Fin' }[fase] || (P.pos < 0 ? 'Empezar' : P.pos + 1 >= P.orden.length ? 'Fin' : 'Continuar');
+  $('b-play').textContent = { anuncio: 'Pausa', sonando: 'Pausa', cargando: 'Cargando…', espera: `Pausa (${quedan} s)`, pausa: 'Reproducir', fin: 'Fin' }[fase] || (P.pos < 0 ? 'Empezar' : P.pos + 1 >= P.orden.length ? 'Fin' : 'Continuar');
   $('b-play').disabled = fase === 'fin' || (fase === 'parado' && P.pos + 1 >= P.orden.length);
   $('b-sig').hidden = P.pos < 0; $('b-sig').disabled = P.pos + 1 >= P.orden.length;
   $('b-rep').hidden = $('b-otro').hidden = !hay || app;
@@ -287,7 +338,7 @@ function pinta() {
 $('b-play').onclick = $('m-play').onclick = pulsa;
 $('b-sig').onclick = $('m-sig').onclick = () => { autoriza(); siguiente(); };
 $('b-rep').onclick = () => { autoriza(); suena(usa); };
-$('b-otro').onclick = () => { autoriza(); suena(usa + 1); };
+$('b-otro').onclick = () => { autoriza(); suena(usa + 1, false); };
 $('b-rev').onclick = () => { P.visto = true; guarda('partida', P); pinta(); };
 if ('mediaSession' in navigator) for (const [a, f] of [['play', pulsa], ['pause', pausa], ['nexttrack', siguiente]])
   try { navigator.mediaSession.setActionHandler(a, () => P && f()); } catch { /* no disponible */ }
@@ -360,7 +411,7 @@ function imprime(codigo, desde, campo) {
 }
 $('b-imprimir').onclick = () => imprime(P.codigo, 1, $('i-cuantos'));
 $('mis-nums').onclick = e => { const b = e.target.closest('button'); if (b) { $('i-num').value = b.dataset.n; $('f-comprobar').requestSubmit(); } };
-$('b-comprobar').onclick = $('m-comprobar').onclick = () => { $('mis-nums').innerHTML = mios(P.codigo).map(n => `<button type="button" class="boton claro" data-n="${n}">Mi cartón ${n}</button>`).join(''); $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (fase === 'espera' || fase === 'sonando') pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
+$('b-comprobar').onclick = $('m-comprobar').onclick = () => { $('mis-nums').innerHTML = mios(P.codigo).map(n => `<button type="button" class="boton claro" data-n="${n}">Mi cartón ${n}</button>`).join(''); $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (['anuncio', 'cargando', 'sonando', 'espera'].includes(fase)) pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
 $('f-comprobar').onsubmit = e => {
   e.preventDefault(); const n = Math.floor(+$('i-num').value); if (!(n > 0)) return;
   const l = B.carton(CAT, B.descifra(P.codigo), n), s = sonadas(), r = B.comprueba(l, s), k = r.completas.length;
