@@ -22,7 +22,7 @@ h3 { font-size: 18px; }
 .fila input { flex: 1; }
 
 button { font: inherit; color: inherit; cursor: pointer; }
-button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
 .boton { min-height: 44px; padding: 8px 18px; border: 2px solid var(--tinta); border-radius: 10px; background: var(--cereza); color: #fff; font-weight: 700; box-shadow: 0 3px 0 var(--tinta); }
 .boton:active { transform: translateY(3px); box-shadow: none; }
 .boton:disabled { opacity: .45; cursor: default; }
@@ -31,7 +31,7 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid 
 .boton.linea { background: none; border-color: #ffffff8c; color: #fff; box-shadow: none; }
 .boton.grande { min-height: 56px; font-size: 18px; padding-inline: 26px; }
 .volver { min-height: 44px; padding: 0 4px; background: none; border: 0; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
-input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); border-radius: 10px; background: var(--papel); color: var(--tinta); font: 600 17px var(--texto); }
+input, select { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); border-radius: 10px; background: var(--papel); color: var(--tinta); font: 600 17px var(--texto); }
 
 /* Disco */
 .disco { position: relative; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center;
@@ -68,6 +68,11 @@ input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); bor
 .impresos { max-width: 560px; flex-wrap: wrap; }
 .impresos input { flex: 1 1 190px; text-transform: uppercase; }
 .impresos input::placeholder { text-transform: none; font-weight: 500; color: #5b6478; }
+.voces { display: grid; gap: 12px; margin-top: 14px; }
+.voces .fila { align-items: end; }
+.voces label { flex: 1; font-weight: 600; }
+.voces select { display: block; width: 100%; margin-top: 4px; }
+.voces .nota { margin: 0; }
 legend { font-weight: 700; font-size: 18px; padding: 0; margin-bottom: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips button { min-height: 52px; flex: 1 1 88px; border: 2px solid var(--tinta); border-radius: 10px; background: #fff0; font: 700 21px var(--tira); }

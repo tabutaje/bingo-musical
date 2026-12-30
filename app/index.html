@@ -51,7 +51,12 @@
     <fieldset class="solo-jugar"><legend>Fragmento de cada canción</legend><div id="o-segundos" class="segmento"></div></fieldset>
     <fieldset class="solo-jugar"><legend>Siguiente canción</legend><div id="o-ritmo" class="segmento"></div></fieldset>
     <fieldset class="solo-jugar"><legend>Título en pantalla</legend><div id="o-revelar" class="segmento"></div></fieldset>
-    <fieldset class="solo-jugar"><legend>Anunciar cada canción</legend><div id="o-voz" class="segmento"></div><p id="t-voz" class="nota"></p></fieldset>
+    <fieldset class="solo-jugar"><legend>Anunciar cada canción</legend><div id="o-voz" class="segmento"></div><p id="t-voz" class="nota"></p>
+      <div id="o-voces" class="voces" hidden>
+        <div class="fila" hidden><label>Voz para las canciones en español<select id="o-voz-es"></select></label><button type="button" class="boton claro" data-voz="es">Escuchar</button></div>
+        <div class="fila" hidden><label>Voz para las canciones en inglés<select id="o-voz-en"></select></label><button type="button" class="boton claro" data-voz="en">Escuchar</button></div>
+        <p id="t-voces" class="nota" role="status"></p>
+      </div></fieldset>
     <fieldset class="solo-jugar"><legend>Música</legend><div id="o-fuente" class="segmento"></div><p id="t-fuente" class="nota"></p></fieldset>
     <fieldset class="solo-jugar"><legend>Altavoz</legend><button id="b-altavoz" class="boton claro">Probar sonido</button><p class="nota">Empareja este aparato con el altavoz en los ajustes de Bluetooth y pulsa. Si oyes la melodía por el altavoz, está listo.</p></fieldset>
   </div>
