@@ -53,7 +53,7 @@
     <fieldset class="solo-jugar"><legend>Título en pantalla</legend><div id="o-revelar" class="segmento"></div></fieldset>
     <fieldset class="solo-jugar"><legend>Anunciar cada canción</legend><div id="o-voz" class="segmento"></div><p id="t-voz" class="nota"></p>
       <div id="o-voces" class="voces" hidden>
-        <div class="fila" hidden><label>Voz del anuncio<select id="o-voz-es"></select></label><button type="button" id="b-voz" class="boton claro">Escuchar</button></div>
+        <div class="fila"><div id="o-quien" class="segmento" role="group" aria-label="Voz del anuncio"></div><button type="button" id="b-voz" class="boton claro">Escuchar</button></div>
         <p id="t-voces" class="nota" role="status"></p>
       </div></fieldset>
     <fieldset class="solo-jugar"><legend>Música</legend><div id="o-fuente" class="segmento"></div><p id="t-fuente" class="nota"></p></fieldset>
@@ -142,6 +142,7 @@
 
 <div id="impresion"></div>
 <audio id="audio" preload="auto"></audio>
+<audio id="locutor" preload="auto"></audio>
 
 <script src="catalogo.js"></script>
 <script src="nucleo.js"></script>

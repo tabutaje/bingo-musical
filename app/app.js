@@ -24,7 +24,7 @@ function confirmar(texto, si) {
 }
 
 /* ---------- Ajustes ---------- */
-const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 1, fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 1, quien: 'dora', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
 // Los ajustes guardados antes de que el título saliera siempre pasan al nuevo valor por defecto.
 if (O.v !== 2) { O.v = 2; O.revelar = 'ya'; }
 function segmento(id, clave, opciones, alCambiar) {
@@ -52,7 +52,7 @@ const descripcion = p => {
 function resumen() {
   const q = impresos || { ...O, edicion: EDICION };
   const hay = B.candidatas(CAT, q.decadas, q.idioma, q.edicion).length, n = Math.min(hay, B.TAMANOS[q.tamano]), vale = hay >= B.MINIMO;
-  const seg = O.segundos + (O.ritmo || 10) + 2 + (conVoz() ? 7 : 0), min = Math.round(B.estimadas(n) * seg / 60);
+  const seg = O.segundos + (O.ritmo || 10) + 2 + (conVoz() ? 5 : 0), min = Math.round(B.estimadas(n) * seg / 60);
   $('b-crear').disabled = !vale;
   const cuantas = B.DECADAS.filter((_, i) => q.decadas >> i & 1).length;
   $('t-decadas').textContent = cuantas > 4 ? 'Cada cartón lleva como mucho 3 canciones de la misma década.'
@@ -64,8 +64,7 @@ function resumen() {
     : vale
     ? `${n} canciones al azar de ${hay} posibles. Unos ${min} minutos de juego.`
     : `Solo hay ${hay} canciones con estos filtros y hacen falta ${B.MINIMO}. Añade otra década o cambia el idioma.`;
-  $('t-voz').textContent = !hayVoz ? 'Este navegador no puede leer en voz alta. Prueba con Chrome, Edge o Safari.'
-    : O.voz && O.revelar !== 'ya' ? 'No se anunciarán, para no desvelar la canción. Para oírlas, pon el título en pantalla «Desde el inicio».'
+  $('t-voz').textContent = O.voz && O.revelar !== 'ya' ? 'No se anunciarán, para no desvelar la canción. Para oírlas, pon el título en pantalla «Desde el inicio».'
     : O.voz ? 'Antes de sonar se dice el título, el artista y el año, como quien canta los números.' : '';
   $('o-voces').hidden = !conVoz();
   $('t-fuente').textContent = O.fuente === 'auto'
@@ -78,10 +77,11 @@ segmento('o-segundos', 'segundos', [[10, '10 s'], [15, '15 s'], [20, '20 s'], [3
 segmento('o-ritmo', 'ritmo', [[5, 'Sola, 5 s'], [8, 'Sola, 8 s'], [15, 'Sola, 15 s'], [0, 'La paso yo']], resumen);
 segmento('o-revelar', 'revelar', [['ya', 'Desde el inicio'], ['fin', 'Al acabar'], ['no', 'Si lo pido']], resumen);
 segmento('o-voz', 'voz', [[1, 'Sí'], [0, 'No']], resumen);
+segmento('o-quien', 'quien', [['dora', 'Dora'], ['david', 'David']], () => escucha());
 segmento('o-fuente', 'fuente', [['auto', 'Automática'], ['app', 'Con mi app']], resumen);
 
 /* ---------- Sonido ---------- */
-const audio = $('audio');
+const audio = $('audio'), locutor = $('locutor');
 // WAV generado al vuelo: melodía de prueba, o silencio para que el móvil autorice el audio.
 function wav(notas) {
   const f = 22050, seg = notas.length ? notas.length * 0.2 + 0.5 : 0.05, n = Math.floor(f * seg), v = new DataView(new ArrayBuffer(44 + n * 2));
@@ -97,7 +97,7 @@ function wav(notas) {
 }
 $('b-altavoz').onclick = () => { audio.volume = 1; audio.src = wav([523, 659, 784, 1047, 784, 1047]); audio.play().catch(() => {}); };
 let autorizado = false;
-const autoriza = () => { if (autorizado) return; autorizado = true; audio.src = wav([]); audio.play().catch(() => {}); };
+const autoriza = () => { if (autorizado) return; autorizado = true; for (const x of [audio, locutor]) { x.src = wav([]); x.play().catch(() => {}); } };
 
 let njsonp = 0;
 const jsonp = url => new Promise((ok, mal) => {
@@ -130,18 +130,41 @@ function prepara(i) {
 }
 
 /* ---------- Voz ---------- */
-// Canta la canción con la voz del propio aparato: título, artista y año.
+// Los anuncios (título, artista y año) están grabados en voces/ con herramientas/voces.py. Si falta uno o no carga, lo lee la voz del aparato.
+const conVoz = () => !!O.voz && O.revelar === 'ya'; // si el título está oculto, no se chiva
+// Nombre del archivo de cada canción: la misma cuenta que hace clave() en herramientas/voces.py.
+function clave(c) {
+  let h = 0x811c9dc5;
+  for (const x of `${c.t}|${c.a}|${c.y}`.split('')) for (const b of [x.charCodeAt() & 255, x.charCodeAt() >> 8]) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  return h.toString(16).padStart(8, '0');
+}
+const grabacion = c => `voces/${O.quien}/${clave(c)}.mp3`;
+// Pone la grabación. Devuelve false si no ha llegado a sonar.
+let finLocutor = null; // da por terminada la que esté puesta
+const pon = c => new Promise(ok => {
+  let sonado = false; const fin = finLocutor = () => { clearTimeout(r); finLocutor = null; locutor.onplaying = locutor.onended = locutor.onpause = locutor.onerror = null; ok(sonado); };
+  let r = setTimeout(() => { fin(); locutor.pause(); }, 4000);
+  locutor.src = grabacion(c);
+  locutor.onplaying = () => { sonado = true; clearTimeout(r); r = setTimeout(fin, 15000); };
+  locutor.onended = locutor.onpause = locutor.onerror = fin;
+  locutor.play().catch(fin);
+});
+// Acaba siempre, aunque la voz falle: la música nunca se queda esperando.
+async function anuncia(c) {
+  const t = turno;
+  if (!await pon(c) && t === turno) await leeAparato(c);
+}
+
+// La voz del aparato, de reserva
 const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
-const conVoz = () => hayVoz && !!O.voz && O.revelar === 'ya'; // si el título está oculto, no se chiva
 const LENGUA = 'es-ES'; // el juego es en español: también se leen así los títulos en otros idiomas
-const deCasa = v => v.lang.replace('_', '-') === LENGUA;
 const enEspanol = () => speechSynthesis.getVoices().filter(v => /^es\b|^es_/i.test(v.lang));
 if (hayVoz) speechSynthesis.getVoices(); // algunos navegadores tardan en cargarlas: se piden ya
-// Voces con las que intentarlo, por orden: la elegida en los ajustes, dos de las que suenan naturales y una del propio aparato, que no falla sin internet.
+// Voces con las que intentarlo, por orden: dos de las que suenan naturales y una del propio aparato, que no falla sin internet.
 function voces() {
-  const todas = enEspanol(), puntos = v => deCasa(v) * 2 + !/multilingual/i.test(v.name);
+  const todas = enEspanol(), puntos = v => (v.lang.replace('_', '-') === LENGUA) * 2 + !/multilingual/i.test(v.name);
   const buenas = todas.filter(v => /natural|google|premium|enhanced|mejorada/i.test(v.name)).sort((a, b) => puntos(b) - puntos(a));
-  const lista = [todas.find(v => v.voiceURI === O['voz-es']), ...buenas.slice(0, 2), todas.find(v => v.localService)].filter((v, i, a) => v && a.indexOf(v) === i);
+  const lista = [...buenas.slice(0, 2), todas.find(v => v.localService)].filter((v, i, a) => v && a.indexOf(v) === i);
   return (lista.length ? lista : [null]).map(voz => ({ voz, lang: voz?.lang || LENGUA }));
 }
 // Sin los signos y añadidos que una voz leería mal: «(Remix)», «&», «AC/DC», títulos en mayúsculas…
@@ -154,20 +177,20 @@ let diciendo = null; // se guarda porque Chrome olvida avisar del final si nadie
 let cortado = -1e9;
 function corta() { if (speechSynthesis.speaking || speechSynthesis.pending) { cortado = performance.now(); speechSynthesis.cancel(); } }
 // Dice una frase. Devuelve '' si ha ido bien, 'muda' si la voz no responde o el error que dé.
-async function di(texto, { voz, lang }, espera = 3000) {
+async function di(texto, { voz, lang }) {
   const t = turno, falta = cortado + 250 - performance.now();
   if (falta > 0) { await new Promise(ok => setTimeout(ok, falta)); if (t !== turno) return 'interrupted'; }
   return new Promise(ok => {
     const u = diciendo = new SpeechSynthesisUtterance(texto); u.lang = lang; if (voz) u.voice = voz; u.rate = 0.95;
-    const fin = e => { clearTimeout(r); ok(e); }; let r = setTimeout(fin, espera, 'muda');
+    const fin = e => { clearTimeout(r); ok(e); }; let r = setTimeout(fin, 3000, 'muda');
     u.onstart = () => { clearTimeout(r); r = setTimeout(fin, 10000, 'muda'); };
     u.onend = () => fin(''); u.onerror = e => fin(e.error || 'error');
     speechSynthesis.resume(); // por si el navegador se había quedado en pausa
     speechSynthesis.speak(u);
   });
 }
-// Acaba siempre, aunque la voz falle: la música nunca se queda esperando.
-async function anuncia(c) {
+async function leeAparato(c) {
+  if (!hayVoz) return;
   const t = turno;
   for (const texto of [legible(c.t, true), legible(c.a), String(c.y)]) for (const v of voces()) {
     const e = await di(texto, v);
@@ -177,44 +200,14 @@ async function anuncia(c) {
   }
 }
 
-// Selector de voz: salen las que tenga el aparato en español.
-const MUESTRA = ['Bailando', 'Alaska y los Pegamoides', '1982'];
-function nombreVoz(v) {
-  const pais = v.lang.split(/[-_]/).find((x, i) => i && /^([a-z]{2}|\d{3})$/i.test(x));
-  let lugar = ''; try { lugar = pais ? new Intl.DisplayNames('es', { type: 'region' }).of(pais.toUpperCase()) : ''; } catch {}
-  const nombre = v.name.replace(/^Microsoft /, '').replace(/ Online \(Natural\)/, '').replace(/ - .*$/, '').replace(/Multilingual/i, '').replace(/\s*\([^)]*\(.*$/, '').trim();
-  return (nombre || v.name) + (lugar && !nombre.includes(lugar) ? ` (${lugar})` : '');
-}
-function pintaVoces() {
-  const s = $('o-voz-es'), vistos = {};
-  const lista = enEspanol().filter((v, i, a) => a.findIndex(x => x.voiceURI === v.voiceURI) === i)
-    .map(v => ({ v, t: nombreVoz(v) })).sort((a, b) => deCasa(b.v) - deCasa(a.v) || a.t.localeCompare(b.t, 'es'));
-  s.replaceChildren(new Option('Automática', ''), ...lista.map(({ v, t }) => new Option((vistos[t] = (vistos[t] || 0) + 1) > 1 ? `${t} ${vistos[t]}` : t, v.voiceURI)));
-  s.value = O['voz-es'] || ''; if (s.selectedIndex < 0) s.value = ''; // la guardada ya no está en este aparato
-  s.closest('.fila').hidden = !lista.length;
-}
-// Si hay una voz elegida, prueba solo esa, para que se sepa cuál suena. En automática pasa a otra si falla, como en la partida.
+// Prueba la voz elegida con una canción al azar.
 async function escucha() {
-  calla(); const t = turno, dice = x => $('t-voces').textContent = x;
-  const lista = O['voz-es'] ? voces().slice(0, 1) : voces();
-  dice('Probando la voz…');
-  for (const texto of MUESTRA) {
-    let e = 'muda';
-    for (const v of lista) {
-      e = await di(texto, v, 6000);
-      if (t !== turno) return;
-      if (!e) break;
-      if (e === 'muda') corta();
-    }
-    if (e) return dice(e === 'not-allowed' ? 'El navegador ha bloqueado la voz. Pulsa Escuchar.' : `Esta voz no responde. Prueba con otra o revisa la conexión a internet. (Aviso: ${e})`);
-  }
-  dice('Prueba terminada. Si no la has oído, sube el volumen, mira por qué altavoz sale el sonido y, en iPhone, quita el modo silencio.');
+  calla(); const t = turno, dice = x => $('t-voces').textContent = x, c = CAT[Math.floor(Math.random() * CAT.length)];
+  dice(`Suena: ${c.t}, ${c.a}, ${c.y}`);
+  const bien = await pon(c); if (t !== turno) return;
+  if (!bien) dice('No se ha podido cargar la voz. Revisa la conexión a internet y pulsa Escuchar.');
 }
-if (hayVoz) {
-  pintaVoces(); speechSynthesis.addEventListener?.('voiceschanged', pintaVoces);
-  $('o-voz-es').onchange = e => { O['voz-es'] = e.target.value; guarda('ajustes', O); escucha(); };
-  $('b-voz').onclick = escucha;
-}
+$('b-voz').onclick = escucha;
 
 /* ---------- Presentador ---------- */
 let P = null;            // { codigo, orden, pos, visto, cat }
@@ -269,7 +262,7 @@ $('b-crear').onclick = async () => {
 $('b-reanudar').onclick = () => abrePartida(anterior());
 $('b-salir').onclick = async () => { pausa(); if (P.pos < 0 || await confirmar('La partida queda guardada: podrás seguirla desde la portada.', 'Salir')) { calla(); ver('inicio'); } };
 
-function calla() { turno++; clearInterval(reloj); audio.pause(); if (hayVoz) corta(); }
+function calla() { turno++; clearInterval(reloj); audio.pause(); finLocutor?.(); locutor.pause(); if (hayVoz) corta(); }
 // Mientras se anuncia, el fragmento se va cargando para que entre justo después.
 async function suena(cual = 0, anuncio = conVoz()) {
   calla(); const t = turno, c = actual(), F = fuentes(c);
@@ -288,7 +281,7 @@ async function suena(cual = 0, anuncio = conVoz()) {
       if (t !== turno) return;
       usa = (usa + k) % F.length; fase = 'sonando';
       guarda('partida', P); pinta(); despierto();
-      const sig = P.orden[P.pos + 1]; if (sig !== undefined) prepara(sig);
+      const sig = P.orden[P.pos + 1]; if (sig !== undefined) { prepara(sig); if (conVoz()) fetch(grabacion(CAT[sig])).catch(() => {}); }
       return;
     } catch (e) {
       if (t !== turno) return;

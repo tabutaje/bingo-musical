@@ -17,7 +17,7 @@ En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
 
 Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas. Las canciones van ordenadas por año, y el color indica la década: como mucho 3 de cada una, salvo que se elijan menos de 5 décadas.
 
-**Anuncio:** antes de cada canción, una voz dice el título, el artista y el año, como quien canta los números. Se quita en **Anunciar cada canción**, y no habla si el título en pantalla está oculto. La voz es la del aparato que presenta. Debajo se elige entre las que tenga en español, y **Escuchar** la prueba.
+**Anuncio:** antes de cada canción, una voz dice el título, el artista y el año, como quien canta los números. Se quita en **Anunciar cada canción**, y no habla si el título en pantalla está oculto. Debajo se elige la voz, Dora o David, y **Escuchar** la prueba. Los anuncios están grabados, así que suenan igual en todos los aparatos; si una grabación no carga, la lee la voz del propio aparato.
 
 **Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
 
@@ -37,7 +37,9 @@ Añade líneas a `herramientas/canciones.txt` con el formato `año|título|artis
 
     node herramientas/actualizar.mjs
 
-Busca solo lo nuevo. Para que llegue a la web, súbelo:
+Busca solo lo nuevo. Las canciones nuevas las anuncia la voz del aparato hasta que se graban con `herramientas/voces.py` (las instrucciones están al principio de ese archivo).
+
+Para que llegue a la web, súbelo:
 
     git add -A
     git commit -m "Nuevas canciones"
