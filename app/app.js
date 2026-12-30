@@ -133,23 +133,20 @@ function prepara(i) {
 // Canta la canción con la voz del propio aparato: título, artista y año.
 const hayVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const conVoz = () => hayVoz && !!O.voz && O.revelar === 'ya'; // si el título está oculto, no se chiva
-const LENGUAS = { es: 'es-ES', en: 'en-US', it: 'it-IT', fr: 'fr-FR', pt: 'pt-BR', ro: 'ro-RO' };
-// Las del catálogo internacional que no están en inglés
-const OTRAS = { 'Il mondo': 'it', 'Ti amo': 'it', 'Gloria': 'it', 'ZITTI E BUONI': 'it', 'Tous les garçons et les filles': 'fr', 'Ai se eu te pego': 'pt', 'Lambada': 'pt', 'Dragostea Din Tei': 'ro', 'La isla bonita': 'es' };
+const LENGUA = 'es-ES'; // el juego es en español: también se leen así los títulos en otros idiomas
+const deCasa = v => v.lang.replace('_', '-') === LENGUA;
+const enEspanol = () => speechSynthesis.getVoices().filter(v => /^es\b|^es_/i.test(v.lang));
 if (hayVoz) speechSynthesis.getVoices(); // algunos navegadores tardan en cargarlas: se piden ya
 // Voces con las que intentarlo, por orden: la elegida en los ajustes, dos de las que suenan naturales y una del propio aparato, que no falla sin internet.
-function voces(l) {
-  const todas = speechSynthesis.getVoices(), de = x => todas.filter(v => v.lang.toLowerCase().startsWith(x));
-  if (todas.length && !de(l).length) l = 'es';
-  const puntos = v => (v.lang.replace('_', '-') === LENGUAS[l]) * 2 + !/multilingual/i.test(v.name);
-  const buenas = de(l).filter(v => /natural|google|premium|enhanced|mejorada/i.test(v.name)).sort((a, b) => puntos(b) - puntos(a));
-  const elegida = de(l).find(v => v.voiceURI === O['voz-' + l]);
-  return [elegida, ...buenas.slice(0, 2), de(l).find(v => v.localService) || de('es').find(v => v.localService)].filter((v, i, a) => v && a.indexOf(v) === i).concat(todas.length ? [] : null)
-    .map(voz => ({ voz, lang: voz?.lang || LENGUAS[l] }));
+function voces() {
+  const todas = enEspanol(), puntos = v => deCasa(v) * 2 + !/multilingual/i.test(v.name);
+  const buenas = todas.filter(v => /natural|google|premium|enhanced|mejorada/i.test(v.name)).sort((a, b) => puntos(b) - puntos(a));
+  const lista = [todas.find(v => v.voiceURI === O['voz-es']), ...buenas.slice(0, 2), todas.find(v => v.localService)].filter((v, i, a) => v && a.indexOf(v) === i);
+  return (lista.length ? lista : [null]).map(voz => ({ voz, lang: voz?.lang || LENGUA }));
 }
 // Sin los signos y añadidos que una voz leería mal: «(Remix)», «&», «AC/DC», títulos en mayúsculas…
-function legible(s, l, titulo) {
-  s = s.replace(/(?!^)\s*\([^)]*\)/g, '').replace(/<3|[()"*]/g, '').replace(/\bPt\. /, 'Part ').replace(/\//g, ' ').replace(/&/g, { es: 'y', en: 'and' }[l] || ',').trim();
+function legible(s, titulo) {
+  s = s.replace(/(?!^)\s*\([^)]*\)/g, '').replace(/<3|[()"*]/g, '').replace(/\bPt\. /, 'Part ').replace(/\//g, ' ').replace(/&/g, 'y').trim();
   return titulo && s.length > 3 && !/[\p{Ll}.]/u.test(s) ? s.toLowerCase() : s;
 }
 let diciendo = null; // se guarda porque Chrome olvida avisar del final si nadie la retiene
@@ -171,8 +168,8 @@ async function di(texto, { voz, lang }, espera = 3000) {
 }
 // Acaba siempre, aunque la voz falle: la música nunca se queda esperando.
 async function anuncia(c) {
-  const t = turno, l = c.l === 'e' ? 'es' : OTRAS[c.t] || 'en', la = /^Los /.test(c.a) ? 'es' : l;
-  for (const [texto, x] of [[legible(c.t, l, true), l], [legible(c.a, la), la], [String(c.y), 'es']]) for (const v of voces(x)) {
+  const t = turno;
+  for (const texto of [legible(c.t, true), legible(c.a), String(c.y)]) for (const v of voces()) {
     const e = await di(texto, v);
     if (t !== turno) return;
     if (e === 'muda') return corta();
@@ -180,8 +177,8 @@ async function anuncia(c) {
   }
 }
 
-// Selector de voz: salen las que tenga el aparato en ese idioma.
-const MUESTRA = { es: ['Bailando', 'Alaska y los Pegamoides'], en: ['Dancing Queen', 'ABBA'] };
+// Selector de voz: salen las que tenga el aparato en español.
+const MUESTRA = ['Bailando', 'Alaska y los Pegamoides', '1982'];
 function nombreVoz(v) {
   const pais = v.lang.split(/[-_]/).find((x, i) => i && /^([a-z]{2}|\d{3})$/i.test(x));
   let lugar = ''; try { lugar = pais ? new Intl.DisplayNames('es', { type: 'region' }).of(pais.toUpperCase()) : ''; } catch {}
@@ -189,23 +186,21 @@ function nombreVoz(v) {
   return (nombre || v.name) + (lugar && !nombre.includes(lugar) ? ` (${lugar})` : '');
 }
 function pintaVoces() {
-  for (const l of ['es', 'en']) {
-    const s = $('o-voz-' + l), casa = v => v.lang.replace('_', '-') === LENGUAS[l], vistos = {};
-    const lista = speechSynthesis.getVoices().filter((v, i, a) => v.lang.toLowerCase().startsWith(l) && a.findIndex(x => x.voiceURI === v.voiceURI) === i)
-      .map(v => ({ v, t: nombreVoz(v) })).sort((a, b) => casa(b.v) - casa(a.v) || a.t.localeCompare(b.t, 'es'));
-    s.replaceChildren(new Option('Automática', ''), ...lista.map(({ v, t }) => new Option((vistos[t] = (vistos[t] || 0) + 1) > 1 ? `${t} ${vistos[t]}` : t, v.voiceURI)));
-    s.value = O['voz-' + l] || ''; if (s.selectedIndex < 0) s.value = ''; // la guardada ya no está en este aparato
-    s.closest('.fila').hidden = !lista.length;
-  }
+  const s = $('o-voz-es'), vistos = {};
+  const lista = enEspanol().filter((v, i, a) => a.findIndex(x => x.voiceURI === v.voiceURI) === i)
+    .map(v => ({ v, t: nombreVoz(v) })).sort((a, b) => deCasa(b.v) - deCasa(a.v) || a.t.localeCompare(b.t, 'es'));
+  s.replaceChildren(new Option('Automática', ''), ...lista.map(({ v, t }) => new Option((vistos[t] = (vistos[t] || 0) + 1) > 1 ? `${t} ${vistos[t]}` : t, v.voiceURI)));
+  s.value = O['voz-es'] || ''; if (s.selectedIndex < 0) s.value = ''; // la guardada ya no está en este aparato
+  s.closest('.fila').hidden = !lista.length;
 }
 // Si hay una voz elegida, prueba solo esa, para que se sepa cuál suena. En automática pasa a otra si falla, como en la partida.
-async function escucha(l) {
+async function escucha() {
   calla(); const t = turno, dice = x => $('t-voces').textContent = x;
-  const lista = O['voz-' + l] ? voces(l).slice(0, 1) : voces(l);
+  const lista = O['voz-es'] ? voces().slice(0, 1) : voces();
   dice('Probando la voz…');
-  for (const [texto, vs] of [...MUESTRA[l].map(m => [m, lista]), l === 'es' ? ['1982', lista] : ['1976', voces('es')]]) {
+  for (const texto of MUESTRA) {
     let e = 'muda';
-    for (const v of vs) {
+    for (const v of lista) {
       e = await di(texto, v, 6000);
       if (t !== turno) return;
       if (!e) break;
@@ -217,8 +212,8 @@ async function escucha(l) {
 }
 if (hayVoz) {
   pintaVoces(); speechSynthesis.addEventListener?.('voiceschanged', pintaVoces);
-  for (const l of ['es', 'en']) $('o-voz-' + l).onchange = e => { O['voz-' + l] = e.target.value; guarda('ajustes', O); escucha(l); };
-  $('o-voces').onclick = e => { const l = e.target.dataset.voz; if (l) escucha(l); };
+  $('o-voz-es').onchange = e => { O['voz-es'] = e.target.value; guarda('ajustes', O); escucha(); };
+  $('b-voz').onclick = escucha;
 }
 
 /* ---------- Presentador ---------- */

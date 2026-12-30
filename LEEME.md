@@ -17,7 +17,7 @@ En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
 
 Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas. Las canciones van ordenadas por año, y el color indica la década: como mucho 3 de cada una, salvo que se elijan menos de 5 décadas.
 
-**Anuncio:** antes de cada canción, una voz dice el título, el artista y el año, como quien canta los números. Se quita en **Anunciar cada canción**, y no habla si el título en pantalla está oculto. La voz es la del aparato que presenta. Debajo se elige una para las canciones en español y otra para las que están en inglés, entre las que tenga ese aparato, y **Escuchar** la prueba.
+**Anuncio:** antes de cada canción, una voz dice el título, el artista y el año, como quien canta los números. Se quita en **Anunciar cada canción**, y no habla si el título en pantalla está oculto. La voz es la del aparato que presenta. Debajo se elige entre las que tenga en español, y **Escuchar** la prueba.
 
 **Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
 
