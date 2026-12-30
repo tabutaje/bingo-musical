@@ -153,21 +153,29 @@ function legible(s, l, titulo) {
   return titulo && s.length > 3 && !/[\p{Ll}.]/u.test(s) ? s.toLowerCase() : s;
 }
 let diciendo = null; // se guarda porque Chrome olvida avisar del final si nadie la retiene
+// Corta lo que se esté diciendo. Se apunta cuándo: Chrome y Edge pierden sin avisar lo que se pide justo después de cortar.
+let cortado = -1e9;
+function corta() { if (speechSynthesis.speaking || speechSynthesis.pending) { cortado = performance.now(); speechSynthesis.cancel(); } }
 // Dice una frase. Devuelve '' si ha ido bien, 'muda' si la voz no responde o el error que dé.
-const di = (texto, { voz, lang }) => new Promise(ok => {
-  const u = diciendo = new SpeechSynthesisUtterance(texto); u.lang = lang; if (voz) u.voice = voz; u.rate = 0.95;
-  const fin = e => { clearTimeout(r); ok(e); }; let r = setTimeout(fin, 3000, 'muda');
-  u.onstart = () => { clearTimeout(r); r = setTimeout(fin, 10000, 'muda'); };
-  u.onend = () => fin(''); u.onerror = e => fin(e.error || 'error');
-  speechSynthesis.speak(u);
-});
+async function di(texto, { voz, lang }, espera = 3000) {
+  const t = turno, falta = cortado + 250 - performance.now();
+  if (falta > 0) { await new Promise(ok => setTimeout(ok, falta)); if (t !== turno) return 'interrupted'; }
+  return new Promise(ok => {
+    const u = diciendo = new SpeechSynthesisUtterance(texto); u.lang = lang; if (voz) u.voice = voz; u.rate = 0.95;
+    const fin = e => { clearTimeout(r); ok(e); }; let r = setTimeout(fin, espera, 'muda');
+    u.onstart = () => { clearTimeout(r); r = setTimeout(fin, 10000, 'muda'); };
+    u.onend = () => fin(''); u.onerror = e => fin(e.error || 'error');
+    speechSynthesis.resume(); // por si el navegador se había quedado en pausa
+    speechSynthesis.speak(u);
+  });
+}
 // Acaba siempre, aunque la voz falle: la música nunca se queda esperando.
 async function anuncia(c) {
   const t = turno, l = c.l === 'e' ? 'es' : OTRAS[c.t] || 'en', la = /^Los /.test(c.a) ? 'es' : l;
   for (const [texto, x] of [[legible(c.t, l, true), l], [legible(c.a, la), la], [String(c.y), 'es']]) for (const v of voces(x)) {
     const e = await di(texto, v);
     if (t !== turno) return;
-    if (e === 'muda') return speechSynthesis.cancel();
+    if (e === 'muda') return corta();
     if (!e) break;
   }
 }
@@ -190,14 +198,22 @@ function pintaVoces() {
     s.closest('.fila').hidden = !lista.length;
   }
 }
-// Prueba solo la voz elegida, sin pasar a otra si falla, para que se sepa cuál es la que suena.
+// Si hay una voz elegida, prueba solo esa, para que se sepa cuál suena. En automática pasa a otra si falla, como en la partida.
 async function escucha(l) {
-  calla(); const t = turno, v = voces(l)[0]; $('t-voces').textContent = '';
-  for (const [texto, x] of [...MUESTRA[l].map(m => [m, v]), [l === 'es' ? '1982' : '1976', voces('es')[0]]]) {
-    const e = x ? await di(texto, x) : 'muda';
-    if (t !== turno) return;
-    if (e) { speechSynthesis.cancel(); $('t-voces').textContent = 'Esta voz no responde. Prueba con otra o revisa la conexión a internet.'; return; }
+  calla(); const t = turno, dice = x => $('t-voces').textContent = x;
+  const lista = O['voz-' + l] ? voces(l).slice(0, 1) : voces(l);
+  dice('Probando la voz…');
+  for (const [texto, vs] of [...MUESTRA[l].map(m => [m, lista]), l === 'es' ? ['1982', lista] : ['1976', voces('es')]]) {
+    let e = 'muda';
+    for (const v of vs) {
+      e = await di(texto, v, 6000);
+      if (t !== turno) return;
+      if (!e) break;
+      if (e === 'muda') corta();
+    }
+    if (e) return dice(e === 'not-allowed' ? 'El navegador ha bloqueado la voz. Pulsa Escuchar.' : `Esta voz no responde. Prueba con otra o revisa la conexión a internet. (Aviso: ${e})`);
   }
+  dice('Prueba terminada. Si no la has oído, sube el volumen, mira por qué altavoz sale el sonido y, en iPhone, quita el modo silencio.');
 }
 if (hayVoz) {
   pintaVoces(); speechSynthesis.addEventListener?.('voiceschanged', pintaVoces);
@@ -258,7 +274,7 @@ $('b-crear').onclick = async () => {
 $('b-reanudar').onclick = () => abrePartida(anterior());
 $('b-salir').onclick = async () => { pausa(); if (P.pos < 0 || await confirmar('La partida queda guardada: podrás seguirla desde la portada.', 'Salir')) { calla(); ver('inicio'); } };
 
-function calla() { turno++; clearInterval(reloj); audio.pause(); if (hayVoz && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }
+function calla() { turno++; clearInterval(reloj); audio.pause(); if (hayVoz) corta(); }
 // Mientras se anuncia, el fragmento se va cargando para que entre justo después.
 async function suena(cual = 0, anuncio = conVoz()) {
   calla(); const t = turno, c = actual(), F = fuentes(c);
