@@ -24,9 +24,10 @@ function confirmar(texto, si) {
 }
 
 /* ---------- Ajustes ---------- */
-const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 1, quien: 'dora', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 0, quien: 'dora', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
 // Los ajustes guardados antes de que el título saliera siempre pasan al nuevo valor por defecto.
-if (O.v !== 2) { O.v = 2; O.revelar = 'ya'; }
+if (!(O.v >= 2)) O.revelar = 'ya';
+if (!(O.v >= 3)) { O.v = 3; O.voz = 0; } // los anuncios pasan a estar apagados si no se piden
 function segmento(id, clave, opciones, alCambiar) {
   const pinta = () => $(id).innerHTML = opciones.map(([v, t], i) => `<button type="button" data-i="${i}" aria-pressed="${O[clave] === v}">${t}</button>`).join('');
   $(id).onclick = e => {

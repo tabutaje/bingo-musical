@@ -17,7 +17,7 @@ En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
 
 Los cartones tienen 3 líneas de 5 canciones. En papel y en pantallas anchas las líneas son filas; en el móvil en vertical, columnas. Las canciones van ordenadas por año, y el color indica la década: como mucho 3 de cada una, salvo que se elijan menos de 5 décadas.
 
-**Anuncio:** antes de cada canción, una voz dice el título, el artista y el año, como quien canta los números. Se quita en **Anunciar cada canción**, y no habla si el título en pantalla está oculto. Debajo se elige la voz, Dora o David, y **Escuchar** la prueba. Los anuncios están grabados, así que suenan igual en todos los aparatos; si una grabación no carga, la lee la voz del propio aparato.
+**Anuncio:** si se activa, antes de cada canción una voz dice el título, el artista y el año, como quien canta los números. Viene apagado; se activa en **Anunciar cada canción**. No habla si el título en pantalla está oculto. Debajo se elige la voz, Dora o David, y **Escuchar** la prueba. Los anuncios están grabados, así que suenan igual en todos los aparatos; si una grabación no carga, la lee la voz del propio aparato.
 
 **Atajos de teclado:** espacio para reproducir o pausar, flecha derecha para la siguiente.
 
