@@ -5000,5 +5000,202 @@
   "r": 1,
   "sd": 0,
   "t": 0
+ },
+ "Abuelito, dime tú|Heidi": null,
+ "Marco, de los Apeninos a los Andes|Marco": null,
+ "Pokémon|Dibujos animados": null,
+ "D'Artacán y los tres mosqueperros|Dibujos animados": null,
+ "Doraemon|Dibujos animados": null,
+ "Los Simpson|Danny Elfman": null,
+ "Soy un gnomo|David el Gnomo": null,
+ "Mazinger Z|Dibujos animados": null,
+ "Bob Esponja|Dibujos animados": null,
+ "La abeja Maya|Dibujos animados": null,
+ "Campeones|Oliver y Benji": {
+  "id": 33855963,
+  "d": 199,
+  "e": 133.6,
+  "r": 0.88,
+  "sd": 9.3,
+  "t": 0
+ },
+ "Un mundo ideal|Aladdín": null,
+ "Hakuna Matata|El Rey León": {
+  "id": 32148312,
+  "d": 192,
+  "e": 139.3,
+  "r": 0,
+  "sd": 0.1,
+  "t": 0
+ },
+ "Hay un amigo en mí|Toy Story": null,
+ "Bajo el mar|La sirenita": {
+  "id": 14157976,
+  "d": 185,
+  "e": 74.5,
+  "r": 0.38,
+  "sd": 15.2,
+  "t": 1
+ },
+ "¡Suéltalo! (Frozen)|Gisela": {
+  "id": 18201704,
+  "d": 224,
+  "e": 59.3,
+  "r": 1,
+  "sd": 10.3,
+  "t": 1
+ },
+ "Recuérdame|Coco": {
+  "id": 28756093,
+  "d": 109,
+  "e": 9.3,
+  "r": 0.88,
+  "sd": 10.6,
+  "t": 1
+ },
+ "James Bond|John Barry": null,
+ "You'll Be in My Heart|Phil Collins": {
+  "id": 8188956,
+  "d": 258,
+  "e": 50.5,
+  "r": 1,
+  "sd": 1.5,
+  "t": 1
+ },
+ "No importa la distancia|Ricky Martin": {
+  "id": 3550022,
+  "d": 291,
+  "e": 56.4,
+  "r": 1,
+  "sd": 7.4,
+  "t": 1
+ },
+ "La pantera rosa|Henry Mancini": null,
+ "El padrino|Nino Rota": null,
+ "El bueno, el feo y el malo|Ennio Morricone": null,
+ "Gonna Fly Now (Rocky)|Bill Conti": {
+  "id": 32505605,
+  "d": 168,
+  "e": 51,
+  "r": 1,
+  "sd": 2,
+  "t": 0
+ },
+ "Star Wars|John Williams": null,
+ "Marcha imperial (Star Wars)|John Williams": null,
+ "Indiana Jones|John Williams": null,
+ "Can You Feel the Love Tonight|Elton John": {
+  "id": 42282322,
+  "d": 243,
+  "e": 64,
+  "r": 0.86,
+  "sd": 0,
+  "t": 0
+ },
+ "Axel F (Superdetective en Hollywood)|Harold Faltermeyer": null,
+ "Regreso al futuro|Alan Silvestri": null,
+ "Jurassic Park|John Williams": null,
+ "Piratas del Caribe|Klaus Badelt": null,
+ "La historia interminable|Limahl": {
+  "id": 10318995,
+  "d": 210,
+  "e": 180.7,
+  "r": 0.17,
+  "sd": 0,
+  "t": 0
+ },
+ "Harry Potter|John Williams": null,
+ "Danger Zone|Kenny Loggins": {
+  "id": 18113583,
+  "d": 217,
+  "e": 123.3,
+  "r": 0.64,
+  "sd": 7.2,
+  "t": 1
+ },
+ "La Bamba|Los Lobos": {
+  "id": 30919821,
+  "d": 174,
+  "e": 110.4,
+  "r": 0.67,
+  "sd": 0,
+  "t": 1
+ },
+ "Take My Breath Away|Berlin": {
+  "id": 7300746,
+  "d": 255,
+  "e": 48.8,
+  "r": 1,
+  "sd": 0,
+  "t": 1
+ },
+ "Misión: Imposible|Lalo Schifrin": null,
+ "The Power of Love|Huey Lewis & The News": {
+  "id": 30137023,
+  "d": 234,
+  "e": 198.9,
+  "r": 0.46,
+  "sd": 12.6,
+  "t": 1
+ },
+ "Verano azul|Carmelo Bernaola": null,
+ "El coche fantástico|Stu Phillips": null,
+ "Hola, don Pepito|Los Payasos de la Tele": {
+  "id": 13746434,
+  "d": 154,
+  "e": 119.6,
+  "r": 0.88,
+  "sd": 0,
+  "t": 1
+ },
+ "Skyfall|Adele": {
+  "id": 28099785,
+  "d": 286,
+  "e": 166,
+  "r": 0,
+  "sd": 0.7,
+  "t": 0
+ },
+ "Expediente X|Mark Snow": null,
+ "El príncipe de Bel-Air|DJ Jazzy Jeff & The Fresh Prince": {
+  "id": 39018890,
+  "d": 177,
+  "e": 9.3,
+  "r": 0,
+  "sd": 0.8,
+  "t": 0
+ },
+ "See You Again|Wiz Khalifa": {
+  "id": 3837424,
+  "d": 230,
+  "e": 23.4,
+  "r": 0.56,
+  "sd": 16,
+  "t": 0
+ },
+ "Juego de tronos|Ramin Djawadi": null,
+ "I'll Be There for You (Friends)|The Rembrandts": {
+  "id": 30028807,
+  "d": 189,
+  "e": 150.5,
+  "r": 0.33,
+  "sd": 9.5,
+  "t": 1
+ },
+ "Bella ciao|Manu Pilas": {
+  "id": 29993603,
+  "d": 139,
+  "e": 49.2,
+  "r": 1,
+  "sd": 0.2,
+  "t": 1
+ },
+ "Morenita|UPA Dance": {
+  "id": 18414757,
+  "d": 187,
+  "e": 148,
+  "r": 0.67,
+  "sd": 0,
+  "t": 1
  }
 }

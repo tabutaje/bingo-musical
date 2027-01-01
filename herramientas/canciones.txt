@@ -633,3 +633,54 @@
 2025|Dracula|Tame Impala|i
 2026|I Just Might|Bruno Mars|i
 2026|drop dead|Olivia Rodrigo|i
+# ---- Películas, series y dibujos (elegidas a mano en datos/: la búsqueda automática no las encuentra por este título) ----
+1975|Abuelito, dime tú|Heidi|e
+1977|Marco, de los Apeninos a los Andes|Marco|e
+1978|La abeja Maya|Dibujos animados|e
+1978|Mazinger Z|Dibujos animados|e
+1982|D'Artacán y los tres mosqueperros|Dibujos animados|e
+1985|Soy un gnomo|David el Gnomo|e
+1990|Campeones|Oliver y Benji|e
+1990|Los Simpson|Danny Elfman|i
+1994|Doraemon|Dibujos animados|e
+1999|Pokémon|Dibujos animados|i
+2000|Bob Esponja|Dibujos animados|e
+1989|Bajo el mar|La sirenita|e
+1992|Un mundo ideal|Aladdín|e
+1994|Hakuna Matata|El Rey León|e
+1994|Can You Feel the Love Tonight|Elton John|i
+1995|Hay un amigo en mí|Toy Story|e
+1997|No importa la distancia|Ricky Martin|e
+1999|You'll Be in My Heart|Phil Collins|i
+2013|¡Suéltalo! (Frozen)|Gisela|e|Suéltalo
+2017|Recuérdame|Coco|e
+1962|James Bond|John Barry|i
+1963|La pantera rosa|Henry Mancini|i
+1966|El bueno, el feo y el malo|Ennio Morricone|i
+1972|El padrino|Nino Rota|i
+1976|Gonna Fly Now (Rocky)|Bill Conti|i
+1977|Star Wars|John Williams|i
+1980|Marcha imperial (Star Wars)|John Williams|i
+1981|Indiana Jones|John Williams|i
+1984|Axel F (Superdetective en Hollywood)|Harold Faltermeyer|i
+1985|Regreso al futuro|Alan Silvestri|i
+1993|Jurassic Park|John Williams|i
+2001|Harry Potter|John Williams|i
+2003|Piratas del Caribe|Klaus Badelt|i
+1984|La historia interminable|Limahl|i|Never Ending Story
+1985|The Power of Love|Huey Lewis & The News|i
+1986|Danger Zone|Kenny Loggins|i
+1986|Take My Breath Away|Berlin|i
+1987|La Bamba|Los Lobos|e
+2012|Skyfall|Adele|i
+2015|See You Again|Wiz Khalifa|i
+1967|Misión: Imposible|Lalo Schifrin|i
+1974|Hola, don Pepito|Los Payasos de la Tele|e
+1981|Verano azul|Carmelo Bernaola|i
+1982|El coche fantástico|Stu Phillips|i
+1990|El príncipe de Bel-Air|DJ Jazzy Jeff & The Fresh Prince|i|The Fresh Prince of Bel-Air
+1993|Expediente X|Mark Snow|i
+1995|I'll Be There for You (Friends)|The Rembrandts|i|I'll Be There for You
+2002|Morenita|UPA Dance|e
+2011|Juego de tronos|Ramin Djawadi|i
+2017|Bella ciao|Manu Pilas|i

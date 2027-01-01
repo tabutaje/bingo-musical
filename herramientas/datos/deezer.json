@@ -5000,5 +5000,287 @@
   "a": "Desmadre 75",
   "d": 223,
   "p": 110
+ },
+ "Abuelito, dime tú|Heidi": {
+  "id": 507796182,
+  "t": "Abuelito Dime Tu (Heidi)",
+  "a": "Maria Jesús Muelas",
+  "d": 150
+ },
+ "Marco, de los Apeninos a los Andes|Marco": {
+  "id": 3228254381,
+  "t": "Marco",
+  "a": "Marco",
+  "d": 182
+ },
+ "La abeja Maya|Dibujos animados": {
+  "id": 630373892,
+  "t": "La Abeja Maya",
+  "a": "La Abeja Maya",
+  "d": 152
+ },
+ "D'Artacán y los tres mosqueperros|Dibujos animados": {
+  "id": 3540686701,
+  "t": "D' Artacán y los Tres Mosqueperros",
+  "a": "Popitos",
+  "d": 181
+ },
+ "Soy un gnomo|David el Gnomo": {
+  "id": 3250729601,
+  "t": "Soy un Gnomo",
+  "a": "Los Gnomos",
+  "d": 225
+ },
+ "Campeones|Oliver y Benji": {
+  "id": 103668128,
+  "t": "Campeones (Oliver y Benji)",
+  "a": "Oliver y Benji",
+  "d": 199
+ },
+ "Los Simpson|Danny Elfman": {
+  "id": 2786250902,
+  "t": "Main Title Theme (From \"The Simpsons\")",
+  "a": "Danny Elfman",
+  "d": 102
+ },
+ "Doraemon|Dibujos animados": {
+  "id": 2977171731,
+  "t": "Doraemon Opening Clásico",
+  "a": "Doraemon",
+  "d": 68
+ },
+ "Pokémon|Dibujos animados": {
+  "id": 3504033041,
+  "t": "Pokémon Theme",
+  "a": "Pokémon",
+  "d": 198
+ },
+ "Bajo el mar|La sirenita": {
+  "id": 2287178277,
+  "t": "Bajo el mar",
+  "a": "Rone Reinoso",
+  "d": 185
+ },
+ "Un mundo ideal|Aladdín": {
+  "id": 668922972,
+  "t": "Un Mundo Ideal",
+  "a": "Miguel Morant",
+  "d": 160
+ },
+ "Hakuna Matata|El Rey León": {
+  "id": 709611552,
+  "t": "Hakuna Matata",
+  "a": "Óscar Mas",
+  "d": 251
+ },
+ "Can You Feel the Love Tonight|Elton John": {
+  "id": 24307711,
+  "t": "Can You Feel the Love Tonight (End Title)",
+  "a": "Elton John",
+  "d": 243
+ },
+ "Hay un amigo en mí|Toy Story": {
+  "id": 696955282,
+  "t": "Hay un amigo en mí",
+  "a": "Jose María Guzmán",
+  "d": 124
+ },
+ "No importa la distancia|Ricky Martin": {
+  "id": 15215303,
+  "t": "No Importa la Distancia (Go the Distance)",
+  "a": "Ricky Martin",
+  "d": 291
+ },
+ "You'll Be in My Heart|Phil Collins": {
+  "id": 561875132,
+  "t": "You'll Be In My Heart",
+  "a": "Phil Collins",
+  "d": 259
+ },
+ "Recuérdame|Coco": {
+  "id": 424600212,
+  "t": "Recuérdame",
+  "a": "Carlos Rivera",
+  "d": 163
+ },
+ "James Bond|John Barry": {
+  "id": 1037326,
+  "t": "The James Bond Theme (From \"Dr. No\")",
+  "a": "John Barry",
+  "d": 172
+ },
+ "La pantera rosa|Henry Mancini": {
+  "id": 13163276,
+  "t": "The Pink Panther Theme (From \"The Pink Panther\")",
+  "a": "Henry Mancini & His Orchestra",
+  "d": 154
+ },
+ "El bueno, el feo y el malo|Ennio Morricone": {
+  "id": 3089012,
+  "t": "The Good, The Bad And The Ugly (2004 Remaster)",
+  "a": "Ennio Morricone",
+  "d": 158
+ },
+ "El padrino|Nino Rota": {
+  "id": 3040782,
+  "t": "Love Theme From \"The Godfather\"",
+  "a": "Nino Rota",
+  "d": 161
+ },
+ "Gonna Fly Now (Rocky)|Bill Conti": {
+  "id": 99127208,
+  "t": "Gonna Fly Now (Theme From \"Rocky\")",
+  "a": "Bill Conti",
+  "d": 168
+ },
+ "Star Wars|John Williams": {
+  "id": 193402301,
+  "t": "Episode IV - Main Title",
+  "a": "John Williams",
+  "d": 325
+ },
+ "Marcha imperial (Star Wars)|John Williams": {
+  "id": 119058714,
+  "t": "The Imperial March",
+  "a": "John Williams",
+  "d": 201
+ },
+ "Indiana Jones|John Williams": {
+  "id": 8146546,
+  "t": "Raiders March (From \"Raiders of the Lost Ark\")",
+  "a": "John Williams",
+  "d": 311
+ },
+ "Axel F (Superdetective en Hollywood)|Harold Faltermeyer": {
+  "id": 80538212,
+  "t": "Axel F (From \"Beverly Hills Cop\" Soundtrack)",
+  "a": "Harold Faltermeyer",
+  "d": 180
+ },
+ "Regreso al futuro|Alan Silvestri": {
+  "id": 3992103711,
+  "t": "Back To The Future",
+  "a": "The Outatime Orchestra",
+  "d": 197
+ },
+ "Jurassic Park|John Williams": {
+  "id": 2296192,
+  "t": "Theme From Jurassic Park",
+  "a": "John Williams",
+  "d": 207
+ },
+ "Harry Potter|John Williams": {
+  "id": 661779,
+  "t": "Hedwig's Theme",
+  "a": "John Williams",
+  "d": 309
+ },
+ "Piratas del Caribe|Klaus Badelt": {
+  "id": 24206451,
+  "t": "He's a Pirate",
+  "a": "Klaus Badelt",
+  "d": 88
+ },
+ "La historia interminable|Limahl": {
+  "id": 3518231,
+  "t": "Never Ending Story",
+  "a": "Limahl",
+  "d": 210
+ },
+ "The Power of Love|Huey Lewis & The News": {
+  "id": 3116046,
+  "t": "The Power Of Love",
+  "a": "Huey Lewis & The News",
+  "d": 234
+ },
+ "Danger Zone|Kenny Loggins": {
+  "id": 7675051,
+  "t": "Danger Zone (From \"Top Gun\" Original Soundtrack)",
+  "a": "Kenny Loggins",
+  "d": 216
+ },
+ "Take My Breath Away|Berlin": {
+  "id": 7675055,
+  "t": "Take My Breath Away (Love Theme from \"Top Gun\")",
+  "a": "Berlin",
+  "d": 255
+ },
+ "La Bamba|Los Lobos": {
+  "id": 3819736,
+  "t": "La Bamba",
+  "a": "Los Lobos",
+  "d": 174
+ },
+ "Skyfall|Adele": {
+  "id": 82715364,
+  "t": "Skyfall",
+  "a": "Adele",
+  "d": 286
+ },
+ "See You Again|Wiz Khalifa": {
+  "id": 95813354,
+  "t": "See You Again (feat. Charlie Puth)",
+  "a": "Wiz Khalifa",
+  "d": 229
+ },
+ "Misión: Imposible|Lalo Schifrin": {
+  "id": 129308090,
+  "t": "Mission: Impossible",
+  "a": "Lalo Schifrin",
+  "d": 151
+ },
+ "Hola, don Pepito|Los Payasos de la Tele": {
+  "id": 43522701,
+  "t": "Hola Don Pepito",
+  "a": "Los Payasos de la Tele",
+  "d": 148
+ },
+ "Verano azul|Carmelo Bernaola": {
+  "id": 3245754101,
+  "t": "Tema Principal",
+  "a": "Banda Municipal De Madrid",
+  "d": 176
+ },
+ "El coche fantástico|Stu Phillips": {
+  "id": 1053752862,
+  "t": "Main Title (from the Television Series \"Knight Rider\")",
+  "a": "Stu Phillips",
+  "d": 80
+ },
+ "El príncipe de Bel-Air|DJ Jazzy Jeff & The Fresh Prince": {
+  "id": 831350,
+  "t": "The Fresh Prince of Bel-Air",
+  "a": "DJ Jazzy Jeff & The Fresh Prince",
+  "d": 177
+ },
+ "Expediente X|Mark Snow": {
+  "id": 3910006,
+  "t": "Materia Primoris: The X-Files Theme (Main Title)",
+  "a": "Mark Snow",
+  "d": 202
+ },
+ "I'll Be There for You (Friends)|The Rembrandts": {
+  "id": 769477,
+  "t": "I'll Be There for You (Theme from Friends) (Single Version)",
+  "a": "The Rembrandts",
+  "d": 189
+ },
+ "Morenita|UPA Dance": {
+  "id": 3226524411,
+  "t": "Morenita",
+  "a": "UPA Dance",
+  "d": 227
+ },
+ "Juego de tronos|Ramin Djawadi": {
+  "id": 117729426,
+  "t": "Main Title",
+  "a": "Ramin Djawadi",
+  "d": 106
+ },
+ "Bella ciao|Manu Pilas": {
+  "id": 3220819551,
+  "t": "Bella Ciao (Música Original de la Serie la Casa de Papel/ Money Heist)",
+  "a": "Manu Pilas",
+  "d": 139
  }
 }
