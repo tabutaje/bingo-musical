@@ -42,6 +42,9 @@
     <fieldset class="ancho solo-jugar"><legend>¿Ya tienes cartones impresos?</legend>
       <div class="fila impresos"><input id="i-impresos" aria-label="Código de los cartones impresos" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="Escribe su código"><button id="b-ultimos" class="boton claro" type="button" hidden></button></div>
       <p id="t-impresos" class="nota" role="status"></p></fieldset>
+    <fieldset class="ancho solo-impresos"><legend>¿Cuándo sale el bingo?</legend><div id="o-adelanto" class="segmento"></div>
+      <div id="o-cuantos" class="fila cuantos"><label>Cartones impresos <input id="i-hay" type="number" min="1" max="200" inputmode="numeric"></label><label>Cartones que juegan <input id="i-juegan" type="number" min="1" max="200" inputmode="numeric"></label></div>
+      <p id="t-adelanto" class="nota"></p></fieldset>
     <fieldset class="ancho solo-imprimir"><legend>¿Cuántos cartones?</legend>
       <div class="fila impresos"><input id="i-cuantos-solo" aria-label="Número de cartones" type="number" min="1" max="200" value="10" inputmode="numeric"><button id="b-mas" class="boton claro" type="button" hidden></button></div>
       <p class="nota">Salen cuatro por folio A4, para cortar por la línea de puntos. Llevan impreso un código: escríbelo al presentar la partida, el día que queráis jugar.</p></fieldset>

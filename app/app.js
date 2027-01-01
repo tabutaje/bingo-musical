@@ -24,7 +24,7 @@ function confirmar(texto, si) {
 }
 
 /* ---------- Ajustes ---------- */
-const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 0, quien: 'dora', fuente: 'auto', marca: 'ficha' }, lee('ajustes'));
+const O = Object.assign({ decadas: 127, idioma: 0, tamano: 1, segundos: 20, ritmo: 8, revelar: 'ya', voz: 0, quien: 'dora', fuente: 'auto', marca: 'ficha', adelanto: 2, juegan: 8 }, lee('ajustes'));
 // Los ajustes guardados antes de que el título saliera siempre pasan al nuevo valor por defecto.
 if (!(O.v >= 2)) O.revelar = 'ya';
 if (!(O.v >= 3)) { O.v = 3; O.voz = 0; } // los anuncios pasan a estar apagados si no se piden
@@ -53,7 +53,8 @@ const descripcion = p => {
 function resumen() {
   const q = impresos || { ...O, edicion: EDICION };
   const hay = B.candidatas(CAT, q.decadas, q.idioma, q.edicion).length, n = Math.min(hay, B.TAMANOS[q.tamano]), vale = hay >= B.MINIMO;
-  const seg = O.segundos + (O.ritmo || 10) + 2 + (conVoz() ? 5 : 0), min = Math.round(B.estimadas(n) * seg / 60);
+  const seg = O.segundos + (O.ritmo || 10) + 2 + (conVoz() ? 5 : 0), minutos = k => Math.round(k * seg / 60);
+  const bingo = impresos ? Math.min(B.estimadas(n), meta(n)) : B.estimadas(n);
   $('b-crear').disabled = !vale;
   const cuantas = B.DECADAS.filter((_, i) => q.decadas >> i & 1).length;
   $('t-decadas').textContent = cuantas > 4 ? 'Cada cartón lleva como mucho 3 canciones de la misma década.'
@@ -61,10 +62,13 @@ function resumen() {
   $('t-tamano').textContent = `Con 10 cartones, el bingo suele llegar tras unas ${B.estimadas(n)} canciones.`;
   $('b-crear').textContent = modo === 'imprimir' ? 'Imprimir' : impresos ? 'Empezar con estos cartones' : 'Crear partida';
   $('t-resumen').textContent = vale && modo === 'imprimir' ? `Cada cartón lleva 15 de ${n} canciones, elegidas al azar entre ${hay}.`
-    : impresos ? `Partida ${bonito(impresos.codigo)}: ${descripcion(impresos)}. Unos ${min} minutos de juego.`
+    : impresos ? `Partida ${bonito(impresos.codigo)}: ${descripcion(impresos)}. Unos ${minutos(bingo)} minutos hasta el bingo.`
     : vale
-    ? `${n} canciones al azar de ${hay} posibles. Unos ${min} minutos de juego.`
+    ? `${n} canciones al azar de ${hay} posibles. Unos ${minutos(bingo)} minutos de juego.`
     : `Solo hay ${hay} canciones con estos filtros y hacen falta ${B.MINIMO}. Añade otra década o cambia el idioma.`;
+  $('o-cuantos').hidden = !O.adelanto;
+  $('t-adelanto').textContent = O.adelanto ? `Hacia la canción ${bingo} de ${n}, más o menos. Suenan las mismas canciones y el orden sigue siendo distinto cada vez, pero elegido para que algún cartón se complete antes.`
+    : `Orden totalmente al azar. El bingo suele llegar tras unas ${bingo} canciones de ${n}.`;
   $('t-voz').textContent = O.voz && O.revelar !== 'ya' ? 'No se anunciarán, para no desvelar la canción. Para oírlas, pon el título en pantalla «Desde el inicio».'
     : O.voz ? 'Antes de sonar se dice el título, el artista y el año, como quien canta los números.' : '';
   $('o-voces').hidden = !conVoz();
@@ -74,6 +78,10 @@ function resumen() {
 }
 segmento('o-idioma', 'idioma', [[0, 'Todas'], [1, 'En español'], [2, 'Internacionales']], resumen);
 segmento('o-tamano', 'tamano', [[0, 'Corta'], [1, 'Normal'], [2, 'Larga']], resumen);
+// Parte de las canciones que suena hasta el primer bingo con unos cartones ya impresos
+const meta = n => Math.round(n * [1, 0.78, 0.67, 0.53][O.adelanto]);
+const numero = (id, x) => Math.max(1, Math.min(200, Math.floor(+$(id).value) || x));
+segmento('o-adelanto', 'adelanto', [[0, 'Al azar'], [1, 'Un poco antes'], [2, 'Antes'], [3, 'Mucho antes']], resumen);
 segmento('o-segundos', 'segundos', [[10, '10 s'], [15, '15 s'], [20, '20 s'], [30, '30 s']], resumen);
 segmento('o-ritmo', 'ritmo', [[5, 'Sola, 5 s'], [8, 'Sola, 8 s'], [15, 'Sola, 15 s'], [0, 'La paso yo']], resumen);
 segmento('o-revelar', 'revelar', [['ya', 'Desde el inicio'], ['fin', 'Al acabar'], ['no', 'Si lo pido']], resumen);
@@ -243,6 +251,7 @@ $('i-impresos').oninput = () => {
   $('t-impresos').textContent = impresos ? 'Código correcto. Las canciones serán las de esos cartones.'
     : v.length < 7 ? '' : p?.edicion > EDICION ? 'Esos cartones usan una lista de canciones más nueva. Recarga la página y vuelve a escribirlo.'
     : 'Ese código no existe. Está en la parte de arriba de cada cartón, junto a «Partida».';
+  if (impresos) { const u = lee('impresa'); $('i-hay').value = u?.codigo === impresos.codigo ? u.n : lee('hay')?.[impresos.codigo] || 50; $('i-juegan').value = O.juegan; }
   $('v-preparar').toggleAttribute('data-impresos', !!impresos); resumen();
 };
 $('b-ultimos').onclick = () => { $('i-impresos').value = bonito(lee('impresa').codigo); $('i-impresos').oninput(); };
@@ -257,7 +266,14 @@ $('b-crear').onclick = async () => {
   if (modo === 'imprimir') return imprimeSolo(codigoNuevo(), 1);
   if (anterior()?.pos >= 0 && !await confirmar('Hay una partida empezada. Si empiezas otra, se pierde lo que lleva jugado.', 'Empezar otra')) return;
   const codigo = impresos?.codigo ?? codigoNuevo(), repartidos = !!impresos;
-  abrePartida({ codigo, orden: B.baraja(B.bombo(CAT, B.descifra(codigo))), pos: -1, visto: false, cat: VERSION });
+  const p = B.descifra(codigo), canciones = B.bombo(CAT, p);
+  let orden = B.baraja(canciones);
+  if (repartidos && O.adelanto) {
+    const juegan = numero('i-juegan', 8), hay = Math.max(juegan, numero('i-hay', 50));
+    O.juegan = juegan; guarda('ajustes', O); guarda('hay', { [codigo]: hay });
+    orden = B.ordena(canciones, Array.from({ length: hay }, (_, k) => B.carton(CAT, p, k + 1)), juegan, meta(canciones.length)).orden;
+  }
+  abrePartida({ codigo, orden, pos: -1, visto: false, cat: VERSION });
   if (!repartidos) abreCartones();
 };
 $('b-reanudar').onclick = () => abrePartida(anterior());

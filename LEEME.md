@@ -31,6 +31,8 @@ El sonido son los fragmentos oficiales de 30 segundos de Apple Music y Deezer, a
 
 En **Música > Con mi app**, el juego elige la canción y dice en qué minuto está el estribillo; tú la pones en Spotify, Apple Music, YouTube Music o Deezer. Spotify no se maneja solo porque sus normas para desarrolladores prohíben usar su API en juegos.
 
+Con cartones ya impresos, «¿Cuándo sale el bingo?» adelanta el primer bingo sin quitar canciones: suenan las mismas, en un orden elegido para que algún cartón se complete antes. Es un cálculo de media, a partir de cuántos cartones se imprimieron y cuántos juegan.
+
 ## Añadir canciones
 
 Añade líneas a `herramientas/canciones.txt` con el formato `año|título|artista|e` (`e` español, `i` internacional) y ejecuta:

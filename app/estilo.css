@@ -64,7 +64,11 @@ input { min-height: 46px; padding: 8px 12px; border: 2px solid var(--tinta); bor
 .panel { max-width: 1040px; margin: auto; display: grid; grid-template-rows: auto 1fr auto; gap: 18px; }
 .ajustes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 40px; align-content: start; }
 .ajustes .ancho { grid-column: 1 / -1; }
-[data-modo=jugar] .solo-imprimir, [data-modo=imprimir] .solo-jugar, [data-impresos] .solo-nueva { display: none; }
+[data-modo=jugar] .solo-imprimir, [data-modo=imprimir] .solo-jugar, [data-impresos] .solo-nueva, #v-preparar:not([data-impresos]) .solo-impresos { display: none; }
+.cuantos { flex-wrap: wrap; margin-top: 12px; gap: 8px 20px; }
+.cuantos[hidden] { display: none; }
+.cuantos label { display: flex; align-items: center; gap: 8px; }
+.cuantos input { width: 84px; }
 .impresos { max-width: 560px; flex-wrap: wrap; }
 .impresos input { flex: 1 1 190px; text-transform: uppercase; }
 .impresos input::placeholder { text-transform: none; font-weight: 500; color: #5b6478; }

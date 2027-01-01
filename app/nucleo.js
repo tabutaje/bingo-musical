@@ -95,6 +95,30 @@
   // Canciones que suelen sonar hasta el primer bingo con 10 cartones
   const estimadas = n => Math.round(n * 0.84);
 
-  g.Bingo = { DECADAS, TAMANOS, MINIMO, decada, codifica, descifra, azarReal, baraja, candidatas, bombo, carton, comprueba, estimadas };
+  // Canción en la que se espera el primer bingo si juegan k cartones cualesquiera de los que hay,
+  // sabiendo en cuál se completa cada uno.
+  function primerBingo(finales, k) {
+    const f = Array.from(finales).sort((a, b) => a - b), n = f.length;
+    let e = 0, quedan = 1;
+    for (let i = 0; i <= n - k; i++) { const p = quedan * k / (n - i); e += f[i] * p; quedan -= p; }
+    return e;
+  }
+  // Orden al azar en el que el primer bingo llega hacia la canción «meta»: se parte de uno cualquiera y se
+  // cambian canciones de sitio mientras lo adelante. Suenan las mismas; cada vez favorece a cartones distintos.
+  function ordena(canciones, cartones, k, meta, r = azarReal) {
+    const o = baraja(canciones, r), sitio = new Map(canciones.map((c, i) => [c, i]));
+    const puesto = new Int16Array(o.length); o.forEach((c, i) => { puesto[sitio.get(c)] = i + 1; });
+    const qs = o.map(c => sitio.get(c)), cs = cartones.map(l => l.flat().map(c => sitio.get(c)));
+    const calcula = () => primerBingo(Float64Array.from(cs, c => { let m = 0; for (const x of c) if (puesto[x] > m) m = puesto[x]; return m; }), k);
+    let v = calcula();
+    const cambia = (a, b) => { [qs[a], qs[b]] = [qs[b], qs[a]]; puesto[qs[a]] = a + 1; puesto[qs[b]] = b + 1; };
+    for (const fin = Date.now() + 2000; v > meta && Date.now() < fin;) {
+      const a = Math.floor(r() * o.length), b = Math.floor(r() * o.length);
+      cambia(a, b); const w = calcula(); if (w <= v) v = w; else cambia(a, b);
+    }
+    return { orden: qs.map(i => canciones[i]), bingo: v };
+  }
+
+  g.Bingo = { DECADAS, TAMANOS, MINIMO, decada, codifica, descifra, azarReal, baraja, candidatas, bombo, carton, comprueba, estimadas, ordena };
   if (typeof module !== 'undefined') module.exports = g.Bingo;
 })(typeof window !== 'undefined' ? window : globalThis);
