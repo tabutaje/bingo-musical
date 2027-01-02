@@ -9,6 +9,8 @@
 3. Reparte los cartones con el código QR, enviando el enlace o en papel con **Imprimir** (cuatro cartones por folio A4, para cortar). Los jugadores solo necesitan internet.
 4. Pulsa **Empezar**. Cuando alguien cante línea o bingo, pulsa **Comprobar** y escribe su número.
 
+**Jugadores:** quien presenta puede llevar la lista de quién tiene cada cartón. Se apuntan los números a mano (en papel o en el móvil) o se le da a cada jugador su cartón con **Dar cartón con QR**, que queda apuntado solo. La lista dice cuánto le falta a cada uno y, tocando un cartón, se comprueba. Con el QR general de **Repartir** no se apuntan solos: la web no tiene servidor y los móviles no pueden avisar.
+
 En el móvil, **Imprimir** prepara un PDF para imprimirlo, guardarlo o enviarlo.
 
 **Varios cartones:** cada jugador puede llevar hasta 6 en su móvil con **+ Cartón** y pasar de uno a otro deslizando. Quien presenta también juega en el mismo aparato: **Mis cartones**.

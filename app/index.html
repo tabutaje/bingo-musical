@@ -70,7 +70,7 @@
   <header class="cab roja">
     <button class="volver" id="b-salir">Salir</button>
     <span class="codigo">Partida <b id="t-codigo"></b></span>
-    <nav><button id="b-cartones" class="boton claro">Repartir</button><button id="b-comprobar" class="boton claro">Comprobar</button><button id="b-jugar" class="boton oro">Mis cartones</button></nav>
+    <nav><button id="b-cartones" class="boton claro">Repartir</button><button id="b-jugadores" class="boton claro">Jugadores</button><button id="b-comprobar" class="boton claro">Comprobar</button><button id="b-jugar" class="boton oro">Mis cartones</button></nav>
   </header>
   <section class="escena">
     <div class="tocadiscos">
@@ -121,8 +121,22 @@
     <section id="r-movil"><h3>En el móvil</h3><div id="qr"></div><p id="t-qr"></p><button id="b-copiar" class="boton claro" type="button">Copiar enlace</button></section>
     <section><h3>En papel</h3><p>Cuatro cartones por folio A4, todos distintos y numerados. Corta por la línea de puntos: cada uno mide media cuartilla (A6).</p>
       <label for="i-cuantos">¿Cuántos cartones?</label><div class="fila"><input id="i-cuantos" type="number" min="1" max="200" value="10" inputmode="numeric"><button id="b-imprimir" class="boton" type="button">Imprimir</button></div></section>
+    <section class="ancho"><h3>¿Quieres saber quién lleva cada cartón?</h3><p>Apunta los números de cada jugador o dale su cartón con un QR propio, y verás cuánto le falta a cada uno.</p><button id="b-jugadores2" class="boton claro" type="button">Apuntar jugadores</button></section>
     <section class="ancho"><h3>¿Tú también juegas?</h3><p>Puedes presentar y jugar a la vez en este aparato, con uno o varios cartones.</p><button id="b-jugar2" class="boton oro" type="button">Coger mis cartones</button></section>
   </div>
+</dialog>
+
+<dialog id="d-jugadores">
+  <form method="dialog"><button class="volver">Cerrar</button></form>
+  <h2>Jugadores <span id="t-cuantos"></span></h2>
+  <form id="f-jugador" autocomplete="off">
+    <div class="fila alta"><label>Nombre<input id="i-nombre" maxlength="24" autocomplete="off"></label><label>Números de sus cartones<input id="i-nums" autocomplete="off" placeholder="Por ejemplo: 12, 15" inputmode="text"></label></div>
+    <div class="fila acciones"><button class="boton" id="b-apuntar">Apuntar</button><button type="button" class="boton claro" id="b-darqr">Dar cartón con QR</button><button type="button" class="boton claro" id="b-noeditar" hidden>Cancelar</button></div>
+  </form>
+  <p id="t-jugador" class="nota" role="status"></p>
+  <section id="suqr" hidden><div id="qr2" class="qr"></div><div><p id="t-qr2"></p><div class="fila acciones"><button type="button" class="boton claro" id="b-enviar2"></button><button type="button" class="boton" id="b-listo">Listo</button></div></div></section>
+  <ul id="l-jugadores"></ul>
+  <button type="button" class="volver" id="b-vaciar">Vaciar la lista</button>
 </dialog>
 
 <dialog id="d-comprobar">

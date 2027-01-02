@@ -382,7 +382,7 @@ function pinta() {
     <a target="_blank" rel="noopener" href="${c.i ? 'https://music.apple.com/es/song/' + c.i : 'https://music.apple.com/es/search?term=' + q}">Apple Music</a>
     <a target="_blank" rel="noopener" href="https://music.youtube.com/search?q=${q}">YouTube Music</a>
     <a target="_blank" rel="noopener" href="${c.d ? 'https://www.deezer.com/track/' + c.d : 'https://www.deezer.com/search/' + q}">Deezer</a>` : '';
-  botones();
+  botones(); if ($('d-jugadores').open) pintaJugadores();
   const v = sonadas().slice(0, P.visto ? undefined : -1).map((i, n) => {
     const x = CAT[i]; return `<li style="${color(x)}"><span class="n">${n + 1}</span><span><b>${esc(x.t)}</b><small>${esc(x.a)}</small></span><small>${x.y}</small></li>`;
   }).reverse();
@@ -423,12 +423,13 @@ async function base() {
   try { return (await (await fetch('api/info')).json()).url; } catch { return null; }
 }
 let enlace = '';
+function dibujaQR(id, texto) { const q = qrcode(0, 'M'); q.addData(texto); q.make(); $(id).innerHTML = q.createSvgTag({ cellSize: 6, margin: 24, scalable: true }); }
 async function abreCartones() {
   $('d-cartones').showModal();
   const b = await base(); $('b-copiar').hidden = !b; $('b-copiar').textContent = navigator.share ? 'Enviar enlace' : 'Copiar enlace';
   if (!b) { $('qr').innerHTML = ''; $('t-qr').textContent = 'Para repartir cartones por QR, abre el juego con «Iniciar Bingo» y conéctate a la wifi.'; return; }
   enlace = `${b}#j=${P.codigo}`;
-  const q = qrcode(0, 'M'); q.addData(enlace); q.make(); $('qr').innerHTML = q.createSvgTag({ cellSize: 6, margin: 24, scalable: true });
+  dibujaQR('qr', enlace);
   $('t-qr').textContent = `Escanead el código con la cámara${local ? ', conectados a esta misma wifi' : ''}. Cada móvil recibe un cartón distinto y puede añadir más. También vale entrar en ${b} y escribir ${bonito(P.codigo)}.`;
 }
 $('b-cartones').onclick = abreCartones;
@@ -467,15 +468,89 @@ function imprime(codigo, desde, campo) {
 }
 $('b-imprimir').onclick = () => imprime(P.codigo, 1, $('i-cuantos'));
 $('mis-nums').onclick = e => { const b = e.target.closest('button'); if (b) { $('i-num').value = b.dataset.n; $('f-comprobar').requestSubmit(); } };
-$('b-comprobar').onclick = $('m-comprobar').onclick = () => { $('mis-nums').innerHTML = mios(P.codigo).map(n => `<button type="button" class="boton claro" data-n="${n}">Mi cartón ${n}</button>`).join(''); $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (['anuncio', 'cargando', 'sonando', 'espera'].includes(fase)) pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
+$('b-comprobar').onclick = $('m-comprobar').onclick = () => { pintaNums(); $('veredicto').textContent = ''; $('v-comprobado').innerHTML = ''; $('i-num').value = ''; if (['anuncio', 'cargando', 'sonando', 'espera'].includes(fase)) pausa(); $('d-comprobar').showModal(); $('i-num').focus(); };
 $('f-comprobar').onsubmit = e => {
   e.preventDefault(); const n = Math.floor(+$('i-num').value); if (!(n > 0)) return;
-  const l = B.carton(CAT, B.descifra(P.codigo), n), s = sonadas(), r = B.comprueba(l, s), k = r.completas.length;
+  const l = B.carton(CAT, B.descifra(P.codigo), n), s = sonadas(), r = B.comprueba(l, s), k = r.completas.length, de = duenno(n);
   $('veredicto').className = k ? 'bien' : '';
-  $('veredicto').textContent = r.bingo ? `¡Bingo correcto! Han sonado las 15 canciones del cartón ${n}.`
-    : k ? `¡Línea correcta! Cartón ${n}: ${k > 1 ? 'líneas' : 'línea'} ${r.completas.join(' y ')}. Para el bingo ${r.faltan.length > 1 ? 'faltan' : 'falta'} ${r.faltan.length}.`
-    : `Aún no hay línea en el cartón ${n}. Para el bingo faltan ${r.faltan.length}.`;
+  $('veredicto').textContent = r.bingo ? `¡Bingo correcto! Han sonado las 15 canciones del cartón ${n}${de && `, de ${de}`}.`
+    : k ? `¡Línea correcta! Cartón ${n}${de && `, de ${de}`}: ${k > 1 ? 'líneas' : 'línea'} ${r.completas.join(' y ')}. Para el bingo ${r.faltan.length > 1 ? 'faltan' : 'falta'} ${r.faltan.length}.`
+    : `Aún no hay línea en el cartón ${n}${de && `, de ${de}`}. Para el bingo faltan ${r.faltan.length}.`;
+  if (!de && apuntados().length) $('veredicto').textContent += ' Ojo: este cartón no está en tu lista de jugadores.';
   $('v-comprobado').innerHTML = htmlCarton(l, 'comprueba', new Set(s));
+};
+
+/* ---------- Jugadores apuntados por quien presenta ---------- */
+// Los móviles no avisan de qué cartón tienen (la web no lleva servidor): o se apunta el número, o quien
+// presenta elige el cartón y lo da con un enlace que ya lo lleva puesto (#j=código&n=número).
+const apuntados = () => { const l = lee('jugadores'); return l?.codigo === P.codigo ? l.lista : []; };
+const apunta = lista => guarda('jugadores', { codigo: P.codigo, lista });
+const todos = () => { const yo = mios(P.codigo); return [...apuntados(), ...(yo.length ? [{ nombre: 'Yo', c: yo, yo: 1 }] : [])]; };
+const duenno = n => todos().find(j => j.c.includes(n))?.nombre || '';
+const pintaNums = () => $('mis-nums').innerHTML = todos().flatMap(j => j.c.map(n => `<button type="button" class="boton claro" data-n="${n}">${j.yo ? 'Mi cartón' : esc(j.nombre)} ${n}</button>`)).join('');
+let editando = -1, enlace2 = '';
+const dice = (t, mal) => { $('t-jugador').textContent = t; $('t-jugador').classList.toggle('mal', !!mal); };
+function pintaJugadores() {
+  const l = todos(), s = sonadas(), p = B.descifra(P.codigo), n = l.reduce((x, j) => x + j.c.length, 0);
+  $('t-cuantos').textContent = n ? `(${n} ${n > 1 ? 'cartones' : 'cartón'} en juego)` : '';
+  $('l-jugadores').innerHTML = l.map((j, k) => `<li><span class="nombre">${esc(j.nombre)}</span>${j.c.map(x => {
+    const r = B.comprueba(B.carton(CAT, p, x), s), m = r.completas.length;
+    return `<button type="button" class="ficha-n ${r.bingo ? 'bingo' : m ? 'premio' : ''}" data-n="${x}" aria-label="Comprobar el cartón ${x}"><b>${x}</b><small>${r.bingo ? '¡Bingo!' : `${m ? m > 1 ? '2 líneas, ' : 'Línea, ' : ''}${r.faltan.length > 1 ? 'faltan' : 'falta'} ${r.faltan.length}`}</small></button>`;
+  }).join('')}${j.yo ? '' : `<span class="cambios"><button type="button" class="volver" data-editar="${k}">Editar</button><button type="button" class="volver" data-quitar="${k}">Quitar</button></span>`}</li>`).join('')
+    || '<li class="vacio">Todavía no hay nadie apuntado.</li>';
+  $('b-vaciar').hidden = !apuntados().length;
+}
+function edita(k) {
+  const j = apuntados()[k]; editando = j ? k : -1;
+  $('i-nombre').value = j?.nombre || ''; $('i-nums').value = j ? j.c.join(', ') : '';
+  $('b-apuntar').textContent = j ? 'Guardar' : 'Apuntar'; $('b-noeditar').hidden = !j; $('b-darqr').hidden = !!j;
+}
+// Añade los cartones a quien ya tenga ese nombre o, si se está editando, sustituye los suyos.
+function anota(nombre, nums) {
+  const l = apuntados(), k = editando >= 0 ? editando : l.findIndex(j => nombre && j.nombre.toLowerCase() === nombre.toLowerCase());
+  const otro = nums.find(n => todos().some(j => j.c.includes(n) && j !== l[k] && !(k >= 0 && j.nombre === l[k].nombre)));
+  if (otro) { dice(`El cartón ${otro} ya lo tiene ${duenno(otro)}.`, true); return ''; }
+  if (k >= 0) l[k] = { nombre: (editando >= 0 && nombre) || l[k].nombre, c: editando >= 0 ? nums : [...new Set([...l[k].c, ...nums])] };
+  else { let x = l.length + 1; while (l.some(j => j.nombre === `Jugador ${x}`)) x++; l.push({ nombre: nombre || `Jugador ${x}`, c: nums }); }
+  const q = l[k >= 0 ? k : l.length - 1].nombre;
+  apunta(l); edita(-1); pintaJugadores(); return q;
+}
+const abreJugadores = () => { edita(-1); dice(''); $('suqr').hidden = true; pintaJugadores(); $('d-jugadores').showModal(); };
+$('b-jugadores').onclick = abreJugadores;
+$('b-jugadores2').onclick = () => { $('d-cartones').close(); abreJugadores(); };
+$('f-jugador').onsubmit = e => {
+  e.preventDefault(); const nums = [...new Set(($('i-nums').value.match(/\d+/g) || []).map(Number))];
+  if (!nums.length) { dice('Escribe el número de su cartón: está arriba, junto a «Cartón». Si juega con el móvil y aún no tiene, pulsa «Dar cartón con QR».', true); return $('i-nums').focus(); }
+  const malo = nums.find(n => n < 1 || n > 99999); if (malo !== undefined) return dice(`El número ${malo} no es de ningún cartón.`, true);
+  const q = anota($('i-nombre').value.trim(), nums); if (q) { $('suqr').hidden = true; dice(`${q}: ${nums.length > 1 ? 'cartones' : 'cartón'} ${nums.join(', ')}.`); $('i-nombre').focus(); }
+};
+let dando = false;
+$('b-darqr').onclick = async () => {
+  if (dando) return; dando = true;
+  try {
+    const b = await base(); if (!b) return dice('Para dar cartones por QR, abre el juego con «Iniciar Bingo» y conéctate a la wifi.', true);
+    const n = await repartir(P.codigo, todos().flatMap(j => j.c)), q = anota($('i-nombre').value.trim(), [n]); if (!q) return;
+    enlace2 = `${b}#j=${P.codigo}&n=${n}`; dibujaQR('qr2', enlace2); dice('');
+    $('t-qr2').textContent = `Cartón ${n}, para ${q}. Que escanee este QR solo su móvil${local ? ', conectado a esta misma wifi' : ''}.`;
+    $('b-enviar2').textContent = navigator.share ? 'Enviar enlace' : 'Copiar enlace'; $('suqr').hidden = false; $('suqr').scrollIntoView({ block: 'nearest' });
+  } finally { dando = false; }
+};
+$('b-enviar2').onclick = async () => {
+  if (navigator.share) return navigator.share({ title: 'Bingo Musical', text: 'Tu cartón para el Bingo Musical', url: enlace2 }).catch(() => {});
+  try { await navigator.clipboard.writeText(enlace2); $('b-enviar2').textContent = 'Enlace copiado'; } catch { dice(enlace2); }
+};
+$('b-listo').onclick = () => { $('suqr').hidden = true; $('i-nombre').focus(); };
+$('b-noeditar').onclick = () => { edita(-1); dice(''); };
+$('b-vaciar').onclick = async () => { if (await confirmar('Se borrará la lista de jugadores. Sus cartones seguirán valiendo.', 'Vaciar')) { apunta([]); edita(-1); dice(''); $('suqr').hidden = true; pintaJugadores(); } };
+$('l-jugadores').onclick = async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.editar) { dice(''); $('suqr').hidden = true; edita(+b.dataset.editar); return $('i-nums').focus(); }
+  if (b.dataset.quitar) {
+    const l = apuntados(), j = l[b.dataset.quitar];
+    if (await confirmar(`${j.nombre} saldrá de la lista.`, 'Quitar')) { l.splice(b.dataset.quitar, 1); apunta(l); edita(-1); $('suqr').hidden = true; dice(''); pintaJugadores(); }
+    return;
+  }
+  $('d-jugadores').close(); $('b-comprobar').onclick(); $('i-num').value = b.dataset.n; $('f-comprobar').requestSubmit();
 };
 
 /* ---------- Jugador ---------- */
@@ -492,10 +567,10 @@ async function repartir(codigo, tengo = []) {
   }
 }
 const carton = (p, num) => ({ num, lineas: B.carton(CAT, p, num), marcas: new Set(lee(`c.${p.codigo}.${num}`, [])) });
-async function juega(p, presenta) {
-  const nums = mios(p.codigo); if (!nums.length) nums.push(await repartir(p.codigo));
+async function juega(p, presenta, dado = 0) {
+  const nums = mios(p.codigo); if (dado && !nums.includes(dado) && nums.length < MAXIMO) nums.push(dado); if (!nums.length) nums.push(await repartir(p.codigo));
   vistos.clear();
-  J = { p, presenta, i: Math.min(nums.length - 1, lee('mio')?.i || 0), cartones: nums.map(n => carton(p, n)) };
+  J = { p, presenta, i: nums.includes(dado) ? nums.indexOf(dado) : Math.min(nums.length - 1, lee('mio')?.i || 0), cartones: nums.map(n => carton(p, n)) };
   // Sin el número: reenviar el enlace da otro cartón. Quien presenta no lo lleva, para volver a su partida si recarga.
   if (!presenta) history.replaceState(null, '', `#j=${p.codigo}`);
   $('c-codigo').textContent = bonito(p.codigo); $('c-volver').textContent = presenta ? 'Presentar' : 'Salir'; $('c-mando').hidden = !presenta;
@@ -526,7 +601,7 @@ $('c-carton').onscroll = () => {
   if (k !== J.i && J.cartones[k] && caja.scrollWidth > caja.clientWidth + 5) { J.i = k; marcador(); }
 };
 // Todo lo que depende de las marcas o del cartón que se está viendo
-function marcador(extra = '') {
+function marcador(extra = '', dura = 3500) {
   guardaMios();
   const R = J.cartones.map(c => B.comprueba(c.lineas, c.marcas)), c = J.cartones[J.i], varios = J.cartones.length > 1;
   $('c-titulo').textContent = varios ? 'Mis cartones' : `Cartón ${c.num}`;
@@ -542,7 +617,7 @@ function marcador(extra = '') {
   $('t-canta').textContent = !x ? extra : x.r.bingo ? `¡Bingo${en(x.k)}! Cántalo` : x.r.completas.length === 1 ? `¡Línea${en(x.k)}! Cántala`
     : `¡Dos líneas${en(x.k)}! Para el bingo ${x.r.faltan.length > 1 ? 'faltan' : 'falta'} ${x.r.faltan.length}`;
   $('c-canta').classList.toggle('menor', !x);
-  if (!x && extra) borra = setTimeout(() => $('t-canta').textContent = '', 3500);
+  if (!x && extra) borra = setTimeout(() => $('t-canta').textContent = '', dura);
 }
 const vistos = new Set(); let borra = 0;
 $('b-vale').onclick = () => { vistos.add($('b-vale').dataset.id); marcador(); };
@@ -566,7 +641,7 @@ async function otro(k) {
   if (repartiendo || k >= MAXIMO) return; repartiendo = true;
   try {
     J.cartones[k] = carton(J.p, await repartir(J.p.codigo, J.cartones.map(c => c.num)));
-    J.i = k; pintaCartones();
+    J.i = k; pintaCartones(); if (!J.presenta) marcador(`Si quien presenta lleva la lista, dile tu número: ${J.cartones[k].num}`, 9000);
   } finally { repartiendo = false; }
 }
 $('b-anadir').onclick = () => otro(J.cartones.length);
@@ -584,27 +659,27 @@ $('c-volver').onclick = () => { if (J.presenta) ver('partida'); else { ver('inic
 // Quien presenta juega en el mismo aparato: la música y la partida siguen mientras mira sus cartones.
 $('b-jugar').onclick = $('b-jugar2').onclick = async () => { $('d-cartones').close(); await juega(B.descifra(P.codigo), true); pinta(); };
 
-async function unirse(codigo) {
+async function unirse(codigo, dado) {
   const p = B.descifra(codigo);
   if (!p || B.bombo(CAT, p).length < 15) { ver('inicio'); $('e-codigo').textContent = 'Ese código no existe. Revisa las 7 letras y números.'; return; }
-  juega(p, false);
+  juega(p, false, dado);
 }
 $('f-unirse').onsubmit = e => { e.preventDefault(); $('e-codigo').textContent = ''; entra($('i-codigo').value); };
 
 // Un código de una lista de canciones más nueva que la que tiene este móvil: se descarga y se recarga.
-async function entra(codigo) {
+async function entra(codigo, dado = 0) {
   const p = B.descifra(codigo);
-  if (!p || p.edicion <= EDICION) return unirse(codigo);
+  if (!p || p.edicion <= EDICION) return unirse(codigo, dado);
   let visto; try { visto = sessionStorage.getItem('bm.ed'); sessionStorage.setItem('bm.ed', p.codigo); } catch { visto = p.codigo; }
   if (visto !== p.codigo) {
     await Promise.all(['./', 'catalogo.js', 'nucleo.js', 'pdf.js', 'app.js', 'estilo.css'].map(f => fetch(f, { cache: 'reload' }))).catch(() => {});
-    history.replaceState(null, '', '#j=' + p.codigo); return location.reload();
+    history.replaceState(null, '', '#j=' + p.codigo + (dado ? '&n=' + dado : '')); return location.reload();
   }
   ver('inicio'); $('e-codigo').textContent = 'Ese código no existe, o la lista de canciones de este móvil es antigua. Espera unos minutos y vuelve a intentarlo.';
 }
 function arranca() {
-  const j = new URLSearchParams(location.hash.slice(1)).get('j');
-  if (j) entra(j); else ver('inicio');
+  const h = new URLSearchParams(location.hash.slice(1)), j = h.get('j'), n = Math.floor(+h.get('n'));
+  if (j) entra(j, n > 0 && n < 1e5 ? n : 0); else ver('inicio');
 }
 
 // El acceso directo del móvil no tiene botón de recargar: al abrirlo o volver a él se mira si hay
